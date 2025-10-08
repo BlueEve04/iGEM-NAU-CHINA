@@ -1,0 +1,557 @@
+{% extends "layout.html" %}
+{% block title %}Fashion Modeling{% endblock %}
+{% block lead %}This is Fashion Modeling page{% endblock %}
+
+{% block page_content %}
+
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/infor.css') }}">
+
+<script src="{{ url_for('static',filename='js/lenis.js') }}"></script>
+
+
+<!-- KaTeX CSS（样式） -->
+<link rel="stylesheet" href="{{ url_for('static', filename='css/katex.min.css') }}">
+
+<!-- KaTeX JS（渲染引擎） -->
+<script defer src="{{ url_for('static',filename='js/katex.min.js') }}"></script>
+
+<!-- 自动渲染功能 -->
+<script defer src="{{ url_for('static',filename='js/auto-render.min.js') }}"></script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        renderMathInElement(document.body, {
+            delimiters: [
+                { left: '$$', right: '$$', display: true },
+                { left: '$', right: '$', display: false }
+            ],
+            throwOnError: false
+        });
+    });
+</script>
+
+
+
+<div class="head-container">
+    <div class="head-header"></div>
+
+    <div class="head-main">
+        <!-- 左侧内容区域 -->
+        <div class="head-left-section">
+            <!-- 丝带图片 -->
+            <div class="head-ribbon">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/bupi.svg" alt="Ribbon" class="placeholder-img">
+            </div>
+
+            <!-- 剪刀图片 -->
+            <div class="head-scissors">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/jiandao.svg" alt="Scissors"
+                    class="placeholder-img">
+            </div>
+
+            <!-- 标题 -->
+            <div class="head-smtitle">Fashion Modeling</div>
+
+            <!-- 描述文字 -->
+            <div class="head-description">
+                "Exploring How Biotechnology Impacts the Fashion Industry." — NAU-CHINA
+            </div>
+        </div>
+
+        <!-- 右侧背景图片区域 -->
+        <div class="head-right-section">
+            <img src="https://static.igem.wiki/teams/5855/heroimg/fashion-modeling.webp" alt="Classroom Scene"
+                class="background-image">
+            <div class="gradient-overlay"  style="background: linear-gradient(to right, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0.9) 5%, rgba(255, 255, 255, 0.7) 40%, rgba(255, 255, 255, 0) 65%);"></div>
+        </div>
+    </div>
+
+    <div class="head-footer"></div>
+
+</div>
+<div class="top-bar"></div>
+
+<div class="main-container">
+    <div class="nav-placeholder"></div>
+    <div class="left-nav-menu">
+
+
+        <div class="nav-item level-1" data-target="section1">
+            <span class="circle"></span>
+            Introduction
+        </div>
+
+
+        <div class="nav-item level-1" data-target="section1">
+            <span class="circle"></span>
+            Identifying Water-Saving Effects in Clothing
+        </div>
+        <div class="nav-item level-2" data-target="section2-1">
+            <span class="circle small"></span>
+            <span class="text2">Logo Recognition</span>
+        </div>
+        <div class="nav-item level-2" data-target="section2-2">
+            <span class="circle small"></span>
+            <span class="text2">Water Saving Data</span>
+        </div>
+        <div class="nav-item level-2" data-target="section2-3">
+            <span class="circle small"></span>
+            <span class="text2">Skeleton Determination</span>
+        </div>
+
+
+        <div class="nav-item level-1" data-target="section3">
+            <span class="circle"></span>
+            Fractal Generation and Pattern Application
+        </div>
+        <div class="nav-item level-2" data-target="section3-1">
+            <span class="circle small"></span>
+            <span class="text2">Generation Principle of Complex Fractals</span>
+        </div>
+        <div class="nav-item level-2" data-target="section3-2">
+            <span class="circle small"></span>
+            <span class="text2">Generation and Application of Fractal Graphs</span>
+        </div>
+
+
+        <div class="nav-item level-1" data-target="section4">
+            <span class="circle"></span>
+            References
+        </div>
+
+
+    </div>
+
+
+    <div class="right-content">
+
+        <div class="progress-indicator">
+            <div class="progress-line">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/lineline.svg" alt="">
+            </div>
+            <img class="progress-pointer" src="https://static.igem.wiki/teams/5855/generalimg/mvsz-half.webp" alt="指示器">
+        </div>
+
+        <h2 class="section-title" id="section1">Introduction</h2>
+
+        <div class="content-section">
+            <img src="https://static.igem.wiki/teams/5855/model/fashion-model/fashion-modeling.webp"
+                alt="Figure | Fashion Modeling Framework Diagram">
+
+            <p class="Figure">Figure 1 | Fashion Modeling Framework Diagram
+            </p>
+            <p>
+                This project utilizes synthetic biology to promote sustainable fashion. We have developed a computer
+                vision system that integrates YOLOv8 and MediaPipe to estimate the area of clothing in real time and
+                quantify the water-saving differences between bacterial cellulose and cotton. We also use fractal
+                geometry to generate digital patterns for textile designs, promoting digital and low-water-consumption
+                fashion innovation.
+            </p>
+
+        </div>
+
+
+
+        <h2 class="section-title" id="section2">Identifying Water-Saving Effects in Clothing</h2>
+
+        <div class="content-section">
+
+            <p>
+                Research shows that garment production—from raw material to finishing—consumes vast amounts of water,
+                yet consumers rarely perceive this hidden usage, contributing to waste and pollution. To address this,
+                we propose a recognition-based solution: using human skeleton measurement to estimate fabric area from
+                body dimensions, with a fixed-size project logo as a portable, recognizable calibration reference that
+                also serves as a brand marker.
+            </p>
+            <h3 class="sub-title" id="section2-1">Logo Recognition</h3>
+
+            <p>
+                We compared ORB feature matching and YOLOv8 for logo recognition, and selected YOLOv8 for deployment
+                based on performance across scenarios.
+            </p>
+            <h4 class="mini-title">ORB Approaches</h4>
+
+            <p>
+                ORB logo recognition combines FAST keypoint detection with BRIEF descriptors to capture image features
+                for object matching and localization. FAST identifies keypoints by comparing pixel brightness around a
+                central pixel.
+            </p>
+
+            <img src="https://static.igem.wiki/teams/5855/model/fashion-model/fast.webp" alt="Figure | FAST technology">
+
+            <p class="Figure">Figure 2 | FAST technology
+            </p>
+            <p>
+                ORB locates the logo by matching keypoints between the target and camera images using RANSAC and
+                homography, working well at close range. However, at long distances, sparse features and unstable
+                matches reduce recognition reliability, limiting practical stability and robustness.
+            </p>
+
+
+            <img src="https://static.igem.wiki/teams/5855/model/fashion-model/orbresult.webp"
+                alt="Figure | ORB Results" style="max-width: 70%;">
+
+            <p class="Figure">Figure 3 | ORB Results
+            </p>
+            <p>
+                Although optimization could be achieved by enhancing the pixel precision of the camera, in practical
+                application, we prioritize algorithms that exhibit strong robustness and low hardware dependency.
+                Consequently, this approach was not ultimately adopted.
+            </p>
+            <h4 class="mini-title">Training YOLOv8</h4>
+
+            <p>
+                We adopted the lightweight, anchor-free YOLOv8 model for its high accuracy, efficiency, and suitability
+                for real-time edge-device deployment.
+            </p>
+            <img src="https://static.igem.wiki/teams/5855/model/fashion-model/yolo-train.webp"
+                alt="Figure | YOLO Model Training Process Diagram" style="max-width: 60%;">
+
+            <p class="Figure">Figure  4 | YOLO Model Training Process Diagram
+            </p>
+            <p>
+                For specific training examples, please refer to the following pdf file:
+            </p>
+
+            <div class="pdf-container">
+                <iframe src="https://static.igem.wiki/teams/5855/model/fashion-model/yolo-pdf-new-compressed.pdf"
+                    frameborder="0"></iframe>
+            </div>
+
+
+            <h4 class="mini-title">Comparison and display of recognition effects</h4>
+
+            <p>
+                The trained YOLOv8 model showed robust recognition at both close and long ranges, outperforming ORB with
+                stable, accurate detection boxes.
+            </p>
+
+            <img src="https://static.igem.wiki/teams/5855/model/fashion-model/yoloresult.webp"
+                alt="Figure | YOLO Results" style="max-width: 70%;">
+
+            <p class="Figure">Figure 5 | YOLO Results
+            </p>
+
+            <p>
+                Considering performance, robustness, and compactness, YOLOv8 outperforms ORB, achieving high-accuracy
+                recognition with small custom datasets and supporting mobile or embedded deployment. It is the chosen
+                solution for this project's logo recognition module.
+            </p>
+
+            <h3 class="sub-title" id="section2-2">Water Saving Data</h3>
+
+            <p>
+                Cotton is one of the most widely used textile fibres, but its cultivation and processing are highly
+                water-intensive, requiring around 8,980 L per kilogram of fibre. In comparison, data from published
+                studies indicate that producing 1 kg of bacterial cellulose (including culture, purification, and
+                post-treatment) consumes only about 102 L of water. This corresponds to just 1.1% of the water footprint
+                of cotton, highlighting the significant sustainability advantage of bacterial cellulose as a potential
+                low-carbon alternative for textile applications.
+            </p>
+
+            <h3 class="sub-title" id="section2-3">Skeleton Determination</h3>
+
+            <p>
+                In order to accurately measure the size of clothes using the camera, this system adopts MediaPipe Pose
+                for human pose estimation. This model is based on a lightweight convolutional neural network
+                architecture and realizes real-time and high-precision detection of human key points.
+            </p>
+
+            <p>
+                Building upon this, we have constructed a multi-dimensional, high-precision clothing size calculation
+                model based on the spatial topological relationships of human keypoints and scaling factors, combined
+                with anthropometric principles from clothing engineering.
+            </p>
+
+            <ul class="uul">
+                <li>
+                    <p>
+                        Shoulder width is measured as the horizontal distance between keypoints 11 and 12, with 20%
+                        looseness compensation. Confidence filtering (≥0.5) and nasal tip (keypoint 0) tilt correction
+                        improve robustness.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Chest circumference: Based on ergonomics and hip circumference estimation, the thoracohip ratio
+                        is set in combination with gender differences (0.85-0.95 for females and 1.0-1.1 for males), and
+                        the final size is obtained by superimposing the bulk coefficient.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Waist circumference: Based on the statistical rule of the waist-to-chest ratio (0.65-0.75 for
+                        females and 0.70-0.80 for males), the chest circumference is calculated and loose compensation
+                        is added.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Thigh circumference: Taking knee width as the proxy index, and mapping it to 20 cm above the
+                        knee in combination with the human body proportion relationship, the actual thigh circumference
+                        is converted. The calculation formula is as follows:
+                    </p>
+                    <p>
+                        $$\text{Actual thigh circumference}=\text{Knee point width}\times1.3~\pm2~cm$$
+                    </p>
+                </li>
+            </ul>
+
+            <p>
+                Firstly, according to the research in clothing engineering, we have designed a matching principle, as
+                shown in the following table:
+            </p>
+
+            <p class="Figure">Table 1 | Principles for Matching Clothing Sizes
+            </p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Size</th>
+                        <th>Function</th>
+                        <th>Degree of influence</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Chest circumference</td>
+                        <td>The primary factor for the fit of a top</td>
+                        <td>65-75%</td>
+                    </tr>
+                    <tr>
+                        <td>Waist circumference</td>
+                        <td>Decide whether the trousers can be worn</td>
+                        <td>55-65%</td>
+                    </tr>
+                    <tr>
+                        <td>Shoulder width</td>
+                        <td>Affect the comfort of the top</td>
+                        <td>25-35%</td>
+                    </tr>
+                    <tr>
+                        <td>Thigh circumference</td>
+                        <td>Affect the freedom of movement of the trousers</td>
+                        <td>35-45%</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p>
+                If a certain size of the user falls within the standard size range, the calculation formula of the
+                matching degree dim score is as follows:
+                $$\text{dim score}=\max\{0,1-\frac{|\text{user value}-\text{mid range}|}{\text{range width}/2}\}$$
+                When the size exceeds the range of the international standard scale, the distance penalty function is
+                used to calculate the matching degree dist score:
+                $$\text{dist score}=\max\{0,1-\frac{\text{distance}}{\text{range width}}\}$$
+                After integrating the matching scores of each size, the system conducts a quality assessment of the
+                recommended sizes based on the following table:
+            </p>
+            <p class="Figure">Table 2 | Matching Quality Assessment Criteria
+            </p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Grade</th>
+                        <th>Conditions</th>
+                        <th>User suggestions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Perfect</td>
+                        <td>All key dimensions are perfectly matched</td>
+                        <td>Strongly recommended</td>
+                    </tr>
+                    <tr>
+                        <td>Good</td>
+                        <td>The core dimensions are matched, and the deviation of the secondary dimensions is less than
+                            two centimeters</td>
+                        <td>It is recommended to pay attention to the secondary dimensions</td>
+                    </tr>
+                    <tr>
+                        <td>Fair</td>
+                        <td>The core dimensions do not match, but the matching degree is greater than 0.6</td>
+                        <td>Caution is advised. It is recommended to check the detailed dimensions</td>
+                    </tr>
+                    <tr>
+                        <td>Poor</td>
+                        <td>The matching degree is less than 0.6</td>
+                        <td>Not recommended. It is suggested to choose other sizes</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p>
+                To visually demonstrate the environmental advantages of bacterial cellulose, we estimated the weight
+                based on the size of the clothing and, based on the water consumption coefficient of the material,
+                compared and calculated the specific water-saving amount of bacterial cellulose relative to cotton
+                fibers.
+            </p>
+
+
+            <p>
+                Users can view real-time detection results and size suggestions through the intuitive interface (Figures
+                1 and 2, switch by pressing "d"), make reliable clothing purchasing decisions, and understand the
+                water-saving effect of bacterial cellulose.
+            </p>
+
+            <img src="https://static.igem.wiki/teams/5855/model/fashion-model/detect-result.webp"
+                alt="Figure | Screenshot of Real-Time Detection" style="max-width: 60%;">
+
+            <p class="Figure">Figure 6 | Screenshot of Real-Time Detection</p>
+            <p>
+                In Figure 1, the quality of the upper garment is detected as "good", while the trousers are judged as
+                "poor" because no nodes were detected. The detection effect is accurate. Figure 2 shows the intelligent
+                matching results, providing users with clear and reliable references for purchasing clothes.
+            </p>
+            <img src="https://static.igem.wiki/teams/5855/model/fashion-model/data-result.webp"
+                alt="Figure | Detailed Size Recommendations" style="max-width: 60%;">
+
+            <p class="Figure">Figure 7 | Detailed Size Recommendations</p>
+            <p>
+                Above picture interface shows the final output of the system's intelligent matching of the
+                multi-dimensional size calculation results with the international scale. It includes the matching score
+                of each size, quality grade and specific size comparison, providing users with clear and reliable
+                references for purchasing clothes.
+            </p>
+
+
+
+        </div>
+
+
+
+        <h2 class="section-title" id="section3">Fractal Generation and Pattern Application</h2>
+
+        <div class="content-section">
+            <p>
+                Textile pattern design holds an important position in modern fashion textile design. Traditional textile
+                pattern design relies on human brain conception to complete, which is time-consuming and has a single
+                form. Fractals, as a new type of graphic generation method, have emerged as The Times require.
+            </p>
+            <p>
+                Fractal diagrams, based on mathematical theories, are programmed and designed by adjusting iterative
+                functions, variation rules, and color parameters, etc., to achieve the visualization of program codes
+                and add new fashion elements to textile pattern design. We utilized the implementation method of fractal
+                graphs on the complex plane in Python. By changing the iterative function and its parameters, we
+                generated different fractal graphs, and then used Photoshop for design, applying the fractal graphs to
+                the design of fashion textile patterns.
+            </p>
+
+
+            <h3 class="sub-title" id="section3-1">Generation Principle of Complex Fractals</h3>
+            <p>
+                The visualization generation of fractal images mainly relies on the escape time algorithm. In complex
+                dynamical fractal systems, the most representative iterative form is $z_{n+1}=f(z_n)$ ,$f$ is usually a
+                polynomial or an analytical function (such as $f(z)=z^m+c$), $c$ is a complex parameter. For a given
+                $c$, the point set generated through this iteration is called the Julia set; When $z_0=0$ is fixed and
+                all sets that make the sequence non-divergent are examined, the Mandelbrot set is obtained.
+            </p>
+            <p>
+                To convert iterative operations on the complex plane into specific calculations of the real and
+                imaginary parts, we need to expand the function over the complex number field, for example:
+                $$z^3=(x+iy)^3=(x^3-3xy^2)+(3x^2y-y^3)$$
+                $$z^4=(x+iy)^4=(x^4-6x^2y^2+y^4)+(4x^3y-4xy^3)$$
+                $$\sin z=\frac12\sin x(e^{-y}+e^y)-\frac{1}{2}\cos x(e^{-y}-e^y)$$
+                $$\cos z=\frac{1}{2}\cos x(e^{-y}+e^y)+\frac12\sin x(e^{-y}-e^y)i$$
+            </p>
+
+            <p>
+                In addition, a modulus threshold $R$ needs to be set. For each grid point, no more than $N_\text{max}$
+                iterations should be performed, and the number of iteration steps maintained before reaching the modulus
+                threshold $R$ should be recorded, that is, the "escape time" :
+                $$
+                img(x,y) = \sum_{n=0}^{N_{\text{max}} - 1} 1_{\{\,|Z_n(x,y)| < R\,\}} $$ Directly using the number of
+                    integer iterations as the coloring index will lead to a significant striping effect. To enhance the
+                    continuity and aesthetic effect of the image, we have introduced the smooth coloring method. For
+                    power function mapping $f(z)=z^m$, the smooth iteration index can be expressed as:
+                    $$v=n+1-\frac{\log(\log|z_n|)}{\log m}$$This formula, through logarithmic scale correction, extends
+                    the number of integer iterations to a real number, thereby eliminating color bands and generating
+                    continuous color transitions. </p>
+
+
+                    <h3 class="sub-title" id="section3-2">Generation and Application of Fractal Graphs</h3>
+
+                    <p>
+                        Based on the above mathematical theories, we have carried out the generation and application
+                        practice of fractal graphs relying on the design of this project. We use black, blue, purple and
+                        light flesh color as the basic colors of the fractal graph. In the Python software, we define
+                        the fractal generation function and batch generation function, randomly select the fractal type
+                        (m-set or j-set) and transformation function and perform iterative calculations to batch
+                        generate a variety of fractal patterns to form a set. The following figure is a component
+                        diagram generated by the code running:
+                    </p>
+                    <img src="https://static.igem.wiki/teams/5855/model/fashion-model/pattern-data.webp"
+                        alt="Figure | Fractal Graphs Generated in Batches" style="max-width: 70%;">
+
+                    <p class="Figure">Figure 8 | Fractal Graphs Generated in Batches</p>
+                    <p>
+                        It can be seen that the generated graphics have a rather unique style, and they contain fine
+                        structures and novel elements, which can bring a fresh visual experience to people. Therefore,
+                        fractal diagrams can be used as new pattern materials in textile pattern design.
+                    </p>
+                    <p>
+                        By performing matting, copying, sorting and splicing on the above patterns, a large number of
+                        innovative fractal patterns can be designed. We selected some high-quality fractal patterns from
+                        them, deepened the design through permutation and combination, and conducted effect simulation
+                        with the help of image processing software Photoshop and Doubao AI. Eventually, these patterns
+                        were applied to clothing and home textile products. The physical presentation effect is shown in
+                        the figure:
+                    </p>
+
+
+                    <img src="https://static.igem.wiki/teams/5855/model/fashion-model/cloths-fig.webp"
+                        alt="Figure | The Simulation Application of Fractal Diagrams on Fabrics" style="max-width: 70%;">
+
+                    <p class="Figure">Figure 9 | The Simulation Application of Fractal Diagrams on Fabrics</p>
+            
+
+
+            <p>
+                Based on the generation principle of fractal graphs on the complex plane, by running the program code
+                multiple times, more creative fractal images can be continuously produced. This process can greatly
+                enrich the material library of fashion textile patterns and provide sufficient inspiration for more
+                subsequent fashion designs. From the perspective of practical application, these fractal patterns
+                perform extremely well on textile objects, with both the visual texture and compatibility meeting
+                expectations. The entire process is in a digital mode, featuring high precision, short cycle and good
+                effect. In conclusion, fractal diagrams not only provide a brand-new tool for textile pattern design,
+                but also help modern textile production models break through traditional thinking, demonstrating broad
+                application prospects in the fashion field.
+            </p>
+        </div>
+
+
+
+        <h2 class="section-title" id="section4">References</h2>
+
+        <div class="content-section">
+
+            <ul class="references">
+                <li><span class="reference-number">[1]</span>Kim J-W, Choi J-Y, Ha E-J, Choi J-H. Human Pose Estimation
+                    Using MediaPipe Pose and Optimization Method Based on a Humanoid Model. <i>Applied sciences</i>,
+                    2023, 13(4): 2700.</li>
+                <li><span class="reference-number">[2]</span>Chapagain A K, et al. The Water Footprint of Cotton
+                    Consumption: An Assessment of the Impact of Worldwide Consumption of Cotton Products on the Water
+                    Resources in the Cotton Producing Countries. <i>Ecological Economics</i>, 2006, 60(1): 186-203.</li>
+                <li><span class="reference-number">[3]</span>Li Z, Liu F, Yang W, et al. A Survey of Convolutional
+                    Neural Networks: Analysis, Applications, and Prospects. <i>IEEE Transactions on Neural Networks and
+                        Learning Systems</i>, 2021, 33(12): 6999-7019.</li>
+                <li><span class="reference-number">[4]</span>Aglave P, Kolkure V S. Implementation of High Performance
+                    Feature Extraction Method Using Oriented Fast and Rotated Brief Algorithm. <i>International Journal
+                        of Research in Engineering and Technology</i>, 2022, 4(2): 394-397.</li>
+                <li><span class="reference-number">[5]</span>Wang S, Yang X. Generation of Fractal Diagrams
+                    on Complex Planes and Their Application in Textiles. <i>Chinese Silk</i>, 2017, 54(08): 56-61.</li>
+                <li><span class="reference-number">[6]</span>Zhang R, Yu S, Qiu H. Iterative Function System
+                    and CAD Application in Textile Industry. <i>Mechanical and Electrical Engineering</i>, 2008, (09):
+                    89-91.</li>
+            </ul>
+
+
+        </div>
+
+    </div>
+</div>
+    <script src="{{ url_for('static',filename='js/infor.js') }}"></script>
+    {% endblock %}

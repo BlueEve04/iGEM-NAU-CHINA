@@ -1,0 +1,196 @@
+{% extends "layout.html" %}
+{% block title %}Safety{% endblock %}
+{% block lead %}This is Safety page{% endblock %}
+
+{% block page_content %}
+
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/infor.css') }}">
+
+<script src="{{ url_for('static',filename='js/lenis.js') }}"></script>
+
+<div class="head-container">
+    <div class="head-header"></div>
+
+    <div class="head-main">
+        <!-- 左侧内容区域 -->
+        <div class="head-left-section">
+            <!-- 丝带图片 -->
+            <div class="head-ribbon">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/bupi.svg" alt="Ribbon"
+                    class="placeholder-img">
+            </div>
+
+            <!-- 剪刀图片 -->
+            <div class="head-scissors">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/jiandao.svg" alt="Scissors"
+                    class="placeholder-img">
+            </div>
+
+            <!-- 标题 -->
+            <div class="head-title">Safety</div>
+
+            <!-- 描述文字 -->
+            <div class="head-description">
+                "Safety is not a fence, but a foundation, woven into every step to ensure our innovation protects as it
+                progresses." <br>— NAU-CHINA
+            </div>
+        </div>
+
+        <!-- 右侧背景图片区域 -->
+        <div class="head-right-section">
+            <img src="https://static.igem.wiki/teams/5855/heroimg/safety2.webp" alt="Classroom Scene"
+                class="background-image">
+            <div class="gradient-overlay"></div>
+        </div>
+    </div>
+
+    <div class="head-footer"></div>
+
+</div>
+<div class="top-bar"></div>
+
+<div class="main-container">
+    <div class="nav-placeholder"></div>
+    <div class="left-nav-menu">
+        <div class="nav-item level-1" data-target="section1">
+            <span class="circle"></span>
+            Prologue
+        </div>
+
+
+        <div class="nav-item level-1" data-target="section2">
+            <span class="circle"></span>
+            Overview
+        </div>
+
+        <div class="nav-item level-1" data-target="section3">
+            <span class="circle"></span>
+            Laboratory Safety
+        </div>
+        <div class="nav-item level-2" data-target="section3-1">
+            <span class="circle small"></span>
+            <span class="text2">Before Starting Our Wet Lab Work</span>
+        </div>
+        <div class="nav-item level-2" data-target="section3-2">
+            <span class="circle small"></span>
+            <span class="text2">When Working in the Laboratory</span>
+        </div>
+        <div class="nav-item level-2" data-target="section3-3">
+            <span class="circle small"></span>
+            <span class="text2">Staff Requirements</span>
+        </div>
+        <div class="nav-item level-2" data-target="section3-4">
+            <span class="circle small"></span>
+            <span class="text2">Hardware Requirements</span>
+        </div>
+        <div class="nav-item level-2" data-target="section3-5">
+            <span class="circle small"></span>
+            <span class="text2">Professional Guidance</span>
+        </div>
+        <div class="nav-item level-2" data-target="section3-6">
+            <span class="circle small"></span>
+            <span class="text2">Germ Information</span>
+        </div>
+        <div class="nav-item level-2" data-target="section3-7">
+            <span class="circle small"></span>
+            <span class="text2">During Experiment</span>
+        </div>
+
+    </div>
+
+
+    <div class="right-content">
+
+        <div class="progress-indicator">
+            <div class="progress-line">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/lineline.svg" alt="">
+            </div>
+            <img class="progress-pointer" src="https://static.igem.wiki/teams/5855/generalimg/mvsz-half.webp"
+                alt="指示器">
+        </div>
+
+        <h2 class="section-title" id="section1">Prologue</h2>
+
+        <div class="content-section">
+            <p>NAU-CHINA always prioritizes the safety of experiments. When planning and experimenting, we will
+                definitely conduct strict risk assessments for all steps. It is vital that scientific research is
+                carried out safely to protect those who work in the lab as well as wider communities.</p>
+            <p>Just like our predecessors, before starting our wet lab work, all members of NAU-CHINA wet lab team
+                members have received laboratory safety training from our experimental directors. This year, our project
+                were carried out mainly in a laboratory classified as biosafety level 1. The equipment used in the
+                laboratory, work space, reagent management are all in full alignment with iGEM's safety rules, all
+                pertinent national laws, and our school's laboratory safety regulations.</p>
+        </div>
+
+        <h2 class="section-title" id="section2">Overview</h2>
+
+        <div class="content-section">
+            <p>Advances in biological life sciences and biotechnology hold great promise for our future, but these same
+                technologies can also possess the capacity to be used in ways that harm us. Therefore, ensuring the safe
+                conduct of scientific research is crucial for protecting both laboratory staff and the broader
+                community.</p>
+        </div>
+
+        <h2 class="section-title" id="section3">Laboratory Safety</h2>
+
+        <div class="content-section">
+            <h3 class="sub-title" id="section3-1">Before Starting Our Wet Lab Work</h3>
+            <p>We received general laboratory safety and safety training: showing us the location of safe showers,
+                eyewashes, spills and hydrants, and emergency evacuation routes. Besides, we have received guidance on
+                appropriate waste sorting, autoclaving and hazardous chemical waste programs.</p>
+
+            <h3 class="sub-title" id="section3-2">When Working in the Laboratory</h3>
+            <p>Before we enter the laboratory, we must first put on the lab coats, gloves, goggles and masks. We are not
+                allowed to eat or drink in the laboratory, and we are not allowed to wear slippers. UV-resistant
+                laboratory goggles must be worn when experimenting with harmful UV rays. In addition, we also have
+                strict regulations on the treatment of experimental waste. All contaminated waste must be disinfected
+                before it can be disposed of. For waste drugs, they are managed by the college.</p>
+
+            <h3 class="sub-title" id="section3-3">Staff Requirements</h3>
+            <p>The entire wet lab members previously worked in a lab with a biosafety level of 1 or 2. Every member
+                entering the laboratory must pass the biosafety and biosecurity exams. Persons who do not comply with
+                laboratory rules will lose their eligibility for experimentation immediately. Most importantly, adequate
+                sleep should be maintained before the experiment.</p>
+
+            <h3 class="sub-title" id="section3-4">Hardware Requirements</h3>
+            <p>Air conditioning, professional equipment, and other equipment are regularly inspected, repaired and
+                replaced. We must fill in the registration form before and after using the instruments.</p>
+
+            <h3 class="sub-title" id="section3-5">Professional Guidance</h3>
+            <p>When dealing with new instruments or equipments, the laboratory safety officer (responsible person)
+                demonstrates the correct use and provides supervision to ensure safe and proper execution. In addition,
+                our PI and instructors will check regularly to correct our mistakes (if there are any mistakes) in time.
+            </p>
+
+            <h3 class="sub-title" id="section3-6">Germ Information</h3>
+            <p>The strains we selected are <i>Escherichia coli</i> BL21(DE3), <i>Escherichia coli</i> DH5α, and
+                <i>Escherichia coli</i> TOP 10 from Vazyme Corporation. <i>Escherichia coli</i> BL21(DE3) is a
+                non-pathogenic engineering strain of <i>Escherichia coli</i> that is close to "WT-wild-type" with less
+                modification. <i>Escherichia coli</i> BL21(DE3) is suitable for high-efficiency prokaryotic expression
+                of genes cloned in expression vectors containing phage T7 lac promoters (such as pET series) and capable
+                to express non-toxic proteins. <i>Escherichia coli</i> DH5α is a mutagenic strain, mainly characterized
+                by its lack of immunity to exogenous DNA. It is a receptive strain capable of taking in exogenous DNA.
+                <i>Escherichia coli</i> TOP10 strain is an engineered K-12 strain used for plasmid cloning. This strain
+                lacks the <i>recA1</i> and <i>endA1</i> genes, eliminating the interference of recombinase and
+                nucleases, and enabling the stable replication of high-copy plasmids.
+            </p>
+
+            <h3 class="sub-title" id="section3-7">During Experiment</h3>
+            <p>Our goal is to construct a temperature-controlled one-pot production platform so as to achieve quick and
+                convenient manufacture of coloured cellulose. Everyone had learned about the appropriate method of
+                operation at first. In addition, the genes of the temperature regulation module, the cellulose synthesis
+                module, the dyeing module, and the waterproof module was synthesized by the company. During the whole
+                experiment phase, we also paid attention not to release the engineered bacteria directly into the
+                environment. Finally, if our products are put into factory production, strict disinfection and
+                sterilization procedures will be carried out to remove the residual bacteria from the products. Thus,
+                these bacteria will not be released into the environment and cause pollution.
+            </p>
+
+        </div>
+
+    </div>
+</div>
+    <script src="{{ url_for('static',filename='js/infor.js') }}"></script>
+
+    {% endblock %}

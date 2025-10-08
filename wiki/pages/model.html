@@ -1,0 +1,185 @@
+{% extends "layout.html" %}
+{% block title %}Overview{% endblock %}
+{% block lead %}This is Overview page{% endblock %}
+
+{% block page_content %}
+
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/infor.css') }}">
+
+<script src="{{ url_for('static',filename='js/lenis.js') }}"></script>
+
+<div class="head-container">
+    <div class="head-header"></div>
+
+    <div class="head-main">
+        <!-- 左侧内容区域 -->
+        <div class="head-left-section">
+            <!-- 丝带图片 -->
+            <div class="head-ribbon">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/bupi.svg" alt="Ribbon" class="placeholder-img">
+            </div>
+
+            <!-- 剪刀图片 -->
+            <div class="head-scissors">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/jiandao.svg" alt="Scissors"
+                    class="placeholder-img">
+            </div>
+            <!-- 标题 -->
+            <div class="head-title">Model</div>
+
+            <!-- 描述文字 -->
+            <div class="head-description">
+                "Modeling, based on math and biology and tied to the project, simulates reactions or structures to guide
+                and verify wet experiments." — NAU-CHINA
+            </div>
+        </div>
+
+        <!-- 右侧背景图片区域 -->
+        <div class="head-right-section">
+            <img src="https://static.igem.wiki/teams/5855/heroimg/overview.webp" alt="Classroom Scene"
+                class="background-image">
+            <div class="gradient-overlay"></div>
+        </div>
+    </div>
+
+    <div class="head-footer"></div>
+
+</div>
+<div class="top-bar"></div>
+
+<div class="main-container">
+    <div class="nav-placeholder"></div>
+    <div class="left-nav-menu">
+        <div class="nav-item level-1" data-target="section1">
+            <span class="circle"></span>
+            Model Overview
+        </div>
+
+        <div class="nav-item level-1" data-target="section2">
+            <span class="circle"></span>
+            Molecular Modeling
+        </div>
+
+        <div class="nav-item level-1" data-target="section3">
+            <span class="circle"></span>
+            Mathematical Modeling
+        </div>
+
+        <div class="nav-item level-1" data-target="section4">
+            <span class="circle"></span>
+            Fashion Modeling
+        </div>
+
+    </div>
+
+
+    <div class="right-content">
+
+        <div class="progress-indicator">
+            <div class="progress-line">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/lineline.svg" alt="">
+            </div>
+            <img class="progress-pointer" src="https://static.igem.wiki/teams/5855/generalimg/mvsz-half.webp" alt="指示器">
+        </div>
+
+        <h2 class="section-title" id="section1">Model Overview</h2>
+
+        <div class="content-section">
+            <p>
+                In the NAU-CHINA 2025 project, we conducted our work from three aspects: molecular modeling,mathematical
+                modeling and fashion modeling. In <b>molecular modeling</b>, we constructed a quantitative model to
+                explore the structure of the FourU switch at different temperatures, providing a theoretical basis for
+                temperature regulation of gene expression. We also predicted the tertiary structure of the protein and
+                conducted molecular dynamics simulations on it, which helps us better understand the structure and
+                properties of the protein used and proves the rationality of the experimental design. In <b>mathematical
+                    modeling</b>, we visualized the role of the cascade system and, in combination with the data from
+                <i>E.coli</i> co-culture experiments, determined the strain interaction types through statistical tests.
+                With the goal of maximizing yield, we designed an interactive co-culture model. Meanwhile, for the
+                staining process of pigments in bacterial cellulose membranes, we also constructed a PDE model to track
+                and simulate the diffusion and adsorption of pigments. In <b>fashion modeling</b>, we combined machine
+                learning algorithms to construct an intelligent size matching model with multi-level scoring. By
+                comparing and visualizing the water-saving effects, we proved that the topic was of great significance.
+                In addition, we also use iterative algorithms to generate fractal diagrams, adding new fashion elements
+                to textile pattern design.
+            </p>
+            <img src="https://static.igem.wiki/teams/5855/model/overview/general-flowchart-new.webp"
+                alt="Figure | Model General Flowchart">
+
+            <p class="Figure">Figure 1 | Model General Flowchart
+            </p>
+        </div>
+
+        <h2 class="section-title" id="section2">Molecular Modeling</h2>
+
+        <div class="content-section">
+
+            <p>
+                We conducted an in-depth analysis of the FourU temperature-sensitive riboswitch and the BslA-dCBM fusion
+                protein. For FourU RNA, we conducted qualitative simulations using RNA Structure to observe the exposure
+                of temperature-dependent SD sequences. On this basis, a quantitative model for thermodynamic and
+                dechaining temperature prediction was further constructed. The predicted dechaining temperature
+                calculated through Python was close to the design target value. For fusion proteins, we used AlphaFold
+                to predict the high-confidence structures of individual domains, and referred to literature to analyze
+                the functional integrity and stability of fusion proteins with the help of the Kabsch algorithm and
+                GROMACS. We also evaluated the optimal number of CBM proteins from multiple dimensions such as binding
+                sites, hydrophobicity, and structural feasibility.
+            </p>
+
+            <p class="readmore">
+                Learn more about <a href="{{ url_for('pages', page='molecular-modeling') }}">Molecular Modeling</a>
+            </p>
+
+        </div>
+
+
+        <h2 class="section-title" id="section3">Mathematical Modeling</h2>
+
+        <div class="content-section">
+            <p>
+                We first explored the role of the cascade system with ODE and performed a sensitivity analysis of the
+                parameters. Subsequently, we obtained data from the wet experimental group, extracted growth parameters
+                and classified the interactions using hypothesis testing and interaction indicators. For the competitive
+                relationship, the Lotka-Volterra model is adopted to calculate the competitiveness. For neutral or
+                reciprocal relationships, quantitative analysis is conducted through relative growth in competitiveness
+                and cooperation efficiency. Subsequently, we established a prediction model and used grid search to
+                optimize the initial inoculation ratio and temperature switching time to achieve the maximum target
+                yield. In addition, we have developed a PDE model that combines FEM and random particle tracking
+                technology to simulate the diffusion or adsorption process of pigments in BC membranes and match the
+                experimental saturation time.
+            </p>
+
+            <p class="readmore">
+                Learn more about <a href="{{ url_for('pages', page='mathematical-modeling') }}">Mathematical
+                    Modeling</a>
+            </p>
+        </div>
+
+
+
+
+        <h2 class="section-title" id="section4">Fashion Modeling</h2>
+
+        <div class="content-section">
+            <p>
+                By comparing different Logo recognition algorithms, we selected YOLOv8 for identification and
+                recognition. Meanwhile, the MediaPipe library was adopted to carry out human bone detection, and
+                based on the principles of anthropometry and the matching degree formula, a dynamic size intelligent
+                matching model supporting multi-level scoring was constructed. To quantify the design advantages, we
+                compared the water consumption in the production of cotton and bacterial cellulose, and identified
+                the core competitiveness of our design over traditional industries. In addition, we have generated
+                the Mandelbrot/Julia set fractal graph in Python using an iterative algorithm, and combined it with
+                Photoshop and AI for optimization simulation. This can be applied in the fields of fashion and home
+                textiles, enriching design materials with a digital, high-precision, and short-cycle creation mode.
+            </p>
+            <p class="readmore">
+                Learn more about <a href="{{ url_for('pages', page='fashion-modeling') }}">Fashion Modeling</a>
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static',filename='js/infor.js') }}"></script>
+{% endblock %}

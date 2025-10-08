@@ -1,0 +1,591 @@
+{% extends "layout.html" %}
+{% block title %}Description{% endblock %}
+{% block lead %}This is Description page{% endblock %}
+
+{% block page_content %}
+
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/infor.css') }}">
+
+<script src="{{ url_for('static',filename='js/lenis.js') }}"></script>
+
+<div class="head-container">
+    <div class="head-header"></div>
+
+    <div class="head-main">
+        <!-- 左侧内容区域 -->
+        <div class="head-left-section">
+            <!-- 丝带图片 -->
+            <div class="head-ribbon">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/bupi.svg" alt="Ribbon" class="placeholder-img">
+            </div>
+
+            <!-- 剪刀图片 -->
+            <div class="head-scissors">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/jiandao.svg" alt="Scissors"
+                    class="placeholder-img">
+            </div>
+
+            <!-- 标题 -->
+            <div class="head-title">Description</div>
+
+            <!-- 描述文字 -->
+            <div class="head-description">
+                "Weaving and dyeing with bacteria, our project is launching a revolution in the fashion industry." —
+                NAU-CHINA
+            </div>
+        </div>
+
+        <!-- 右侧背景图片区域 -->
+        <div class="head-right-section">
+            <img src="https://static.igem.wiki/teams/5855/heroimg/description.webp" alt="Classroom Scene"
+                class="background-image">
+            <div class="gradient-overlay"></div>
+        </div>
+    </div>
+
+    <div class="head-footer"></div>
+
+</div>
+<div class="top-bar"></div>
+
+<div class="main-container">
+    <div class="nav-placeholder"></div>
+    <div class="left-nav-menu">
+        <div class="nav-item level-1" data-target="section1">
+            <span class="circle"></span>
+            Background
+        </div>
+        <div class="nav-item level-2" data-target="section1-1">
+            <span class="circle small"></span>
+            <span class="text2">Inspiration</span>
+        </div>
+        <div class="nav-item level-2" data-target="section1-2">
+            <span class="circle small"></span>
+            <span class="text2">Traditional Textile Industry: A Major Source of Pollution</span>
+        </div>
+        <div class="nav-item level-2" data-target="section1-3">
+            <span class="circle small"></span>
+            <span class="text2">Shortcomings in Current Approaches: Lack of Integration between Bacterial Cellulose
+                Synthesis and Dyeing</span>
+        </div>
+        <div class="nav-item level-2" data-target="section1-4">
+            <span class="circle small"></span>
+            <span class="text2">Our Solution</span>
+        </div>
+
+
+
+        <div class="nav-item level-1" data-target="section2">
+            <span class="circle"></span>
+            Design
+        </div>
+        <div class="nav-item level-2" data-target="section2-1">
+            <span class="circle small"></span>
+            <span class="text2">Overview</span>
+        </div>
+        <div class="nav-item level-2" data-target="section2-2">
+            <span class="circle small"></span>
+            <span class="text2">Temperature Regulation Module</span>
+        </div>
+        <div class="nav-item level-2" data-target="section2-3">
+            <span class="circle small"></span>
+            <span class="text2">Cellulose Synthesis Module</span>
+        </div>
+        <div class="nav-item level-2" data-target="section2-4">
+            <span class="circle small"></span>
+            <span class="text2">Dyeing Module</span>
+        </div>
+        <div class="nav-item level-2" data-target="section2-5">
+            <span class="circle small"></span>
+            <span class="text2">Waterproof Module</span>
+        </div>
+
+
+
+        <div class="nav-item level-1" data-target="section3">
+            <span class="circle"></span>
+            Expectation
+        </div>
+
+
+        <div class="nav-item level-1" data-target="section4">
+            <span class="circle"></span>
+            References
+        </div>
+
+
+    </div>
+
+
+    <div class="right-content">
+
+        <div class="progress-indicator">
+            <div class="progress-line">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/lineline.svg" alt="">
+            </div>
+            <img class="progress-pointer" src="https://static.igem.wiki/teams/5855/generalimg/mvsz-half.webp" alt="指示器">
+        </div>
+
+        <h2 class="section-title" id="section1">Background</h2>
+
+        <div class="content-section">
+            <h3 class="sub-title" id="section1-1">Inspiration</h3>
+            <p>Our project was inspired by a goose with feathers dyed unnatural blue (Figure 1). This scene, beautiful
+                at first glance yet disturbing upon reflection, turned out to be the result of textile dye pollution in
+                the water. The picture shocked us and revealed the hidden cost of the fashion industry. It made us
+                realize how chemical dyes, though common in textiles, can cause severe and irreversible damage to
+                ecosystems. This moment of discovery prompted us to reflect on the textile industry and motivated us to
+                search for a sustainable alternative.</p>
+            <img src="https://static.igem.wiki/teams/5855/description/1.webp"
+                alt="Figure 1. The chemically-dyed blue goose feathers (Photo credit: AP Photo/Andre Penner).">
+            <p class="Figure">Figure 1. The chemically-dyed blue goose feathers (Photo credit: AP Photo/Andre Penner).
+            </p>
+
+
+            <h3 class="sub-title" id="section1-2">Traditional Textile Industry: A Major Source of Pollution</h3>
+            <p>
+                The textile industry is the world's second-largest source of pollution, leaving a substantial ecological
+                footprint<sup>[1]</sup>.
+            </p>
+            <p>
+                The fibers used in textile production primarily fall into two categories: synthetic fiber and natural
+                fiber. Among them, approximately 90% of synthetic fibers are derived from petroleum-based
+                sources<sup>[2]</sup>, with an estimated annual oil consumption of 342 million barrels<sup>[3] </sup>.
+                The manufacturing of these fibers is characterized by intensive energy use, high carbon emissions, and
+                extreme resistance to degradation<sup>[4]</sup>. Current estimates suggest that the textile sector emits
+                around 2.1 billion metric tons of greenhouse gases each year<sup>[5]</sup>. Even more concerning is the
+                fact that synthetic fiber garments contribute to 35% of all microplastics in the ocean <sup>[6]</sup>.
+                With the production of synthetic fibers continuing to rise rapidly, the environmental burden is expected
+                to intensify further in the coming years (Figure 2).
+            </p>
+            <img src="https://static.igem.wiki/teams/5855/description/2.webp"
+                alt="Figure 2. Global population growth and fiber-type-based increase in textile production<sup>[7]</sup>.">
+            <p class="Figure">
+                Figure 2. Global population growth and fiber-type-based increase in textile
+                production<sup>[7]</sup>.
+            </p>
+            <p>
+                In contrast, while natural fibers are biodegradable, their production and utilization are not without
+                significant ecological costs. Studies show that producing one ton of natural fiber from cotton requires
+                approximately 3,644 cubic meters of water. Moreover, cotton farming accounts for about 25% of global
+                insecticide use and over 10% of pesticide consumption worldwide<sup>[8]</sup>. Clearly, both synthetic
+                and natural fibers exact a considerable environmental toll.
+            </p>
+            <p>
+                The widespread use of synthetic dyes, such as azo dyes which release carcinogenic aromatic amines, is
+                another source of pollution<sup>[9]</sup>. Nearly 7 million tons of synthetic dyes are produced globally
+                each year<sup>[10]</sup>. Due to their chemical properties, most of these dyes cannot be effectively
+                removed by conventional wastewater treatment processes<sup>[11]</sup>. As a result, they are frequently
+                discharged into aquatic environments in their original or transformed forms<sup>[12]</sup>. These serious
+                threats to aquatic ecosystems and also endangers human health<sup>[13]</sup>.
+            </p>
+            <p>
+                In light of these multifaceted environmental challenges posed by the traditional textile industry, there
+                is an urgent need to explore environmentally friendly alternatives and accelerate the transition toward
+                a green, low-carbon, and sustainable future.
+            </p>
+
+
+            <h3 class="sub-title" id="section1-3">Shortcomings in Current Approaches: Lack of Integration between
+                Bacterial Cellulose Synthesis and Dyeing</h3>
+            <p>
+                Fortunately, we found an ideal material to replace traditional textile fibers, namely bacterial
+                cellulose. Because of its high purity, nanostructure, high mechanical property, excellent
+                biocompatibility and degradability, bacterial cellulose thus possesses significant advantages in the
+                fields of environmental textiles (Table 1).
+            </p>
+            <p class="Figure">
+                Table 1. Comparison of bacterial cellulose and traditional textile materials.
+            </p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Property</th>
+                        <th>Bacterial Cellulose (BC)</th>
+                        <th>Cotton / Flax (Plant Cellulose)</th>
+                        <th>Polyester (PET)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Origin & purity</td>
+                        <td>Microbial fermentation; high purity<sup>[14]</sup></td>
+                        <td>Agriculture; contains lignin & hemicellulose, requires purification<sup>[14]</sup></td>
+                        <td>Petroleum-derived, synthetic</td>
+                    </tr>
+                    <tr>
+                        <td>Fibril structure</td>
+                        <td>Nanofibers 20–100 nm, highly ordered network<sup>[14]</sup></td>
+                        <td>Larger, less homogeneous microfibrils<sup>[14]</sup></td>
+                        <td>Continuous polymer chains; no fibrous hierarchy</td>
+                    </tr>
+                    <tr>
+                        <td>Mechanical properties</td>
+                        <td>Tensile strength 200–300 MPa; Young's modulus 15–35 GPa<sup>[14]</sup></td>
+                        <td>Tensile strength 287–597 MPa; modulus 5–12 GPa<sup>[14]</sup></td>
+                        <td>Tensile strength ~55–75 MPa; Young's modulus ~2.8–3.1 GPa<sup>[15]</sup></td>
+                    </tr>
+                    <tr>
+                        <td>Biocompatibility</td>
+                        <td>Excellent; already applied in wound dressings and scaffolds<sup>[14]</sup></td>
+                        <td>Good</td>
+                        <td>Poor, requires finishing</td>
+                    </tr>
+                    <tr>
+                        <td>Biodegradability</td>
+                        <td>Fully biodegradable (weeks–months)<sup>[14]</sup></td>
+                        <td>Biodegradable (months)</td>
+                        <td>Very poor (hundreds of years)</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>
+                However, bacterial cellulose produces monochromatic colours, which hinders the promotion of bacterial
+                cellulose in textile and fashion applications<sup>[16]</sup>.
+            </p>
+            <p>
+                To promote the development of bacterial cellulose in the fashion industry, researchers have developed a
+                two-step process for dyeing bacterial cellulose based on <i>Acetobacter xylinum</i>. However, the acidic
+                substances produced by the metabolism of <i>Acetobacter xylinum</i> are not suitable for pigment
+                synthesis<sup>[17, 18]</sup>. Therefore, this process requires the synthesis of bacterial cellulose by
+                <i>Acetobacter xylinum</i> in a specific system at first, and then the obtained cellulose is transferred
+                to an independent dye synthesis system to complete the dyeing process<sup>[19]</sup> (Figure 3). It is
+                evident that, in the two-step process, the multi-stage system transfer and independent operations
+                significantly increase energy consumption and time costs; moreover, the step switching and the discharge
+                of reaction waste increase the burden and cost of waste liquid treatment, which is contrary to the
+                concept of "Environmentally Friendly Fashion" advocated by the public.
+            </p>
+            <img src="https://static.igem.wiki/teams/5855/description/3-1003-1705.webp"
+                alt="Figure 3. Schematic diagram of two-step method<sup>[18]</sup>.">
+            <p class="Figure">
+                Figure 3. Schematic diagram of two-step method<sup>[18]</sup>.
+            </p>
+            <p>
+                Then, an important question emerges from these challenges: is it possible to integrate the dyeing
+                process with fabric synthesis, enabling microorganisms to create textiles that are both visually
+                appealing and sustainable?
+
+            </p>
+            <p>
+                <i>Acetobacter xylinum</i> lacks metabolic pathway diversity and a complete genetic engineering toolkit,
+                and its metabolism acidifies the medium, disrupting pigment synthesis; thus, intrinsic limitations
+                currently hinder integration of cellulose and pigment production. Therefore, <i>Escherichia coli</i>
+                came into our sight. Compared with <i>Acetobacter xylinum</i>, <i>Escherichia coli</i> exhibits rapid
+                growth, high genetic tractability, and broad metabolic versatility (Table 2), which therefore makes it
+                an ideal chassis for integrating bacterial cellulose and pigment production.
+            </p>
+            <p class="Figure">
+                Table 2. Comparison of key characteristics of <i>Escherichia coli</i> and <i>Acetobacter xylinum</i>.
+            </p>
+            <table border="1" cellpadding="5" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Parameter</th>
+                        <th><i>Escherichia coli</i></th>
+                        <th><i>Acetobacter xylinum</i></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Bacterial cellulose yield</td>
+                        <td>~1 g/L (1 day, engineered strain)<sup>[20]</sup></td>
+                        <td>Up to 10 g/L (7–14 days)<sup>[19]</sup></td>
+                    </tr>
+                    <tr>
+                        <td>Dye/pigment synthesis</td>
+                        <td>Competent to produce various pigments (e.g., indoles, anthocyanins)<sup>[21]</sup></td>
+                        <td>Not suitable for certain pigments</td>
+                    </tr>
+                    <tr>
+                        <td>Ease of genetic manipulation</td>
+                        <td>Well-established tools; easy to manipulate (CRISPR, plasmids, promoter libraries available)
+                        </td>
+                        <td>Limited genetic tools; relatively difficult to manipulate</td>
+                    </tr>
+                    <tr>
+                        <td>Growth rate</td>
+                        <td>Fast (generation time ~20-30 min)</td>
+                        <td>Slow (generation time >3-4 h)</td>
+                    </tr>
+                    <tr>
+                        <td>Carbon source preference</td>
+                        <td>A wide range of carbon sources (e.g., glucose, glycerol)</td>
+                        <td>Glucose, mannitol; narrower range</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 class="sub-title" id="section1-4">Our Solution</h3>
+            <p>
+                To handle these problems, NAU-CHINA 2025 established an <i>Escherichia coli</i>–based weaving and dyeing
+                integrated system for one-step synthesis of colored bacterial cellulose via temperature control. This
+                project enabled a customizable and pollution-free dyeing process by expressing natural pigments.
+                Additionally, we covered bacterial cellulose with hydrophobic to form a hydrophobic coating, enhancing
+                the
+                waterproof performance of the fabric. We hoped that such solution would alleviate the current crisis in
+                the
+                fashion industry and promote the coexistence of environmental protection and fashion.
+            </p>
+        </div>
+
+
+        <h2 class="section-title" id="section2">Design</h2>
+
+        <div class="content-section">
+            <h3 class="sub-title" id="section2-1">Overview</h3>
+            <p>
+                The complexity of the traditional two-step coloured bacterial cellulose production strategy blocks its
+                further development to a new environmentally friendly fashion alternative<sup>[19]</sup>. Therefore, we
+                constructed a temperature-controlled one-pot production platform which consisted of four parts:
+                temperature regulation module, cellulose synthesis module, dyeing module and waterproof module. In the
+                future, we hope to apply our design in industry to promote fashion to a new generation (Figure 4).
+            </p>
+            <img src="https://static.igem.wiki/teams/5855/description/4.webp"
+                alt="Figure 4. The graphic abstract of temperature-controlled one-step synthesis of colored bacterial cellulose in engineered bacteria.">
+            <p class="Figure">
+                Figure 4. The graphic abstract of temperature-controlled one-step synthesis of colored bacterial
+                cellulose in engineered bacteria.
+            </p>
+            <h3 class="sub-title" id="section2-2">Temperature Regulation Module</h3>
+            <p>
+                To precisely control the whole process, we integrated the thermo-sensitive sensor with our one-pot
+                strategy. Our team placed CI857, a temperature-associated transcriptional regulator derived from
+                bacteriophage <i>λ</i><sup>[22]</sup>, under the control of a constitutive promoter
+                P<sub>BBa_J23119</sub>.
+            </p>
+            <p>
+                At 25°C, CI857 monomers polymerize to form dimers that bind to the <i>R</i> promoter region, while the
+                FourU RNA thermometer adopts a stem-loop structure<sup>[23]</sup>, cooperatively preventing the
+                expression of the downstream <i>phlF</i> which encodes PhlF, a TetR-family repressor towards <i>phlF</i>
+                promoter<sup>[22]</sup>. The inhibition of the repressor activates the cellulose synthesis process
+                guided by the <i>phlF</i> promoter (Figure 5).
+            </p>
+            <img src="https://static.igem.wiki/teams/5855/description/5.webp"
+                alt="Figure 5. The mechanism of <i>cI857</i> and <i>FourU</i><sup>[23]</sup> and the gene circuit of the temperature regulation module and its realization at 25°C.">
+            <p class="Figure">
+                Figure 5. The mechanism of <i>cI857</i> and <i>FourU</i><sup>[23]</sup> and the gene circuit of the
+                temperature regulation module and its realization at 25°C.
+            </p>
+            <p>
+                In contrast, at 37°C, with the dissociation of CI857 dimers and the stem-loop structure of
+                FourU<sup>[22,
+                    23]</sup>, <i>R</i> promoter starts the transcription of <i>phlF</i>, restraining its corresponding
+                promoter<sup>[22]</sup>, which terminates the cellulose production module and initiates the dyeing part
+                (Figure 6).
+            </p>
+            <img src="https://static.igem.wiki/teams/5855/description/6.webp"
+                alt="Figure 6. The gene circuit of the temperature regulation module and its realization at 37°C.">
+            <p class="Figure">
+                Figure 6. The gene circuit of the temperature regulation module and its realization at 37°C.
+            </p>
+
+            <h3 class="sub-title" id="section2-3">Cellulose Synthesis Module</h3>
+            <p>
+                We introduced the bacterial cellulose synthase (bcs) operon from <i>Komagataeibacter sucrofermentans</i>
+                to leverage <i>Escherichia coli</i> to produce bacterial cellulose. The operon is primarily comprised of
+                4 genes: <i>bcsA</i>, <i>bcsB</i>, <i>bcsC</i> and <i>bcsD</i>. After the cellulose biosynthesis
+                regulatory protein BcsB binds to the cyclic di-GMP-positive effector, the main bacterial cellulose
+                synthase enzyme encoded by <i>bcsA</i> incorporates UDP glucose units in the cytoplasm into a 1,4-glucan
+                cellulose chain through periplasm where BcsD crystallizes four glucan chains and at last, BcsC exports
+                the bacterial cellulose micro-fibrils into the extracellular space (Figure 7)<sup>[24]</sup>.
+            </p>
+
+            <img src="https://static.igem.wiki/teams/5855/description/7-1003-1703.webp"
+                alt="Figure 7. The mechanism of bcs operon that produces bacterial cellulose from UDP-glucose<sup>[24]</sup>.">
+            <p class="Figure">
+               Figure 7. Genetic organization of <i>bcs</i> operon<sup>[1]</sup><br>When BcsA (green) is activated by c-di-GMP, it incorporates glucose units into a cellulose chain in the cytoplasm using UDP glucose as a substrate. BcsB (blue) guides the glucan chain through the periplasm; BcsD (orange) crystallizes four glucan chains in the periplasm, and finally, BcsC (gray) exports the BC micro-fibrils into the extracellular space.
+            </p>
+
+            <p>
+                To enlarge the production, we introduced a cyclic amplification circuit based on the <i>luxI/luxR</i>
+                quorum sensing system. When the translation of <i>phlF</i> is suppressed, the LuxI enzyme catalyzes the
+                synthesis of acyl-serine lactone (AHL) molecules. The combination of AHL and its receptor protein LuxR
+                renders the efficient expression of the ­<i>lux</i> promoter. As we put another <i>luxI</i> gene after
+                the promoter, more AHL molecules are generated to bind to the LuxR receptor, which realizes the cyclic
+                amplification effect (Figure 8a)<sup>[25]</sup>. Thus, a tremendous number of σ factors encoded by
+                <i>ECF11_3726</i> accumulates inside cells, activating the <i>ecf11_3726</i> promoter that starts the
+                expression of the <i>bcs</i> gene cluster (Figure 8b)<sup>[26]</sup>.
+            </p>
+
+            <img src="https://static.igem.wiki/teams/5855/description/8-1003-1709.webp"
+                alt="Figure 8. Amplifier in bacterial cellulose production.">
+            <p class="Figure">
+                Figure 8. Amplifier in bacterial cellulose production.
+            </p>
+            <h3 class="sub-title" id="section2-4">Dyeing Module</h3>
+            <p>
+                Different colours are necessary for manufacturing clothes and we found two pigments that enable the
+                dyeing of bacterial cellulose: eumelanin and indigo.
+            </p>
+            <p>
+                As for eumelanin synthesis, tyrosinase1 (TyrBm) from <i>Bacillus megaterium</i> catalyzes the
+                hydroxylation of L-tyrosine to L-DOPA and the conversion from L-DOPA to dopaquinone which is oxidized to
+                eumelanin spontaneously in the presence of oxygen (Figure 9)<sup>[19]</sup>.
+            </p>
+
+            <img src="https://static.igem.wiki/teams/5855/description/9-1003-2101.webp"
+                alt="Figure 9. The mechanism of TyrBm that catalyzes the transformation of L-tyrosine to dopaquinone<sup>[19]</sup>.">
+            <p class="Figure">
+                Figure 9. The mechanism of TyrBm that catalyzes the transformation of L-tyrosine to
+                dopaquinone<sup>[19]</sup>.
+            </p>
+            <p>
+                With regard to the production of indigo, we employ CYP102A, a kind of cytochrome from <i>Streptomyces
+                    cattleya</i> that assists C-5 specific hydroxylation of indole produced by <i>Escherichia coli</i>
+                through tryptophan to 3-hydroxylation with NADPH as coenzyme, resulting in indigo production (Figure
+                10)<sup>[27, 28]</sup>.
+            </p>
+
+            <img src="https://static.igem.wiki/teams/5855/result/figure-18-01.webp"
+                alt="Figure 10. The mechanism of CYP102A that catalyzes the transformation of indole to 3-hydroxyindole<sup>[28]</sup>.">
+            <p class="Figure">
+                Figure 10. The mechanism of CYP102A that catalyzes the transformation of indole to
+                3-hydroxyindole<sup>[28]</sup>.
+            </p>
+
+
+            <h3 class="sub-title" id="section2-5">Waterproof Module</h3>
+            <p>
+                Besides the colourful appearance, practical functions such as hydrophobicity attach the same importance.
+                Thus, we engineered a biofilm-surface layer protein A with a double cellulose binding module (BslA-dCBM)
+                from <i>Bacillus subtilis</i> to connect the recombinant protein with the cellulose (Figure
+                11b)<sup>[29]</sup>. Once induced by IPTG, T7 promoter starts the expression of <i>bslA-dcbm</i>, hence
+                forming a waterproof coat over our bio-based textiles (Figure 11a).
+            </p>
+
+            <img src="https://static.igem.wiki/teams/5855/description/11-1008-1646.avif" alt="Figure 11. The implementation and circuit of the waterproof module.
+a. Ideal interaction of BslA-CBMs with BC fibres. b. The gene circuit of the waterproof module<sup>[30]</sup>.">
+            <p class="Figure">
+                Figure 11. The implementation and circuit of the waterproof module.
+                <br>a. The gene circuit of the waterproof module.
+                b. Ideal interaction of BslA-CBMs with BC fibres<sup>[30]</sup>.
+
+            </p>
+
+        </div>
+
+
+
+        <h2 class="section-title" id="section3">Expectation</h2>
+
+        <div class="content-section">
+            <p>
+                Our project aims to develop an integrated temperature-controlled weaving and dyeing system, which
+                enables bacterial cellulose production and dyeing in one same pot by setting different temperatures.
+                Additionally, we look forward to covering our dyed substrate with recombinant hydrophobic protein
+                coatings to endow the fabric with more functions so as to better adapt to various environments. To sum
+                up, our project is dedicated to providing new solutions to the challenges in bacterial cellulose-based
+                items production in the fashion industry, promoting the commercialization of environmentally textile
+                production. In the future, we anticipate synthesizing more kinds of pigments based on customers' demands
+                and modify the products with abrasive resistance, breathability and other characteristics in order to
+                produce fabrics that combine aesthetic appeal with practicability.
+            </p>
+        </div>
+
+
+        <h2 class="section-title" id="section4">References</h2>
+
+        <div class="content-section">
+            <ul class="references">
+                <li><span class="reference-number">[1]</span>Zhao J, Xu Q. Pricing and inventory decisions for the
+                    apparel industry under a carbon neutrality target with green investments and recycling efforts[J].
+                    Sustainability, 2024, 16(14): 6038.</li>
+                <li><span class="reference-number">[2]</span>Bick R, Halsey E, Ekenga C C. The global environmental
+                    injustice of fast fashion[J]. Environmental Health, 2018, 17(1): 92.</li>
+                <li><span class="reference-number">[3]</span>Goldsworthy C. 342 million barrels of oil are used every
+                    year to make synthetic fibre[EB]. (2024-05-27).
+                    https://thefashionadvocate.com/blogs/sustainable-business/342-million-barrels-of-oil-are-used-every-year-to-make-synthetic-fibres-like-polyester.
+                </li>
+                <li><span class="reference-number">[4]</span>Uniform Market. Environmental impact of fast fashion
+                    statistics (2025)[EB]. (2025-05-28).
+                    https://www.uniformmarket.com/statistics/fast-fashion-statistics.</li>
+                <li><span class="reference-number">[5]</span>Li Z, Zhou Y, Zhao M, et al. The carbon footprint of fast
+                    fashion consumption and mitigation strategies-a case study of jeans[J]. Science of the Total
+                    Environment, 2024, 924: 171508.</li>
+                <li><span class="reference-number">[6]</span>Henry B, Laitala K, Klepp I G. Microfibres from apparel and
+                    home textiles: Prospects for including microplastics in environmental sustainability assessment[J].
+                    Science of the Total Environment, 2019, 652: 483-494.</li>
+                <li><span class="reference-number">[7]</span>Niinimäki K, Peters G, Dahlbo H, et al. The environmental
+                    price of fast fashion[J]. Nature Reviews Earth & Environment, 2020, 1(4): 189-200.</li>
+                <li><span class="reference-number">[8]</span>Mukherjee S. Environmental and social impact of fashion:
+                    Towards an eco-friendly, ethical fashion[J]. Journal of Interdisciplinary and Multidisciplinary
+                    Research, 2023, 9(9): 22-35.</li>
+                <li><span class="reference-number">[9]</span>Parida V K, Singh N, Priyadarshini M, et al. Insights into
+                    the synthetic dye contamination in textile wastewater: Impacts on aquatic ecosystems and human
+                    health, and eco-friendly remediation strategies for environmental sustainability[J]. Journal of
+                    Industrial and Engineering Chemistry, 2025, 150: 247-264.</li>
+                <li><span class="reference-number">[10]</span>Dutta S, Adhikary S, Bhattacharya S, et al. Contamination
+                    of textile dyes in aquatic environment: Adverse impacts on aquatic ecosystem and human health, and
+                    its management using bioremediation[J]. Journal of Environmental Management, 2024, 353: 120103.</li>
+                <li><span class="reference-number">[11]</span>Parida V K, Singh N, Priyadarshini M, et al. Insights into
+                    the synthetic dye contamination in textile wastewater: Impacts on aquatic ecosystems and human
+                    health, and eco-friendly remediation strategies for environmental sustainability[J]. Journal of
+                    Industrial and Engineering Chemistry, 2025, 150: 247-264.</li>
+                <li><span class="reference-number">[12]</span>Dutta S, Adhikary S, Bhattacharya S, et al. Contamination
+                    of textile dyes in aquatic environment: Adverse impacts on aquatic ecosystem and human health, and
+                    its management using bioremediation[J]. Journal of Environmental Management, 2024, 353: 120103.</li>
+                <li><span class="reference-number">[13]</span>Parida V K, Saidulu D, Majumder A, et al. Emerging
+                    contaminants in wastewater: A critical review on occurrence, existing legislations, risk assessment,
+                    and sustainable treatment alternatives[J]. Journal of Environmental Chemical Engineering, 2021,
+                    9(5): 105966.</li>
+                <li><span class="reference-number">[14]</span>Klemm D, Heublein B, Fink H P, et al. Cellulose:
+                    fascinating biopolymer and sustainable raw material[J]. Angewandte Chemie (International Ed. in
+                    English), 2005, 44(22): 3358-3393.</li>
+                <li><span class="reference-number">[15]</span>Polyethylene terephthalate[EB]. San Francisco: Wikipedia,
+                    2025-08-24 [2025-08-29].
+                    https://en.wikipedia.org/wiki/Polyethylene_terephthalate?utm_source=chatgpt.com#Physical_properties.
+                </li>
+                <li><span class="reference-number">[16]</span>Rathinamoorthy R. Influence of drying method on the
+                    properties of bacterial cellulose nonwovens – review on the textile and fashion application
+                    potential[J]. Journal of Natural Fibers, 2022, 19(16): 12596-12613.</li>
+                <li><span class="reference-number">[17]</span>Zahan K A, Pa'e N, Muhamad I I. Monitoring the effect of
+                    pH on bacterial cellulose production and <i>Acetobacter xylinum</i> 0416 growth in a rotary discs
+                    reactor[J]. Arabian Journal for Science and Engineering, 2015, 40(7): 1881-1885.</li>
+                <li><span class="reference-number">[18]</span>Shuster V, Fishman A. Isolation, cloning and
+                    characterization of a tyrosinase with improved activity in organic solvents from <i>Bacillus
+                        megaterium</i>[J]. Microbial Physiology, 2009, 17(4): 188-200.</li>
+                <li><span class="reference-number">[19]</span>Walker K T, Li I S, Keane J, et al. Self-pigmenting
+                    textiles grown from cellulose-producing bacteria with engineered tyrosinase expression[J]. Nature
+                    Biotechnology, 2025, 43(3): 345-354.</li>
+                <li><span class="reference-number">[20]</span>Buldum G, Bismarck A, Mantalaris A. Recombinant
+                    biosynthesis of bacterial cellulose in genetically modified <i>Escherichia coli</i>[J]. Bioprocess
+                    and Biosystems Engineering, 2018, 41(2): 265-279.</li>
+                <li><span class="reference-number">[21]</span>Kim K, Shim K, Wang Y W, et al. Synthetic biology
+                    strategies for the production of natural colorants and their non-natural derivatives[J]. ACS
+                    Synthetic Biology, 2025, 14(3): 662-676.</li>
+                <li><span class="reference-number">[22]</span>Wang X, Chen G Q, et al. Reversible thermal regulation for
+                    bifunctional dynamic control of gene expression in <i>Escherichia coli</i>[J]. Nature
+                    Communications, 2021, 12: 1411.</li>
+                <li><span class="reference-number">[23]</span>Jiang S, Yuan J F, et al. Genetically encoded biosensors
+                    or constrained biological functions in probiotic <i>Escherichia coli</i> Nissle[J]. ACS Synthetic
+                    Biology, 2025, 14: 296-303.</li>
+                <li><span class="reference-number">[24]</span>Al-Janabi S S, El-Ghwas D E, et al. Stable, efficient, and
+                    cost-effective system for the biosynthesis of recombinant bacterial cellulose in <i>Escherichia
+                        coli</i> DH5α platform[J]. Journal of Genetic Engineering and Biotechnology, 2022, 20: 90.</li>
+                <li><span class="reference-number">[25]</span>Wang W J, Li X Q, et al. <i>E. coli</i> biosensor based on
+                    modular GFP and <i>luxI/luxR</i> cyclic amplification circuit for sensitive detection of lysine[J].
+                    Analytical and Bioanalytical Chemistry, 2022, 414: 8299-8307.</li>
+                <li><span class="reference-number">[26]</span>Rhodius V A, Viogt C A, et al. Design of orthogonal
+                    genetic switches based on a crosstalk map of rs, anti-rs, and promoters[J]. Molecular Systems
+                    Biology, 9: 702.</li>
+                <li><span class="reference-number">[27]</span>Kim J, Kim B G, et al. <i>In vitro</i> characterization of
+                    CYP102G4 from <i>Streptomyces cattleya</i>: A self-sufficient P450 naturally producing indigo[J].
+                    Biochimica et Biophysica Acta (BBA) - Proteins and Proteomics, 2018, 1866(1): 60-67.</li>
+                <li><span class="reference-number">[28]</span>Kim H J, Choi K Y, et al. Biosynthesis of indigo in
+                    <i>Escherichia coli</i> expressing self-sufficient CYP102A from <i>Streptomyces cattleya</i>[J].
+                    Dyes and Pigments, 2017, 140: 29-35.</li>
+                <li><span class="reference-number">[29]</span>Gilmour K A, Zhang M, et al. Environmentally conscious
+                    hydrophobic spray coatings on bacterial cellulose for sustainable and reusable textiles[J]. Journal
+                    of Cleaner Production, 2025, 514: 145775.</li>
+                <li><span class="reference-number">[30]</span>Gilmour K A, Zhang M, et al. Biofilm inspired fabrication
+                    of functional bacterial cellulose through ex-situ and in-situ approaches[J]. Carbohydrate Polymers,
+                    2023, 304: 120482.</li>
+            </ul>
+        </div>
+
+    </div>
+</div>
+    <script src="{{ url_for('static',filename='js/infor.js') }}"></script>
+    {% endblock %}

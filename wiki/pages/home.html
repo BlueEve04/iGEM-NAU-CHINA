@@ -1,0 +1,197 @@
+{% extends "layout.html" %}
+
+{% block title %}Home{% endblock %}
+{% block lead %}This is Home page{% endblock %}
+{% block page_content %}
+<script src="{{ url_for('static', filename='js/lenis.js') }}"></script>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}" xmlns="" xmlns="">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/aos.css') }}" xmlns="" xmlns="">
+<div id="washing-info-box" style="opacity:0; pointer-events:none;">
+    <div class="washing-info-text">
+        Synthetic fibers account for
+        <span class="washing-info-num" style="color:#ec8e26;font-weight:bold;">35%</span> of marine microplastics,<br>
+        and these tiny particles
+        <br> flow quietly into rivers and oceans during laundry.
+    </div>
+</div>
+<!--<div class="bg-hero-container">-->
+<!--   <img src="https://static.igem.wiki/teams/5855/home/top-0-0.webp" class="top_img" alt="头图"/>-->
+<!--    <img src="https://static.igem.wiki/teams/5855/home/top-2.webp" class="top_img" alt="头图"/>-->
+<!--    <img src="https://static.igem.wiki/teams/5855/home/top-4-0.webp" class="top_img" alt="头图"/>-->
+<!--</div>-->
+<div class="bg-hero-container">
+   <img src="https://static.igem.wiki/teams/5855/home/tt1.svg" class="top_img1 tt1-scale" alt="头图"/>
+    <img src="https://static.igem.wiki/teams/5855/home/tt2.svg" class="top_img2 tt2-shake" alt="头图"/>
+    <img src="https://static.igem.wiki/teams/5855/home/tt3.webp" class="top_img_txt" alt="头图"/>
+</div>
+<div class="sect-container">
+    <img src="https://static.igem.wiki/teams/5855/home/person-opa.webp" class="sect1-person" alt="sect-1-person" />
+    <img src="https://static.igem.wiki/teams/5855/home/shadow-changed.webp" class="sect1-shadow" alt="sect1-shadow" />
+    <div class="sect1-person-text" data-aos="fade-up" data-aos-duration="300">When we put on our clothes,<br>have we ever wondered <br><yellow>where</yellow> they come from and <br><yellow>what</yellow> they take away?</div>
+    <div class="sect1-base-stack">
+            <img src="https://static.igem.wiki/teams/5855/home/clothes-final.webp" class="sect1-clothes" alt="clothes" />
+            <img src="https://static.igem.wiki/teams/5855/home/bottom-base.webp" class="base-bottom" alt="base-bottom" />
+            <div class="base-scroll-wrap">
+                <div class="ground-strip"></div>
+                <div class="cloud-strip"></div>
+            </div>
+<!--            <img src="https://static.igem.wiki/teams/5855/home/mask-eth.webp" class="base-mask" alt="base-mask" style="position:absolute;left:0;top:0;width:100%;height:65vh;z-index:9;pointer-events:none;" />-->
+            <img src="https://static.igem.wiki/teams/5855/home/top.webp" class="base-top" alt="base-top"/>
+            <img src="https://static.igem.wiki/teams/5855/home/tr-final.webp" class="sect1-tr" alt="tr" />
+    </div>
+
+    <div class="sect1-earth-desc" data-aos="fade-in" data-aos-duration="300">
+        <large-Grey >The fashion industry</large-Grey><br> emits about <yellow-big>2100 million</yellow-big> metric tons of <br>greenhouse gases emissions and<br>  consumes <yellow-big>342 million</yellow-big> barrels of oil annually.
+    </div>
+    <div class="sect1-factory-stack">
+        <div class="sect1-factory-imgs">
+            <img src="https://static.igem.wiki/teams/5855/home/factory.webp" class="sect1-factory" alt="factory" />
+            <img src="https://static.igem.wiki/teams/5855/home/factory2.webp" class="sect1-factory2" alt="factory2" />
+        </div>
+        <div class="gnd-factory-desc" >
+            Synthetic fibers are difficult to degrade<br>
+            and take <yellow><em>several decades</em></yellow><br>
+            to <yellow><em>over a century</em></yellow><br>
+            to break down in nature.
+        </div>
+        <img src="https://static.igem.wiki/teams/5855/home/gnd-factory.webp" class="sect1-gnd-factory" alt="gnd-factory" />
+        <img id="washing-img" src="https://static.igem.wiki/teams/5855/home/washing.webp" alt="washing" data-aos="fade-up" data-aos-duration="300"/>
+        <img id="bubble-img" src="https://static.igem.wiki/teams/5855/home/bubble.webp" alt="bubble" />
+        <img id="bubble-img1" src="https://static.igem.wiki/teams/5855/home/bubble.webp" alt="bubble" />
+        <img id="bubble-img2" src="https://static.igem.wiki/teams/5855/home/bubble.webp" alt="bubble" />
+        <div id="bubble-particles"></div>
+        <canvas id="wave-canvas"></canvas>
+        <div id="wave-bg-box">
+            <img id="fish-img" src="https://static.igem.wiki/teams/5855/home/fish-final.webp" alt="fish" />
+            <img id="tort-img" src="https://static.igem.wiki/teams/5855/home/tort-final.webp" alt="tort" />
+        </div>
+
+    </div>
+    <img id="cl-final-dropped" src="https://static.igem.wiki/teams/5855/home/cl-final-dropped.webp" alt="cl-final-dropped" />
+
+    <div class="cotton-section">
+        <img class="cotton-img" src="https://static.igem.wiki/teams/5855/home/cotton.webp" alt="cotton" data-aos="fade-up" data-aos-duration="300"/>
+        <div class="cotton-desc" data-aos="fade-up" data-aos-duration="300">
+            While natural fibers like cotton are biodegradable, their large-scale cultivation still consumes significant amounts of water and pesticides.
+        </div>
+        <div class="cotton-stack">
+            <img class="cotton-gnd-final" src="https://static.igem.wiki/teams/5855/home/cotton-gnd-final2.webp" alt="cotton-gnd" />
+            <img class="cotton-stick" src="https://static.igem.wiki/teams/5855/home/stick.webp" alt="stick" />
+            <img class="cotton-man" src="https://static.igem.wiki/teams/5855/home/man-final.webp" alt="man-final" />
+
+            <div class="cotton-tower-num"><span id="cotton-tower-num-value">0</span> L <br>WATER</div>
+        </div>
+    </div>
+    <div class="pollution">
+        <div class="pollution-text" data-aos="fade-up" data-aos-duration="300">
+            Furthermore, traditional dyeing relies on heavy metals and carcinogenic aromatic amines.<br>
+            pollute water bodies <br>
+            threaten ecosystems
+        </div>
+        <div class="pollution-img-wrap">
+            <img class="pollution-f2f" src="https://static.igem.wiki/teams/5855/home/f2f.webp" alt="f2f" />
+            <img class="pollution-img" src="https://static.igem.wiki/teams/5855/home/pollute2.webp" alt="pollute" data-aos="fade-up" data-aos-duration="300" />
+
+            <div class="pollution-popa1">
+              <img class="popa-jitter-inner" src="https://static.igem.wiki/teams/5855/home/pt1.webp" alt="popa1" />
+            </div>
+            <div class="pollution-popa2">
+              <img class="popa-jitter-inner" src="https://static.igem.wiki/teams/5855/home/pt2.webp" alt="popa2" />
+            </div>
+        </div>
+    </div>
+    <!-- 新增：菌产纤维素与天然色素说明及叠加图片 -->
+    <div class="bc-summary-section">
+        <div class="bc-summary-text" data-aos="fade-up" data-aos-duration="300">
+            <grey-small>Current work has used</grey-small><yellow-large> <i>Komagataeibacter</i> </yellow-large><grey-small>to produce pollution-free bacterial cellulose and synthesize natural pigments via </grey-small><yellow-large>a two-step method.</yellow-large>
+        </div>
+        <div class="bc-summary-imgs">
+            <img src="https://static.igem.wiki/teams/5855/home/pp1.webp" alt="pp1" class="bc-summary-img pp-img pp1" />
+            <img src="https://static.igem.wiki/teams/5855/home/pp2.webp" alt="pp2" class="bc-summary-img pp-img pp2" />
+            <img src="https://static.igem.wiki/teams/5855/home/pp3.webp" alt="pp3" class="bc-summary-img pp-img pp3" />
+            <img src="https://static.igem.wiki/teams/5855/home/pp4.webp" alt="pp4" class="bc-summary-img pp-img pp4" />
+        </div>
+        <div class="summary-info-box">
+            <p class="summary-info-box-text" data-aos="fade-in" data-aos-duration="300">However, the <yellow-large>separation</yellow-large> of production and dyeing<br> still requires <yellow-large>energy </yellow-large>consumption, <br><yellow-large>water </yellow-large>consumption, and <yellow-large>additional steps.</yellow-large></p>
+        </div>
+        <!-- 横向logo容器，居中显示 -->
+        <div class="summary-logo-row">
+            <img src="https://static.igem.wiki/teams/5855/home/r1.webp" alt="logo1" class="summary-logo" data-aos="fade-up" data-aos-duration="300"/>
+            <img src="https://static.igem.wiki/teams/5855/home/r2.webp" alt="logo2" class="summary-logo" data-aos="fade-up" data-aos-duration="300"/>
+            <img src="https://static.igem.wiki/teams/5855/home/r3.webp" alt="logo3" class="summary-logo" data-aos="fade-up" data-aos-duration="300"/>
+        </div>
+    </div>
+    <div class="sect-solution">
+        <div class="solution-0">
+          <div class="solution-0-flex">
+            <div class="solution-0-left" data-aos="fade-right" data-aos-duration="300">
+                <grey-large>Worry no more<br>————we've <span><yellow-large class="animate-text">got the answer!</yellow-large></span></grey-large>
+            </div>
+            <div class="solution-0-right">
+              <div class="solution-0-img-stack">
+                <img src="https://static.igem.wiki/teams/5855/home/people-right.webp" class="solution-0-img people-img" alt="people" data-aos="fade-left" data-aos-duration="300"/>
+                <img src="https://static.igem.wiki/teams/5855/home/light-off.webp" class="solution-0-img light-img" alt="light" data-aos="fade-left" data-aos-duration="300"/>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="solution-1">
+          <div class="solution-1-flex">
+            <div class="solution-1-left">
+              <img src="https://static.igem.wiki/teams/5855/home/people-left.webp" class="solution-1-img people-left-img" alt="people-left" data-aos="fade-right" data-aos-duration="300"/>
+            </div>
+            <div class="solution-1-right" data-aos="fade-left" data-aos-duration="300">
+                <grey-small>We've designed an <i>E. coli</i>-based </grey-small><yellow-large>temperature-controlled</yellow-large><br><yellow-large> "one-step weaving and dyeing system"</yellow-large> <br><grey-small>that colors cellulose as it forms.</grey-small>
+            </div>
+          </div>
+        </div>
+        <div class="bottle-change">
+          <div class="bottle-img-stack">
+            <img src="https://static.igem.wiki/teams/5855/home/bottom-bottle.webp" class="bottle-img bottle-bottom" alt="bottle-bottom" />
+            <img src="https://static.igem.wiki/teams/5855/home/bact.webp" class="bottle-img bottle-bact" alt="bottle-bact" />
+            <img src="https://static.igem.wiki/teams/5855/home/fiber.webp" class="bottle-img bottle-fiber" alt="bottle-fiber" />
+          </div>
+          <div class="mount-mach-stack">
+            <img src="https://static.igem.wiki/teams/5855/home/mount.webp" class="mount-img" alt="mount" />
+            <img src="https://static.igem.wiki/teams/5855/home/fobbid.webp" class="mount-fobbid" alt="mount-fobbid" />
+            <img src="https://static.igem.wiki/teams/5855/home/mach.webp" class="mach-img" alt="mach" />
+            <img src="https://static.igem.wiki/teams/5855/home/fobbid.webp" class="mach-fobbid" alt="mach-fobbid" />
+            <div class="mount-mach-desc" data-aos="fade-up" data-aos-duration="300">
+              <grey-small>Compared with traditional processes,</grey-small><br> <grey-small>our system can significantly </grey-small><br><yellow-large>reduce water consumption</yellow-large> <br><yellow-large>and chemical emissions.</yellow-large>
+            </div>
+          </div>
+        </div>
+        <div class="bttr-btcl-row">
+          <img src="https://static.igem.wiki/teams/5855/home/bttr.webp" class="bttr-img" alt="bttr" />
+          <img src="https://static.igem.wiki/teams/5855/home/btcl.webp" class="btcl-img" alt="btcl" />
+        </div>
+        <p class="final-text" data-aos="fade-up" data-aos-duration="300"><yellow-large>Green </yellow-large> <grey-small>can also be</grey-small> <yellow-large>fashionable.</yellow-large></p>
+        <div class="final-box">
+            <!-- 第一部分：横向100vw图片 -->
+            <div class="finalbox-banner">
+                <img src="https://static.igem.wiki/teams/5855/home/lsqs.webp" alt="finalbox-banner" style="width:100vw;display:block;" />
+            </div>
+            <!-- 按钮正上方横向居中提示文字 -->
+            <div class="finalbox-tip" style="position:absolute;left:0;top:calc(115vh );width:100vw;text-align:center;z-index:20;color: grey">*Click here to see more*</div>
+            <!-- 第二部分：五张等距横向可点击图片 -->
+            <div class="finalbox-row">
+                <a href="{{ url_for('pages', page='description') }}" class="finalbox-link"><img src="https://static.igem.wiki/teams/5855/home/d1.webp" alt="d1" class="finalbox-img" /></a>
+                <a href="{{ url_for('pages', page='part') }}" class="finalbox-link"><img src="https://static.igem.wiki/teams/5855/home/d2.webp" alt="d2" class="finalbox-img" /></a>
+                <a href="{{ url_for('pages', page='model') }}" class="finalbox-link"><img src="https://static.igem.wiki/teams/5855/home/d3.webp" alt="d3" class="finalbox-img" /></a>
+                <a href="{{ url_for('pages', page='human-practices') }}" class="finalbox-link"><img src="https://static.igem.wiki/teams/5855/home/d4.webp" alt="d4" class="finalbox-img" /></a>
+                <a href="{{ url_for('pages', page='members') }}" class="finalbox-link"><img src="https://static.igem.wiki/teams/5855/home/d5.webp" alt="d5" class="finalbox-img" /></a>
+            </div>
+        </div>
+        <div class="final-box">
+
+        </div>
+    </div>
+</div>
+<script src="{{ url_for('static', filename='js/home.js') }}"></script>
+<script src="{{ url_for('static', filename='js/aos.js') }}"></script>
+<script>
+  if (window.AOS) {
+    AOS.init();
+  }
+</script>
+{% endblock %}

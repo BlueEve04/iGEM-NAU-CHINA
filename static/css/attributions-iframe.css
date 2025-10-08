@@ -1,0 +1,28 @@
+/* attributions-iframe.css: 专用于 attributions 页面 iframe 美化 */
+
+/* 仅美化嵌入的iframe，不影响其他内容 */
+
+iframe#iframe-attributions, iframe#igem-attribution-form {
+    background: linear-gradient(135deg, #f8fafc 0%, #e3e6f3 100%);
+    border-radius: 18px;
+    box-shadow: 0 4px 24px rgba(60, 80, 180, 0.08);
+    margin: 32px auto;
+    display: block;
+    padding: 30px; /* 新增内边距 */
+    max-width: 1100px;
+    border: none;
+
+}
+
+iframe#iframe-attributions::-webkit-scrollbar, iframe#igem-attribution-form::-webkit-scrollbar {
+    width: 8px;
+    background: #e3e6f3;
+}
+
+iframe#iframe-attributions::-webkit-scrollbar-thumb, iframe#igem-attribution-form::-webkit-scrollbar-thumb {
+    background: #bfc8e6;
+    border-radius: 8px;
+}
+
+/* 标题字体美化（仅iframe内部页面有效，需iframe页面支持） */
+/* 若iframe内容不可控，可忽略此部分 */

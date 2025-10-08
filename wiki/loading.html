@@ -1,0 +1,42 @@
+<!-- ✅ ✅ ✅ 核心修改：给整个加载页加一个唯一的根容器 -->
+<div id="loading-screen" style="
+    position: fixed;
+    top: 0; left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(180deg,
+                #1a3670 20%,
+                #55E1FC 100%);
+    z-index: 9999;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden; 
+">
+
+    <!-- 顶部装饰：左上角大丝线 -->
+    <div class="top-decoration deco-top-left"></div>
+
+    <!-- 顶部装饰：右上角大丝线 -->
+    <div class="top-decoration deco-top-right"></div>
+
+    <!-- 中心内容容器 -->
+    <div class="center-container">
+        <!-- 中心主图 -->
+        <img src="https://static.igem.wiki/teams/5855/loading/centerlogo.svg" alt="Logo" class="main-logo">
+
+        <!-- 四个呼吸动画星星 -->
+        <div class="star-element star-top-left"></div>
+        <div class="star-element star-bottom-left"></div>
+        <div class="star-element star-top-right"></div>
+        <div class="star-element star-middle-right"></div>
+    </div>
+
+    <!-- ✅ 独立悬浮的打字动画层（完全不影响其他元素） -->
+    <div class="typing-container">
+        <h1 class="typing"></h1>
+    </div>
+</div>

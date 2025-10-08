@@ -1,0 +1,232 @@
+{% extends "layout.html" %}
+{% block title %}Implementation{% endblock %}
+{% block lead %}This is implementation page{% endblock %}
+
+{% block page_content %}
+
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/infor.css') }}">
+
+<script src="{{ url_for('static',filename='js/lenis.js') }}"></script>
+
+<div class="head-container">
+    <div class="head-header"></div>
+
+    <div class="head-main">
+        <!-- 左侧内容区域 -->
+        <div class="head-left-section">
+            <!-- 丝带图片 -->
+            <div class="head-ribbon">
+                <img alt="Ribbon" class="placeholder-img" src="https://static.igem.wiki/teams/5855/generalimg/bupi.svg">
+            </div>
+
+            <!-- 剪刀图片 -->
+            <div class="head-scissors">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/jiandao.svg" alt="Scissors"
+                    class="placeholder-img">
+            </div>
+
+            <!-- 标题 -->
+            <div class="head-smtitle">Implementation</div>
+
+            <!-- 描述文字 -->
+            <div class="head-description">
+                "Precision in our steps, revolution in our cloth. Our implementation weaves the future." — NAU-CHINA
+            </div>
+        </div>
+
+        <!-- 右侧背景图片区域 -->
+        <div class="head-right-section">
+            <img src="https://static.igem.wiki/teams/5855/heroimg/implementation.webp" class="background-image">
+            <div class="gradient-overlay"></div>
+        </div>
+    </div>
+
+    <div class="head-footer"></div>
+
+</div>
+<div class="top-bar"></div>
+
+<div class="main-container">
+    <div class="nav-placeholder"></div>
+    <div class="left-nav-menu">
+        <div class="nav-item level-1" data-target="section1">
+            <span class="circle"></span>
+            Overview
+        </div>
+        <div class="nav-item level-2" data-target="section1-1">
+            <span class="circle small"></span>
+            <span class="text2">Our Project</span>
+        </div>
+        <div class="nav-item level-2" data-target="section1-2">
+            <span class="circle small"></span>
+            <span class="text2">Our Final Product</span>
+        </div>
+        <div class="nav-item level-1" data-target="section2">
+            <span class="circle"></span>
+            Kit Instructions
+        </div>
+        <div class="nav-item level-2" data-target="section2-1">
+            <span class="circle small"></span>
+            <span class="text2">Device</span>
+        </div>
+        <div class="nav-item level-2" data-target="section2-2">
+            <span class="circle small"></span>
+            <span class="text2">Steps</span>
+        </div>
+        <div class="nav-item level-2" data-target="section2-3">
+            <span class="circle small"></span>
+            <span class="text2">Storage</span>
+        </div>
+        <div class="nav-item level-1" data-target="section3">
+            <span class="circle"></span>
+            Further Development
+        </div>
+        <div class="nav-item level-1" data-target="section4">
+            <span class="circle"></span>
+            Concerning Safety
+        </div>
+        <div class="nav-item level-2" data-target="section4-1">
+            <span class="circle small"></span>
+            <span class="text2">For Products</span>
+        </div>
+        <div class="nav-item level-2" data-target="section4-2">
+            <span class="circle small"></span>
+            <span class="text2">For Experiment</span>
+        </div>
+        <div class="nav-item level-1" data-target="section5">
+            <span class="circle"></span>
+            Challenge to Conquer
+        </div>
+        <div class="nav-item level-1" data-target="section6">
+            <span class="circle"></span>
+            References
+        </div>
+
+    </div>
+
+
+    <div class="right-content">
+
+        <div class="progress-indicator">
+            <div class="progress-line">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/lineline.svg" alt="">
+            </div>
+            <img class="progress-pointer" src="https://static.igem.wiki/teams/5855/generalimg/mvsz-half.webp" alt="指示器">
+        </div>
+
+        <h2 class="section-title" id="section1">Overview</h2>
+        <div class="content-section">
+            <h3 class="sub-title" id="section1-1">Our Project</h3>
+            <p>We aim to develop a novel bio-textile to tackle the severe environmental pollution caused by the
+                traditional textile industry. Current sustainable alternatives, like bacterial cellulose, often lack
+                color and require separate, resource-intensive dyeing processes, which contradicts the goal of
+                eco-friendliness. To overcome this limitation, we engineered an <i>E. coli</i>-based platform that
+                integrates bacterial cellulose synthesis and dyeing into one single step. By utilizing
+                temperature-switch (CI857 and FourU), our engineered bacteria first produced bacterial cellulose at 25°C
+                and then synthesized natural pigments at 37°C, resulting in intrinsically colored bio-textiles.
+                Additionally, we have designed a waterproof module to enhance the fabric's practicality.</p>
+            <img src="https://static.igem.wiki/teams/5855/implementation/implementation1.webp" alt="img">
+            <p class="Figure">Figure 1. Expected usage of the bacterial cellulose.</p>
+            <h3 class="sub-title" id="section1-2">Our Final Product</h3>
+            <p>Our final product is a self-colored, waterproof bio-textile film. The production process begins with
+                culturing our engineered <i>E. coli</i> in a fermenter. The entire journey from cell cultivation to
+                finished colored fabric is completed in one bioreactor simply by adjusting the temperature. This one-pot
+                synthesis significantly reduces water usage, energy consumption, and chemical waste compared to
+                conventional methods. Laboratory tests have confirmed that our system successfully produces bacterial
+                cellulose films dyed with pigments like eumelanin.</p>
+        </div>
+        <h2 class="section-title" id="section2">Kit Instructions</h2>
+        <div class="content-section">
+            <h3 class="sub-title" id="section2-1">Device</h3>
+            <p>Cellulose Synthesis Module: Includes lyophilized plasmid DNA , <i>E. coli</i> DH5α competent cell and a
+                bioreactor. Dyeing Module: Includes lyophilized plasmid DNA , <i>E. coli</i> BL21(DE3) competent cell
+                and a bioreactor. Waterproof Module: Includes the BslA-dCBM protein powder (a biofilm-surface layer
+                protein A with a double cellulose binding module), Protein solvent, a mixing container, and an
+                application brush.</p>
+            <h3 class="sub-title" id="section2-2">Steps</h3>
+            <p>1. Activation: Co-culture <i>E. coli</i> DH5α and <i>E. coli</i> BL21(DE3) containing the corresponding
+                plasmid DNA at 37°C overnight with shaking. <br>2. Cellulose Synthesis Module: Aseptically transfer the
+                activated culture to the bioreactor. Set and maintain temperature at 25°C for cellulose formation.
+                <br>3. Dyeing Module: Shift and maintain bioreactor temperature to 37°C for several hours to induce
+                colors. <br>4. Harvesting and Post-processing: Harvest the colored bacterial cellulose film. Sterilize
+                and dry the material. <br>5. Waterproof Module: Dissolve the BslA-dCBM protein powder in protein
+                solvent. Apply to film via dip-coating or spray-coating. Air-dry to form a hydrophobic layer.</p>
+            <h3 class="sub-title" id="section2-3">Storage</h3>
+            <p>Lyophilized plasmid DNA and protein powders should be stored at -20°C to ensure their long-term stability
+                and activity.</p>
+        </div>
+        <h2 class="section-title" id="section3">Further Development</h2>
+        <div class="content-section">
+            <p>The colored bacterial cellulose is not limited to the fashion industry. It can be engineered for a wide
+                range of applications by modifying the properties of the cellulose or the pigments used. We envision
+                expanding our platform into multiple product lines to meet diverse needs. The key advantages of our
+                colored bacterial cellulose include: <br>1. <b>Customizable Colors:</b> We are moving beyond a simple
+                color palette to a programmable one. By introducing different pigment synthesis pathwaysinto our
+                engineered <i>E. coli</i>, we can produce a full spectrum of colors on demand. This allows for limitless
+                design possibilities for fashion designers and brand owners seeking unique, sustainable colors. <br>2.
+                <b>Diverse Functions:</b> The nano-porous structure of bacterial cellulose allows for the integration of
+                a range of bioactive compounds during synthesis. This capability to embed therapeutic agents directly
+                into the material matrix makes it ideal for advanced applications beyond clothing, such as in medicated
+                wound dressings and skincare textiles<sup>[1]</sup>. <br>3. <b>Biocompatibility:</b> Our bacterial
+                cellulose are inherently biocompatible and biodegradable. This makes them ideal for a range of medical
+                and well-being applications without the risk of irritation or adverse reactions associated with
+                synthetic fibers and chemical residues<sup>[2]</sup>. <br>4. <b>Eco-friendliness:</b> From production to
+                disposal, our material is designed with a closed-loop life cycle. The one-pot synthesis drastically
+                reduces water consumption and eliminates the toxic chemical effluent associated with conventional
+                dyeing. The final product is derived from renewable resources and, at the end of its life, can fully
+                biodegrade, returning to the environment without contributing to microplastic pollution. This positions
+                our threads as the foundational material for a truly circular economy in textiles and
+                beyond<sup>[3]</sup>.</p>
+            <img src="https://static.igem.wiki/teams/5855/implementation/implementation2.webp" alt="img">
+            <p class="Figure">Figure 2. The applications and advantages of the colored bacterial cellulose.</p>
+        </div>
+        <h2 class="section-title" id="section4">Concerning Safety</h2>
+        <div class="content-section">
+            <h3 class="sub-title" id="section4-1">For Products</h3>
+            <p>Our final product kit contains lyophilized powder, which may cause related biosafety issues due to the
+                leakage of the lyophilized powder into the environment. Therefore, in possible future applications, we
+                strongly recommend that our users avoid damaging the test kit when using it, and hand over the used kit
+                to professionals for recycling. In the subsequent industrial production and product processing, the
+                bacterial cellulose membranes we produce will be sterilized according to the corresponding standards.
+            </p>
+            <h3 class="sub-title" id="section4-2">For Experiment</h3>
+            <p>Throughout the whole experiments, we have fully complied with iGEM's security policy and all pertinent
+                national laws. All our validations were done in the laboratory without releasing any engineered bacteria
+                into the environment. During the course of our experimental procedures, we also employed lyophilized
+                powder and rigorously adhered to regulations to prevent any environmental contamination.</p>
+        </div>
+        <h2 class="section-title" id="section5">Challenge to Conquer</h2>
+        <div class="content-section">
+            <p>Although our material has proven effective under laboratory conditions, several challenges remain for
+                large-scale industrial application. The yield and production speed of bacterial cellulose in <i>E.
+                    coli</i> need further optimization to compete with traditional fabrics. The color fastness,
+                durability, and feel of the bio-textile must be rigorously tested against industry standards. We are
+                actively working on metabolic engineering to enhance yield and pigment stability, and we seek
+                partnerships with industry leaders to test our materials in real-world conditions and refine the product
+                for commercial viability.</p>
+        </div>
+        <h2 class="section-title" id="section6">References</h2>
+        <div class="content-section">
+            <ul class="references">
+                <li>
+                    <span class="reference-number">[1]</span>Wu J, Zheng Y, Song W, et al. In situ synthesis of
+                    silver-nanoparticles/bacterial cellulose composites for slow-released antimicrobial wound
+                    dressing[J]. Carbohydrate Polymers, 2014, 102: 762-771.
+                </li>
+                <li>
+                    <span class="reference-number">[2]</span>Joseph A, Umamaheswari S, Vassou M C. Bacterial cellulose:
+                    a versatile biomaterial for biomedical application[J]. Carbohydrate Research, 2025, 552: 109350.
+                </li>
+                <li>
+                    <span class="reference-number">[3]</span>Venturelli G, Villa F, Petraretti M, et al. Bacterial
+                    cellulose for scalable and sustainable bio-gels in the circular economy[J]. Gels, 2025, 11(4): 262.
+                </li>
+            </ul>
+        </div>
+
+    </div>
+</div>
+
+<script src="{{ url_for('static',filename='js/infor.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,863 @@
+{% extends "layout.html" %}
+{% block title %}Molecular Modeling{% endblock %}
+{% block lead %}This is Molecular Modeling page{% endblock %}
+
+{% block page_content %}
+
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/infor.css') }}">
+
+<script src="{{ url_for('static',filename='js/lenis.js') }}"></script>
+
+<!-- KaTeX CSS（样式） -->
+<link rel="stylesheet" href="{{ url_for('static', filename='css/katex.min.css') }}">
+
+<!-- KaTeX JS（渲染引擎） -->
+<script defer src="{{ url_for('static',filename='js/katex.min.js') }}"></script>
+
+<!-- 自动渲染功能 -->
+<script defer src="{{ url_for('static',filename='js/auto-render.min.js') }}"></script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        renderMathInElement(document.body, {
+            delimiters: [
+                { left: '$$', right: '$$', display: true },
+                { left: '$', right: '$', display: false }
+            ],
+            throwOnError: false
+        });
+    });
+</script>
+
+
+<div class="head-container">
+    <div class="head-header"></div>
+
+    <div class="head-main">
+        <!-- 左侧内容区域 -->
+        <div class="head-left-section">
+            <!-- 丝带图片 -->
+            <div class="head-ribbon">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/bupi.svg" alt="Ribbon" class="placeholder-img">
+            </div>
+
+            <!-- 剪刀图片 -->
+            <div class="head-scissors">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/jiandao.svg" alt="Scissors"
+                    class="placeholder-img">
+            </div>
+
+            <!-- 标题 -->
+            <div class="head-smtitle" style="margin-top: -60px;">Molecular <br>Modeling</div>
+
+            <!-- 描述文字 -->
+            <div class="head-description" style="margin-top: 50px;">
+                "From RNA temperature switches to protein rational design." — NAU-CHINA
+            </div>
+        </div>
+
+        <!-- 右侧背景图片区域 -->
+        <div class="head-right-section">
+            <img src="https://static.igem.wiki/teams/5855/heroimg/molecular-modeling.webp" alt="Classroom Scene"
+                class="background-image">
+            <div class="gradient-overlay"></div>
+        </div>
+    </div>
+
+    <div class="head-footer"></div>
+
+</div>
+<div class="top-bar"></div>
+
+<div class="main-container">
+    <div class="nav-placeholder"></div>
+    <div class="left-nav-menu">
+        <div class="nav-item level-1" data-target="section1">
+            <span class="circle"></span>
+            Introduction
+        </div>
+
+
+        <div class="nav-item level-1" data-target="section2">
+            <span class="circle"></span>
+            FourU Temperature Sensitive Riboswitch
+        </div>
+        <div class="nav-item level-2" data-target="section2-1">
+            <span class="circle small"></span>
+            <span class="text2">Qualitative Analysis</span>
+        </div>
+        <div class="nav-item level-2" data-target="section2-2">
+            <span class="circle small"></span>
+            <span class="text2">Quantitative Analysis</span>
+        </div>
+
+        <div class="nav-item level-1" data-target="section3">
+            <span class="circle"></span>
+            Protein Prediction and Analysis
+        </div>
+        <div class="nav-item level-2" data-target="section3-1">
+            <span class="circle small"></span>
+            <span class="text2">Prediction Results</span>
+        </div>
+
+        <div class="nav-item level-2" data-target="section3-2">
+            <span class="circle small"></span>
+            <span class="text2">Fusion Protein Issues</span>
+        </div>
+
+        <div class="nav-item level-2" data-target="section3-3">
+            <span class="circle small"></span>
+            <span class="text2">GROMACS Simulation Results</span>
+        </div>
+
+        <div class="nav-item level-2" data-target="section3-4">
+            <span class="circle small"></span>
+            <span class="text2">Molecular Dynamics Simulation</span>
+        </div>
+
+
+        <div class="nav-item level-1" data-target="section4">
+            <span class="circle"></span>
+            References
+        </div>
+    </div>
+
+
+
+    <div class="right-content">
+
+        <div class="progress-indicator">
+            <div class="progress-line">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/lineline.svg" alt="">
+            </div>
+            <img class="progress-pointer" src="https://static.igem.wiki/teams/5855/generalimg/mvsz-half.webp" alt="指示器">
+        </div>
+
+        <h2 class="section-title" id="section1">Introduction</h2>
+
+        <div class="content-section">
+            <img src="https://static.igem.wiki/teams/5855/model/molecular-model/molecular-modeling.webp"
+                alt="Figure | Molecular Modeling Framework Diagram">
+
+            <p class="Figure">Figure 1 | Molecular Modeling Framework Diagram
+            </p>
+
+            <p>
+                Molecular modeling is a key tool for understanding the relationship between the structure and function
+                of
+                biological macromolecules. We focused on two core issues:
+            </p>
+            <ul class="uul">
+                <li>
+                    <p>
+                        The conformational changes of the FourU temperature switch were analyzed by using RNA secondary
+                        structure prediction and thermodynamic energy calculation.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        The structural stability and functionality of the BslA-dCBM fusion protein were evaluated by
+                        AlphaFold structure prediction, Kabsch structure comparison and GROMACS.
+                    </p>
+                </li>
+            </ul>
+        </div>
+
+        <h2 class="section-title" id="section2">FourU Temperature Sensitive Riboswitch</h2>
+
+        <div class="content-section">
+            <h3 class="sub-title" id="section2-1">Qualitative Analysis</h3>
+            <p>
+                The FourU thermometer is an RNA switch with a conserved UUUU sequence that controls SD sequence
+                accessibility via temperature-dependent conformational changes, enabling translation regulation:
+            </p>
+            <ul class="uul">
+                <li>
+                    <p>
+                        At low temperatures: UUUU forms stable base pairs with the SD sequence, occluding the ribosome
+                        binding site and inhibiting translation.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        At high temperatures: The structure dissociates, exposing the SD sequence and enabling
+                        translation
+                        initiation.
+                    </p>
+                </li>
+            </ul>
+            <p>
+                Literature indicates that the base pairs of the FourU sequence break as the temperature rises. We refer
+                to
+                the literature and successively take the temperature nodes of 310K, 430K and 520K for verification.
+            </p>
+            <p>
+                RNA Structure is an RNA secondary structure prediction software developed by Mathews Laboratory. Based
+                on
+                Turner thermodynamic parameters, it predicts the most stable RNA secondary structure through the free
+                energy
+                minimization algorithm.
+            </p>
+            <p>
+                Using RNA Structure, we simulated the structure at each of the three temperatures, yielding the
+                following
+                secondary structure predictions:
+            </p>
+            <img src="https://static.igem.wiki/teams/5855/model/molecular-model/fouru/rna.svg"
+                alt="Figure | Predicted Secondary Structures from RNA Structure">
+
+            <p class="Figure">
+                Figure 2 | Predicted Secondary Structures from RNA Structure
+            </p>
+            <p>
+                Analysis of these results reveals the following temperature-dependent structural transitions:
+            </p>
+            <p class="Figure">
+                Table 1 | Analysis of Thermal Response Process
+            </p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Temperature</th>
+                        <th>Structural Characteristics</th>
+                        <th>Observations</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>310 K</td>
+                        <td>Stable base pairing between AGGAGG and UUUU</td>
+                        <td>Complete stem-loop structure</td>
+                    </tr>
+                    <tr>
+                        <td>430 K</td>
+                        <td>Partial base pair disruption</td>
+                        <td>Partial exposure of SD sequence</td>
+                    </tr>
+                    <tr>
+                        <td>520 K</td>
+                        <td>Complete dissociation between AGGAGG and UUUU</td>
+                        <td>Full exposure of SD sequence, translation initiation</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>
+                Based on qualitative analysis, the unchain process is temperature-dependent and there is a clear
+                sequence for the base pair fractures. The literature indicates that this is because the simulated
+                temperature is approximately 100°C higher than the experimental value, and the result is only for
+                qualitative reference. Therefore, we developed a quantitative analysis method to try to obtain an RNA
+                simulation process with accurate temperature values.
+            </p>
+            <h3 class="sub-title" id="section2-2">Quantitative Analysis</h3>
+            <p>
+                We have developed a comprehensive model to optimize the FourU temperature-sensitive ribose switch. This
+                model integrates thermodynamic energy calculation and RNA secondary structure prediction. The core
+                components include: (1) unchaining temperature predictor, and (2) translation potential calculator.
+            </p>
+            <h4 class="mini-title">Model Assumptions</h4>
+            <p>
+                To simplify the model and enhance computability, we introduced the following assumptions:
+            </p>
+            <ul class="uul">
+                <li>
+                    <p>
+                        RNA folding occurs under thermodynamic equilibrium.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        The ionic environment can be uniformly described using $Na^+$ concentration.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Cooperative dissociation of the UUUU sequence can be modeled using a Hill equation.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        All energy calculations are based on the Turner 99 parameters, with extrapolation to other
+                        temperatures via entropy correction.
+                    </p>
+                </li>
+            </ul>
+
+
+            <p class="Figure">
+                Table 2 | Symbol explanation
+            </p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Symbol</th>
+                        <th>Explanation</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>$R$</td>
+                        <td>Boltzmann constant</td>
+                    </tr>
+                    <tr>
+                        <td>$T_m$</td>
+                        <td>Design melting temperature</td>
+                    </tr>
+                    <tr>
+                        <td>$f=0.88$</td>
+                        <td>Geometric factor reflecting linear strain in the 4U arrangement</td>
+                    </tr>
+                    <tr>
+                        <td>$i=4$</td>
+                        <td>Number of base pairs formed between 4U and the SD sequence</td>
+                    </tr>
+                    <tr>
+                        <td>$n=0.32$</td>
+                        <td>Hill coefficient</td>
+                    </tr>
+                    <tr>
+                        <td>$N_{GC}$</td>
+                        <td>Number of G and C bases in the stem-loop core</td>
+                    </tr>
+                    <tr>
+                        <td>$N_{AU}$</td>
+                        <td>Number of A and U bases in the stem-loop core</td>
+                    </tr>
+                    <tr>
+                        <td>$[Na^+]$</td>
+                        <td>Sodium ion concentration (mol/L)</td>
+                    </tr>
+                    <tr>
+                        <td>$k=16.6$</td>
+                        <td>Ion concentration correction factor</td>
+                    </tr>
+                </tbody>
+            </table>
+            <h4 class="mini-title">Thermodynamic Equation</h4>
+            <p>
+                We developed a computational model to simulate the translation initiation potential by quantifying the
+                interaction energies specific to the FourU sequence. The translation initiation potential $\sigma$ is
+                defined as:
+                $$\sigma=\exp (-\frac{1}{RT}(E_{total}))$$
+                Where $R=1.987\times 10^{-3} \text {kcal}·\text {mol}^{-1}·\text K^{-1}$ is the Boltzmann constant, $T$
+                is the absolute temperature, and $E_{total}$ is the total energy barrier.
+                $$E_{total}=E_{SD}+E_{tRNA}+E_{stem}+E_{4U{binding}}+E_{coop}$$
+                Among them, $E_{SD}$ and $E_{tRNA}$ are respectively the hybridization energy between SD and antiSD, and
+                the hybridization energy of the start codon and its corresponding anticodon. Since neither the SD
+                sequence nor the start codon has changed, the values are constants. Therefore, the changes are entirely
+                determined by the last three items.
+            </p>
+            <h4 class="mini-title">Key Energy Terms for FourU</h4>
+            <p>
+                <b>1. Stem-Loop Stability $E_{stem}$ </b>
+            </p>
+            <p>
+                Where, $E_{stem}$ is the core region of the stem ring, including the 20nt upstream of SD and the SD
+                sequence.
+            </p>
+            <p>
+                RNAfold (ViennaRNA) computes free energy $\Delta G$ at specific temperatures. First, it predicts the
+                minimum free energy structure using Turner thermodynamic rules via dynamic programming. Second,
+                temperature compensation is applied, correcting $\Delta G$ for entropy changes when deviating from the
+                default 310 K:
+                $$E_{stem}(T)=\Delta G_{folding}(\text{seq}_{stem},T)$$We used RNAfold from the ViennaRNA package to
+                compute the free energy($\Delta G$) at specific temperatures. This process involves two key steps:
+                Firstly, RNAfold, based on Turner's thermodynamic rules, predicts the minimum free energy structure and
+                its value $\Delta G$ at a given temperature through a dynamic programming algorithm; Secondly,
+                temperature compensation correction is carried out. Since the Turner parameter is measured by default at
+                310 $K$, when calculating other temperatures, the software automatically applies the entropy change
+                ($\Delta S$) correction formula:
+                $$\Delta G_{\text{corrected}}=\Delta G_{\text{original}}+\Delta S(T_\text{targeted}-310)$$
+            </p>
+            <p>
+                <b>2. 4U Binding Energy $E_{4U{binding}}$</b>
+            </p>
+            <p>
+                This term models the cooperative dissociation of 4U:
+                $$E_{4U{binding}}=f\times[\sum_i\sigma~G_{bp}(i)]$$
+                Here, $\sigma~G_{bp}(i)$ is the base pair binding energy between FourU and the SD sequence, calculated
+                via the Nearest-Neighbor model for stacking interactions. $f$ is a geometric factor (0.8–1.2) reflecting
+                4U alignment: 0.8–0.9 ideal, 1.0 mild bend, 1.1–1.2 strong distortion.
+            </p>
+            <p>
+                <b>3. Cooperative Melting Energy</b>
+            </p>
+            <p>
+                This term models the cooperative dissociation of 4U:
+                $$E_{coop}(T)=-RT·\ln(1+(\frac{T}{T_m})^n)$$
+                Where, $T_m$ is the design melting temperature and $n$ is the Hill coefficient.
+            </p>
+
+            <h4 class="mini-title">Simulation and Results Analysis</h4>
+            <p>
+                An unlinking temperature predictor based on GC content is used to improve accuracy. It accounts for G-C
+                vs. A-U stability, cation shielding (Debye–Hückel effect), and reduced stability of the UUUU quadruplex.
+                A FourU-specific correction CCC is added, yielding the empirical formula:
+                $$T_m(^oC)=(3N_{GC}+2N_{AU})+k\lg([Na^+])+C$$
+                Where, $H_{GC}$ is the number of G and C bases in the stem-loop core,$H_{AU}$ is the number of A and U
+                bases, $[Na^+]$ is the sodium ion concentration (mol/L), $k$ and is the ion concentration correction
+                factor.
+            </p>
+            <p>
+                Using Python, we obtained the following results:
+            </p>
+            <p>
+                1. Stem-loop core identification
+            </p>
+            <p>
+                Successful identification of the core area of the stem ring: <code>AACUUUUGAAUAGUGAUUCAGGAGG</code><br>
+                SD Upstream 20nt: <code>ACUUUUGAAUAGUGAUUC</code>
+                SD sequence: <code>GAGG</code>
+            </p>
+            <p>
+                2. Temperature response curve
+            </p>
+            <img src="https://static.igem.wiki/teams/5855/model/molecular-model/fouru/fouru4.webp"
+                alt="Figure | Temperature Response Curve" style="max-width: 70%;">
+            <p class="Figure">
+                Figure 3 | Temperature Response Curve
+            </p>
+            <p>
+                By observing the temperature response curve (Figure 1), the predicted value of the unchaining
+                temperature (38.0°C) is close to the target value (37.0°C), and the deviation may result from the
+                simplification of parameters such as the ionic environment. The Hill coefficient is 3.20, indicating
+                that the unchain process has a high degree of positive synergy, which is consistent with the cooperative
+                melting theory of continuous U-base pairing. The GC content in the stem loop region (34.6%) is within
+                the common range of RNA hairpins, balancing stability and temperature sensitivity.
+            </p>
+            <p>
+                In conclusion, through qualitative and quantitative computer simulations, we have obtained the predicted
+                unchain temperature of 38.0°C, providing a reference for the experimental group.
+            </p>
+
+        </div>
+
+        <h2 class="section-title" id="section3">Protein Prediction and Analysis</h2>
+
+        <div class="content-section">
+            <h3 class="sub-title" id="section3-1">Prediction Results</h3>
+            <p>
+                Protein tertiary structure prediction is key for functional insights. For the BslA-dCBM fusion, linker
+                regions reduced full-protein accuracy, so BslA and CBM domains were predicted independently to assess
+                structural features and function.
+            </p>
+            <p>
+                BslA structure prediction yielded ipTM = pTM = 0.69, indicating high confidence. BslA adopts a β-barrel
+                fold, supporting hydrophobic interactions consistent with its biological role. Predicted structure is
+                shown below:
+            </p>
+            <div class="imgco">
+                <img class="hiimg" src="https://static.igem.wiki/teams/5855/modelm/bsla-gif.webp"
+                    alt="Figure | BslA Predicted Result by AlphaFold">
+                <img class="hiimg" src="https://static.igem.wiki/teams/5855/model/molecular-model/protein/bsla-ar.webp"
+                    alt="Figure | BslA Predicted Result by AlphaFold">
+            </div>
+            <p class="Figure">
+                Figure 4 | BslA Predicted Result by AlphaFold
+            </p>
+
+            <p>
+                CBM structure prediction yielded ipTM = pTM = 0.7, indicating high confidence. CBM adopts a β-sandwich
+                fold, typical of carbohydrate-binding modules, enabling cellulose recognition and adhesive function.
+                Predicted structure is shown below:
+            </p>
+
+            <div class="imgco">
+                <img class="hiimg" src="https://static.igem.wiki/teams/5855/modelm/cbm-gif.webp"
+                    alt="Figure | BslA Predicted Result by AlphaFold">
+                <img class="hiimg" src="https://static.igem.wiki/teams/5855/model/molecular-model/protein/cbm-ar.webp"
+                    alt="Figure | CBM Predicted Result by AlphaFold">
+            </div>
+
+            <p class="Figure">
+                Figure 5 | CBM Predicted Result by AlphaFold
+            </p>
+            <p>
+                BslA and CBM retain hydrophobic and cellulose-binding functions, respectively. A properly designed
+                linker likely does not alter core domain structure, so BslA-dCBM is expected to maintain both
+                properties, supporting applications in surface modification or biofilm formation.
+            </p>
+            <h3 class="sub-title" id="section3-2">Fusion Protein Issues</h3>
+            <p>
+                However, AlphaFold prediction of the fusion protein shows low overall confidence, as illustrated below:
+            </p>
+
+            <img class="hiimg" src="https://static.igem.wiki/teams/5855/modelm/complex-gif.webp"
+                alt="Figure | CBM Predicted Result by AlphaFold">
+
+
+            <p class="Figure">
+                Figure 6 | Predicted structure of Fusion Protein
+            </p>
+            <p>
+                In fusion protein predictions, confidence drops mainly in the flexible linker region, while core
+                functional domains retain high confidence, indicating their structures remain largely unaffected.
+            </p>
+            <p>
+                The PAE heatmap in AlphaFold quantifies uncertainty in residue–residue positions: lower values indicate
+                reliable predictions, higher values indicate uncertainty, and it helps assess stability in multi-domain
+                or multi-chain complexes.
+            </p>
+            <p>
+                The PAE heatmap shows a diagonal-matrix pattern, indicating independent spatial conformations of fusion
+                components. This suggests the fusion strategy is structurally viable and the predictions are
+                informative.
+            </p>
+            <img src="https://static.igem.wiki/teams/5855/model/molecular-model/protein/complex-ar.webp"
+                alt="Figure | Diagonal Matrix Comparison">
+            <p class="Figure">
+                Figure 7 | Diagonal Matrix Comparison
+            </p>
+            <h4 class="mini-title">Kabsch Comparison</h4>
+            <p>
+                Predicting fusion protein structures is challenging, as functional domains must preserve their tertiary
+                structures and functions after fusion. To test this, we applied the Kabsch algorithm, which finds the
+                optimal rigid rotation between two 3D point sets (e.g., atomic positions of identical residues), to
+                compare each fused domain with its original structure.
+            </p>
+            <p><b>Process</b></p>
+            <p>
+                Given two point sets $\{\mathbf{p}_i\}, \{\mathbf{q}_i\}$, first centralize:
+                $$
+                \mathbf{p}'_i=\mathbf{p}_i-\bar{\mathbf{p}}, \quad
+                \mathbf{q}'_i=\mathbf{q}_i-\bar{\mathbf{q}}, \quad
+                \bar{\mathbf{p}}=\tfrac{1}{N}\sum_{i=1}^N \mathbf{p}_i,\;
+                \bar{\mathbf{q}}=\tfrac{1}{N}\sum_{i=1}^N \mathbf{q}_i
+                $$
+            </p>
+
+            <p>
+                Construct covariance $H=\sum \mathbf{p}'_i (\mathbf{q}'_i)^{\mathsf{T}}$,
+                apply SVD $H=USV^{\mathsf{T}}$, and obtain the optimal rotation:
+                $$R = VU^{\mathsf{T}}$$
+                The translation vector is
+                $$\mathbf{t} = \bar{\mathbf{q}} - R\bar{\mathbf{p}}$$
+            </p>
+            <p>
+                <b>
+                    Output:</b> Optimal $(R,\mathbf{t})$ mapping the first point set to the second in the least-squares
+                sense.
+            </p>
+            <p>
+                The Kabsch algorithm evaluates structural similarity by minimizing RMSD, quantifying conformational
+                differences between domains before and after fusion. This helps assess potential functional changes and
+                supports the structural rationale of fusion design.
+            </p>
+            <p>
+                The comparison results are:
+            </p>
+
+
+            <div class="imgco">
+                <img class="hiimg" src="https://static.igem.wiki/teams/5855/modelm/bsla-rotation.webp"
+                    alt="Figure | BslA Predicted Result by AlphaFold">
+                <img class="hiimg" src="https://static.igem.wiki/teams/5855/modelm/cbm-rotation.webp"
+                    alt="Figure | CBM Predicted Result by AlphaFold">
+            </div>
+
+            <p class="Figure">
+                Figure 8 | Kabsch Comparison Results
+            </p>
+
+
+
+            <p class="Figure">
+                Table 3 | RMSD Result by Kabsch
+            </p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Matching Atomic</th>
+                        <th>RMSD</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>bslA</td>
+                        <td>1227</td>
+                        <td>4.264 Å</td>
+                    </tr>
+                    <tr>
+                        <td>cbm_1</td>
+                        <td>275</td>
+                        <td>1.060 Å</td>
+                    </tr>
+                    <tr>
+                        <td>cbm_2</td>
+                        <td>260</td>
+                        <td>0.716 Å</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>
+                CBM domains (cbm_1, cbm_2) show minimal displacement (RMSD < 1.1 Å), while BslA deviates more (4.264 Å)
+                    but remains acceptable given linker flexibility. Overall, the fusion structure is reasonable with
+                    domains likely retaining function. </p>
+                    <h3 class="sub-title" id="section3-3">GROMACS Simulation Results</h3>
+                    <p>
+                        Molecular dynamics simulations of BslA-dCBM (3 ns, GROMACS) show stable BslA and CBM
+                        conformations, with β-structures maintained and no unfolding or disorder observed.
+                    </p>
+
+
+                    <div class="imgco">
+
+                        <img src="https://static.igem.wiki/teams/5855/model/molecular-model/ezgif-com-crop.webp"
+                            alt="Figure | GROMACS Simulation Results" style="max-width: 40%;">
+                        <img src="https://static.igem.wiki/teams/5855/model/molecular-model/protein/rmsd-2.webp"
+                            alt="Figure | Stability analysis" style="max-width: 50%;">
+
+                    </div>
+
+
+                    <p class="Figure">
+                        Figure 9 | GROMACS Simulation Results and Stability analysis
+                    </p>
+
+
+
+
+
+                    <p>
+                        Time-series RMSD analysis of the protein backbone shows values ≤1.5 nm with small fluctuations,
+                        indicating the fusion protein maintains good conformational stability throughout the simulation.
+                    </p>
+                    <h4 class="mini-title">Trend Testing</h4>
+                    <p>
+                        To specifically verify whether RMSD converges and protein structure is stable, we used Cox
+                        Stuart trend test to analyze RMSD data from 1-3 ns to evaluate statistically significant trends.
+                    </p>
+                    <p>
+                        The Cox–Stuart trend test, a non-parametric method, evaluates upward or downward trends in data,
+                        providing a quantitative basis for assessing structural stability.
+                    </p>
+                    <p>
+                        Let's first make an assumption:
+                    </p>
+                    <p>
+                        $H_0$：No growth trend <br>
+                        $H_1$：Having Growth trend
+                        $$c=\begin{cases}\frac n2,~~~~n\text{ is an even number}\\\frac{n+1}2,~~n\text{ is an odd
+                        number}\end{cases}$$
+                        Take $x_i$ and $x_{i+c}$ to form a pair $(x_i,x_{i+c})$, and use the difference
+                        $D_i=x_i-x_{i+c}$ between the two elements of each pair to measure the increase or decrease. Let
+                        $S^+$ be the number of positive $D_i$ and $S^-$ be the number of negative $D_i$ . When one of
+                        the two is large, it is considered that there is a trend in the data. Under the zero assumption
+                        without a trend, $D_i$ should follow a binomial distribution $Bin(n',0.5)$, where $n'$ is the
+                        total significant logarithm.
+                    </p>
+                    <p>
+                        To test whether RMSD shows a growth trend, we took , with a $p$ value of $P(Bin(n',0.5)\le k)$.
+                        Through calculation, we found that the $p$ value within the 1.3-3nm period was 0.22913 > 0.05,
+                        which cannot reject the null hypothesis. This indicates that RMSD shows no growth trend after
+                        1.3nm, and the structure of the fusion protein is relatively stable.
+                    </p>
+                    <p>
+                        Overall, BslA-dCBM maintained stable conformation throughout the simulation, with secondary
+                        structures and functional domains preserving their spatial arrangements and fluctuations within
+                        normal physiological range, confirming good structural stability.
+                    </p>
+                    <h3 class="sub-title" id="section3-4">Molecular Dynamics Simulation</h3>
+                    <p>
+                        To determine the optimal quantity of CBM protein in the fusion protein to verify the
+                        experimental design, we conducted an analysis based on the number of binding sites and protein
+                        hydrophobicity, and used GROMACS for molecular dynamics simulation to evaluate stability.
+                    </p>
+                    <h4 class="mini-title">Number of Binding Sites</h4>
+                    <p>
+                        CBM binding to cellulose relies on internal aromatic residues forming $\pi$–$\pi$ interactions,
+                        which are used to evaluate binding sites. CBM's tertiary structure is well predicted by
+                        AlphaFold. Since cellulose is not a standard PDB object, a 2D planar model of cellulose chains
+                        was manually constructed in Python to study chain arrangement on surfaces.
+                    </p>
+                    <img src="https://static.igem.wiki/teams/5855/model/molecular-model/protein/ab1.webp"
+                        alt="Figure | A:The Constructed Cellulose Plane B:Aromatic Residues Located on the CBM Protein">
+
+                    <p class="Figure">
+                        Figure 10 | A:The Constructed Cellulose Plane B:Aromatic Residues Located on the CBM Protein
+                    </p>
+                    <p>
+                        We used HDOCK to dock fusion proteins with different quantities of CBM proteins with cellulose
+                        planes
+                        and calculated the number of binding sites. A higher number of binding sites indicates a closer
+                        binding
+                        to cellulose.
+                    </p>
+                    <h4 class="mini-title">Proportion of Hydrophobic Area</h4>
+                    <p>
+                        FreeSASA was used to compute the solvent-accessible hydrophobic area of fusion proteins.
+                        Increasing CBM
+                        number raises overall hydrophobic exposure, potentially enhancing CBM–cellulose interactions,
+                        though the
+                        effect plateaus with higher CBM counts.
+                    </p>
+                    <p class="Figure">
+                        Table 4 | Correlation Results of Hydrophobic Area Output by FreeSASA Software
+                    </p>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Structure Name</th>
+                                <th>Atomic Number</th>
+                                <th>Total Area</th>
+                                <th>Hydrophobic Area</th>
+                                <th>Polar Area</th>
+                                <th>Hydrophobic ratio</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>BslA_1cbm_cellulose</strong></td>
+                                <td>1396</td>
+                                <td>12797.21</td>
+                                <td>7161.53</td>
+                                <td>5635.68</td>
+                                <td><strong>55.97%</strong></td>
+                            </tr>
+                            <tr>
+                                <td><strong>BslA_2cbm_cellulose</strong></td>
+                                <td>1714</td>
+                                <td>15787.78</td>
+                                <td>9186.11</td>
+                                <td>6601.67</td>
+                                <td><strong>58.18%</strong></td>
+                            </tr>
+                            <tr>
+                                <td><strong>BslA_3cbm_cellulose</strong></td>
+                                <td>2113</td>
+                                <td>20090.34</td>
+                                <td>11694.81</td>
+                                <td>8395.52</td>
+                                <td><strong>58.22%</strong></td>
+                            </tr>
+                            <tr>
+                                <td><strong>BslA_4cbm_cellulose</strong></td>
+                                <td>2478</td>
+                                <td>23975.80</td>
+                                <td>14087.19</td>
+                                <td>9888.61</td>
+                                <td><strong>58.76%</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <h4 class="mini-title">GROMACS Molecular Dynamics Simulation</h4>
+                    <p>
+                        To assess the stability of the structure, we conducted molecular dynamics simulations on four
+                        research subjects using GROMACS. During the trajectory analysis stage, the RMSD values were
+                        calculated with proteins as the analysis objects. The smaller the RMSD value, the more stable
+                        the structure is. The results show that the RMSD of the four research subjects gradually
+                        stabilizes with the increase of simulation time.
+                    </p>
+                    <p>
+                        Based on the above three evaluation indicators, the following are the final number of binding
+                        sites, the proportion of hydrophobic area and the RMSD data of the molecular dynamics simulation
+                        process:
+                    </p>
+                    <p class="Figure">
+                        Table 5 | Summary Data of the Four Objects
+                    </p>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Quantity of CBM</th>
+                                <th>Atomic number</th>
+                                <th>Number of binding sites</th>
+                                <th>Proportion of hydrophobic area</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>1396</td>
+                                <td>37</td>
+                                <td>55.97%</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>1714</td>
+                                <td>47</td>
+                                <td>58.18%</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>2113</td>
+                                <td>50</td>
+                                <td>58.22%</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>2478</td>
+                                <td>23</td>
+                                <td>58.76%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <img src="https://static.igem.wiki/teams/5855/model/molecular-model/protein/rmsd-last.webp"
+                        alt="Figure | RMSD Values of Four Objects During 3ns Molecular Dynamics Simulation"
+                        style="max-width: 60%;">
+                    <p class="Figure">
+                        Figure 11 | RMSD Values of Four Objects During 3ns Molecular Dynamics Simulation
+                    </p>
+
+                    <p>
+                        Fusion proteins with 2 or 3 CBMs perform better theoretically. However, structural analysis in
+                        PyMOL shows three CBMs span both sides of the cellulose plane, conflicting with the project goal
+                        of coating one side, making this design unfeasible. Structure diagrams are shown below:
+                    </p>
+                    <img src="https://static.igem.wiki/teams/5855/model/molecular-model/protein/cbms-new.svg"
+                        alt="Figure | Structure Diagram of Four Objects in Pymol">
+                    <p class="Figure">
+                        Figure 12 | Structure Diagram of Four Objects in Pymol
+                    </p>
+                    <p>
+                        Based on the above analysis and taking into account factors such as protein expression
+                        efficiency and construction complexity, we ultimately chose to retain two CBM proteins in the
+                        fusion protein as the design scheme.
+                    </p>
+
+        </div>
+
+
+
+        <h2 class="section-title" id="section4">References</h2>
+
+        <div class="content-section">
+
+            <ul class="references">
+                <li><span class="reference-number">[1]</span>Leonarski F, Jasiński M, Trylska J. Thermodynamics of the
+                    FourU RNA Thermal Switch Derived from Molecular Dynamics Simulations and Spectroscopic Techniques.
+                    <i>Biochimie</i>, 2019, 156: 22-32.
+                </li>
+                <li><span class="reference-number">[2]</span>Zayni S, Damiati S, Moreno-Flores S, Amman F, Hofacker I,
+                    Jin D, Ehmoser E-K. Enhancing the Cell-Free Expression of Native Membrane Proteins by In Silico
+                    Optimization of the Coding Sequence—An Experimental Study of the Human Voltage-Dependent Anion
+                    Channel. <i>Membranes</i>, 2021, 11(10): 741.</li>
+                <li><span class="reference-number">[3]</span>Waldminghaus T, Heidrich N, Brantl S, Narberhaus F. FourU:
+                    A Novel Type of RNA Thermometer in Salmonella. <i>Molecular Microbiology</i>, 2007, 65: 413-424.
+                </li>
+                <li><span class="reference-number">[4]</span>Abramson J, Adler J, Dunger J, et al. Accurate Structure
+                    Prediction of Biomolecular Interactions with AlphaFold 3. <i>Nature</i>, 2024, 630(8016): 493-500.
+                </li>
+                <li><span class="reference-number">[5]</span>Pronk S, Páll S, Schulz R, et al. GROMACS 4.5: A
+                    High-Throughput and Highly Parallel Open Source Molecular Simulation Toolkit. <i>Bioinformatics</i>,
+                    2013, 29(7): 845-854.</li>
+                <li><span class="reference-number">[6]</span>Evans R, O'Neill M, Pritzel A, et al. Protein Complex
+                    Prediction with AlphaFold-Multimer. <i>bioRxiv</i>, 2021: 2021.10.04.463034.</li>
+                <li><span class="reference-number">[7]</span>Timmer B J J, Mooibroek T J. Intermolecular π–π Stacking
+                    Interactions Made Visible. <i>Journal of Chemical Education</i>, 2020, 98(2): 540-545.</li>
+            </ul>
+
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static',filename='js/infor.js') }}"></script>
+
+{% endblock %}

@@ -1,0 +1,995 @@
+{% extends "layout.html" %}
+{% block title %}Education{% endblock %}
+{% block lead %}This is Education page{% endblock %}
+
+{% block page_content %}
+
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/infor.css') }}">
+
+<script src="{{ url_for('static',filename='js/lenis.js') }}"></script>
+
+<div class="head-container">
+	<div class="head-header"></div>
+
+	<div class="head-main">
+		<!-- 左侧内容区域 -->
+		<div class="head-left-section">
+			<!-- 丝带图片 -->
+			<div class="head-ribbon">
+				<img src="https://static.igem.wiki/teams/5855/generalimg/bupi.svg" alt="Ribbon" class="placeholder-img">
+			</div>
+
+			<!-- 剪刀图片 -->
+			<div class="head-scissors">
+				<img src="https://static.igem.wiki/teams/5855/generalimg/jiandao.svg" alt="Scissors"
+					class="placeholder-img">
+			</div>
+
+			<!-- 标题 -->
+			<div class="head-title">Education</div>
+
+			<!-- 描述文字 -->
+			<div class="head-description">
+				"Education is not the filling of a pail, but the lighting of a fire." <br>— William Butler
+				Yeats
+			</div>
+		</div>
+
+		<!-- 右侧背景图片区域 -->
+		<div class="head-right-section">
+			<img src="https://static.igem.wiki/teams/5855/heroimg/education.webp" alt="Classroom Scene"
+				class="background-image">
+			<div class="gradient-overlay"></div>
+		</div>
+	</div>
+
+	<div class="head-footer"></div>
+
+</div>
+<div class="top-bar"></div>
+
+<div class="main-container">
+	<div class="nav-placeholder"></div>
+	<div class="left-nav-menu">
+		<div class="nav-item level-1" data-target="section1">
+			<span class="circle"></span>
+			Abstract
+		</div>
+
+
+
+		<div class="nav-item level-1" data-target="section2">
+			<span class="circle"></span>
+			Analyze | Understand the Learner
+		</div>
+
+
+
+		<div class="nav-item level-1" data-target="section3">
+			<span class="circle"></span>
+			Trigger | Activate on the Ground
+		</div>
+		<div class="nav-item level-2" data-target="section3-1">
+			<span class="circle small"></span>
+			<span class="text2">Campus × Discovery</span>
+		</div>
+		<div class="nav-item level-2" data-target="section3-2">
+			<span class="circle small"></span>
+			<span class="text2">Science × Practice</span>
+		</div>
+		<div class="nav-item level-2" data-target="section3-3">
+			<span class="circle small"></span>
+			<span class="text2">Nature × Curiosity</span>
+		</div>
+		<div class="nav-item level-2" data-target="section3-4">
+			<span class="circle small"></span>
+			<span class="text2">Life × Scitech</span>
+		</div>
+
+
+
+		<div class="nav-item level-1" data-target="section4">
+			<span class="circle"></span>
+			Generalize | Scale Up
+		</div>
+		<div class="nav-item level-2" data-target="section4-1">
+			<span class="circle small"></span>
+			<span class="text2">Multi-platform Content Dissemination</span>
+		</div>
+		<div class="nav-item level-2" data-target="section4-2">
+			<span class="circle small"></span>
+			<span class="text2">Independent Platform Development</span>
+		</div>
+		<div class="nav-item level-2" data-target="section4-3">
+			<span class="circle small"></span>
+			<span class="text2">Cross-team Collaborative Practices</span>
+		</div>
+
+
+		<div class="nav-item level-1" data-target="section5">
+			<span class="circle"></span>
+			Consolidate | Optimize Continuously
+		</div>
+
+
+		<div class="nav-item level-1" data-target="section6">
+			<span class="circle"></span>
+			References
+		</div>
+
+
+	</div>
+
+
+	<div class="right-content">
+
+		<div class="progress-indicator">
+			<div class="progress-line">
+				<img src="https://static.igem.wiki/teams/5855/generalimg/lineline.svg" alt="">
+			</div>
+			<img class="progress-pointer" src="https://static.igem.wiki/teams/5855/generalimg/mvsz-half.webp" alt="指示器">
+		</div>
+
+
+		<h2 class="section-title" id="section1">Abstract</h2>
+		<div class="content-section">
+			<p>
+				In IHP's "Double-Helix Model" — composed of intertwined societal and technological strands — education
+				acts as the essential "base pairs" that connect and stabilize the structure, enabling dynamic two-way
+				learning between our project and the real world. To strengthen this connection, we developed <b>the ATGC
+					framework (Analyze, Trigger, Generalize, Consolidate)</b>, through which we have engaged <b>1,000+
+					participants, covered 12 cities, collaborated with 19 teams, and gathered 600+ valid survey
+					responses</b>.
+			</p>
+			<p>
+				The four dimensions form a closed loop: <b>Analyze</b> enhances activity relevance through targeted
+				audience analysis; <b>Trigger</b> initiates engagement through independently executed activities;
+				<b>Generalize</b> expands impact via collaborative outreach and online dissemination; and
+				<b>Consolidate</b> enables continuous improvement through reflective iteration.
+			</p>
+
+			<img src="https://static.igem.wiki/teams/5855/edu/analyze-final.webp"
+				alt="Figure 1 | ATGC Cycle: Iterative Growth of Education" style="max-width: 60%;">
+
+			<p class="Figure">
+				Figure 1 | ATGC Cycle: Iterative Growth of Education
+			</p>
+			<p>
+				Ultimately, the ATGC framework operationalizes education as the foundational link in the "Double-Helix
+				Model", turning synthetic biology from an abstract concept into a topic co-understood with the public,
+				and ensuring our technology remains responsive to societal needs.
+			</p>
+
+		</div>
+
+		<h2 class="section-title" id="section2">Analyze | Understand the Learner</h2>
+		<div class="content-section">
+			<p>
+				Educational initiatives often fail due to a mismatch between content design and audience traits. To
+				address this, Analyze integrate Bloom's Taxonomy of Educational Objectives — covering three key
+				domains
+				(cognitive, affective, and psychomotor) — to conduct in-depth analysis of different target
+				audiences'
+				characteristics. This process aims to <b>provide clear direction</b> for subsequent offline Trigger
+				activities and online Generalize content, avoiding arbitrariness in educational practices. Combined
+				with
+				the theory's core dimensions, the key characteristics of each target audience group are organized
+				into
+				the table below, which serves as a direct basis for activity design:
+			</p>
+			<p class="Figure">
+				Table 1 | Educational Analysis Across the Lifespan
+			</p>
+			<img src="https://static.igem.wiki/teams/5855/edu/table.webp"
+				alt="Table 1 | Educational Analysis Across the Lifespan" style="max-width: 90%;">
+			<p>
+				In summary, based on Bloom's Taxonomy, this table clarifies the core characteristics of each target
+				audience group and provides direct design guidance for subsequent phases. For instance, Trigger designs
+				a series of hands-on workshops for children (aligning with their psychomotor preferences), while
+				Generalize distributes popular science content on "the use of synthetic biology" to all age groups
+				(matching their cognitive and affective needs). This ensures <b>educational practices accurately align
+					with the characteristics of different groups and support the implementation of the ATGC educational
+					cycle</b>.
+			</p>
+
+
+		</div>
+
+
+		<h2 class="section-title" id="section3">Trigger | Activate on the Ground</h2>
+
+		<div class="content-section">
+
+			<img src="https://static.igem.wiki/teams/5855/edu/trigger.webp"
+				alt="Figure 2 | Effectiveness of the Trigger series activities" style="max-width: 60%;">
+			<p class="Figure">
+				Figure 2 | Effectiveness of the Trigger series activities
+			</p>
+			<p>
+				As the activation phase of the ATGC framework, Trigger bridges audience analysis (Analyze) and broad
+				dissemination (Generalize). Through independently organized offline initiatives, we successfully
+				<b>engaged participants aged 5 to 55+</b>, with <b>over 900 participants</b> and <b>1,900+ views</b> on
+				official platforms.
+			</p>
+			<p>
+				Each activity was designed as part of a branded series to enhance thematic recognition:
+			</p>
+
+			<ul class="uul">
+				<li>
+					<p>
+						<b>Nature × Curiosity:</b> Hands-on workshops for children to spark interest through
+						play.
+					</p>
+				</li>
+				<li>
+					<p>
+						<b>Campus × Discovery:</b> Interactive science classes for teenage students, fostering
+						engagement through participation.
+					</p>
+				</li>
+				<li>
+					<p>
+						<b>Science × Practice:</b> Themed orienteering and fabric upcycling workshops for university
+						students, emphasizing hands-on application.
+					</p>
+				</li>
+				<li>
+					<p>
+						<b>Life × Scitech:</b> Clothing recycling and practical science activities for older adults,
+						highlighting everyday relevance.
+					</p>
+				</li>
+			</ul>
+
+			<p>
+				These branded experiences successfully shifted participant attitudes from awareness to active interest,
+				creating a solid foundation for subsequent large-scale promotion in the Generalize phase.
+			</p>
+
+			<h3 class="sub-title" id="section3-1">Campus × Discovery</h3>
+			<h4 class="mini-title">"Exploring the Wonderful World of Microorganisms" Popular Science Activity</h4>
+			<p>
+				<b style="font-size:2.2rem!important">Analyze: </b> This activity engaged junior high students (ages 12–15) who possessed basic biological
+				knowledge but limited familiarity with synthetic biology. Cognitively, they learned best through
+				<b>concrete examples</b> rather than abstract theory. Affectively, they valued <b>interactive
+					participation</b> over one-way instruction. Psychomotor skills allowed them to complete simple
+				hands-on tasks. The activity was designed to <b>use daily-life scenarios and interactive formats</b> to
+				spark interest in synthetic biology without overwhelming students with complex content.
+			</p>
+			<p>
+				<b style="font-size:2.2rem!important">Process: </b> The session introduced synthetic biology through relatable examples like food
+				fermentation and environmental protection material improvement. It covered microbial categories, the
+				role of <i>E. coli</i> as a common chassis organism, and basic safety concepts. Interactive segments —
+				including a microbe matching game and a quiz challenge — enabled students to <b>apply knowledge in a
+					playful, engaging setting</b>. The activity concluded by guiding participants to online follow-up
+				content.
+			</p>
+			<img src="https://static.igem.wiki/teams/5855/edu/nanligong1.webp"
+				alt="Figure 3 | Students interacting with our member" style="max-width: 60%;">
+			<p class="Figure">
+				Figure 3 | Students interacting with our member
+			</p>
+			<p>
+				<b style="font-size:2.2rem!important">Consolidate: </b> Student feedback indicated that while interactive elements were effective, the
+				audience's readiness for synthetic biology topics remained limited. Their cognitive stage was more
+				suited to foundational knowledge than ethical or technical debates. This insight prompted a strategic
+				shift in subsequent programming: the Gene Island Exploration Program was redesigned for high school
+				students, who demonstrated greater capacity for abstract reasoning and critical discussion. This
+				adjustment ensured that <b>content complexity better matched participants' developmental levels,
+					improving engagement and educational impact</b>.
+			</p>
+			<img src="https://static.igem.wiki/teams/5855/edu/nanligong2.webp"
+				alt="Figure 4 | A group photo of our members and classmates" style="max-width: 60%;">
+			<p class="Figure">
+				Figure 4 | A group photo of our members and classmates
+			</p>
+			<h4 class="mini-title">"Gene Island Exploration Program" with Qingjiang High School</h4>
+			<p>
+				<b style="font-size:2.2rem!important">Analyze: </b>This activity targeted high school students (aged 16-17) who possessed <b>basic logical
+					thinking skills</b> and the ability to <b>engage in group collaboration and in-depth discussion</b>.
+				Cognitively, they <b>showed interest in cutting-edge science</b> but had limited understanding of
+				synthetic biology. Affectively, they preferred science fiction scenarios and hands-on practice over
+				one-way instruction. Psychomotor skills enabled them to perform standardized experimental operations.
+				The activity aimed to <b>stimulate interest in synthetic biology through role-playing and practical
+					tasks while fostering scientific thinking and teamwork</b>.
+			</p>
+			<p>
+				<b style="font-size:2.2rem!important">Process: </b>The activity consisted of two main stages:
+			</p>
+			<p>
+				The theoretical introduction used science fiction works such as Jurassic Park to <b>initiate discussions
+					on real-world ethical issues</b>, including whether genetic editing disrupts the natural order and
+				how synthetic life challenges ethical boundaries.
+			</p>
+
+			<img src="https://static.igem.wiki/teams/5855/edu/island-1.webp"
+				alt="Figure 5 | Students engaging in a lecture and ethical discussion">
+			<p class="Figure">
+				Figure 5 | Students engaging in a lecture and ethical discussion
+			</p>
+			<p>
+				The practical exploration phase featured the "Gene Island" role-playing challenge, comprising three key
+				segments: the "Memory Cliff" knowledge quiz to <b>reinforce basic concepts</b>, the "Reconstruction
+				Canyon" plasmid assembly simulation allowing students to <b>manipulate components and explain their
+					functions</b>, and the "Crystal Core Basin" future cell factory design task, which required
+				interdisciplinary collaboration among scientists, ethics advisors, and environmental assessors to
+				<b>cultivate innovative and critical thinking</b>.
+			</p>
+			<img src="https://static.igem.wiki/teams/5855/edu/gene-island-2.webp"
+				alt="Figure 6 | Students assembling plasmids and explaining their functions" style="max-width: 60%;">
+			<p class="Figure">
+				Figure 6 | Students assembling plasmids and explaining their functions
+			</p>
+			<p>
+				<b style="font-size:2.2rem!important">Consolidate: </b>Student feedback indicated that immersive role-playing and open ethical debates
+				significantly enhanced both engagement and learning outcomes. This success confirmed that high school
+				students respond positively to interactive formats combining hands-on practice and critical discussion.
+				Building on these insights, the team refined the role-playing and mission-based model into the
+				"Plasmid Campus Orienting Activity", <b>integrating knowledge clues into a physical campus
+					environment to extend the educational impact</b>. This iterative process demonstrates our commitment
+				to continuously improving educational strategies based on participant feedback.
+			</p>
+
+			<h3 class="sub-title" id="section3-2">Science × Practice</h3>
+			<h4 class="mini-title">Plasmid Campus Orienting Activity</h4>
+			<p>
+				<b style="font-size:2.2rem!important">Analyze: </b> This activity targeted university students aged 18–22. Although individual backgrounds
+				varied, the group generally possessed basic knowledge of synthetic biology and plasmids but lacked
+				deeper understanding of specific components such as promoters and terminators. Cognitively, they could
+				<b>quickly grasp professional concepts but required hands-on experience to reinforce memory</b>.
+				Affectively, they <b>preferred interactive formats</b> like combining sports and games, valuing team
+				collaboration. Psychomotor skills allowed them to <b>complete outdoor tasks with complex rules</b>. The
+				activity integrated plasmid knowledge into campus orienteering to <b>strengthen understanding of plasmid
+					component functions through team-based games</b>.
+			</p>
+			<p>
+				<b style="font-size:2.2rem!important">Process: </b> Five themed checkpoints corresponding to core plasmid components were set up: the
+				promoter checkpoint used a card-flipping game to simulate transcription initiation; the target gene
+				checkpoint employed a sandbag-tossing scoring mechanism to represent gene acquisition; the terminator
+				checkpoint featured a "1-2-3 Statues" game to demonstrate transcription termination signals; the marker
+				gene checkpoint involved charades to reinforce terminology; and the origin of replication checkpoint
+				used ping-pong passing to simulate bidirectional plasmid replication. Teams planned their own routes to
+				collect component stickers and assemble a complete plasmid card. A hidden mission with plasmid-related
+				Q&A offered time bonuses for correct answers.
+			</p>
+			<img src="https://static.igem.wiki/teams/5855/edu/orient1.webp"
+				alt="Figure 7 | Participants listening to the explanation of rules" style="max-width: 60%;">
+			<p class="Figure">
+				Figure 7 | Participants listening to the explanation of rules
+			</p>
+			<img src="https://static.igem.wiki/teams/5855/edu/orient2.webp"
+				alt="Figure 8 | Participants playing charades in the mark gene checkpoint" style="max-width: 60%;">
+			<p class="Figure">
+				Figure 8 | Participants playing charades in the mark gene checkpoint
+			</p>
+			<p>
+				<b style="font-size:2.2rem!important">Consolidate: </b> Participant feedback confirmed that integrating scientific knowledge into sports
+				significantly enhanced learning engagement and retention. This <b>hands-on approach successfully
+					stimulated deeper interest in synthetic biology among non-specialist students</b>. Based on these
+				findings, the team subsequently organized an iGEM campus promotion event incorporating practical
+				sessions such as waste fabric collage, further expanding the reach of synthetic biology on campus. The
+				activity also <b>highlighted the need to engage younger audiences</b>, providing important insights for
+				developing future popular science activities for children.
+			</p>
+
+
+			<h4 class="mini-title">Campus Promotion Activity for Bacterial Cellulose Project</h4>
+			<p>
+				<b style="font-size:2.2rem!important">Analyze: </b> This activity targeted university students. Cognitively, while students <b>possessed
+					basic biological knowledge, most lacked understanding of specialized applications like bacterial
+					cellulose materials</b>. Affectively, they <b>responded well to interactive formats that combine
+					creativity and hands-on experience</b>. Psychomotor skills enabled them to <b>engage in practical
+					tasks with appropriate guidance</b>. The activity aimed to <b>promote our project on
+					temperature-controlled one-step synthesis of colored bacterial cellulose</b> through engaging
+				methods.
+			</p>
+			<p>
+				<b style="font-size:2.2rem!important">Process: </b> The activity featured three connected segments. It started with a project introduction
+				session using Q&A to <b>explain the principles and advantages of bacterial cellulose synthesis</b>.
+				Next, an IHP questionnaire <b>gathered participant feedback on material innovation applications</b>. The
+				main session involved creative collage-making using discarded Song-style brocade, allowing students to
+				<b>physically engage with textile materials while discussing sustainable alternatives</b>. An evening
+				iGEM promotion session briefly <b>outlined competition participation opportunities</b>.
+			</p>
+			<img src="https://static.igem.wiki/teams/5855/edu/songjin-1.webp"
+				alt="Figure 9 | Event site and the completed fabric collage product" style="max-width: 70%;">
+
+
+			<p class="Figure">
+				Figure 9 | Event site and the completed fabric collage product
+			</p>
+
+			<img src="https://static.igem.wiki/teams/5855/edu/campus-group.webp"
+				alt="Figure 10 | A group photo of our members and all the audiences" style="max-width: 70%;">
+
+
+			<p class="Figure">
+				Figure 10 | A group photo of our members and all the audiences
+			</p>
+
+			<p>
+				<b style="font-size:2.2rem!important">Consolidate: </b> Participant response was highly positive, with nearly 90% expressing strong interest
+				in the project's innovative approach to combining traditional textiles with biotechnology. The activity
+				successfully demonstrated <b>the appeal of presenting specialized research through culturally relevant,
+					hands-on formats</b>. This experience will guide future project promotion activities, particularly
+				in developing effective methods for communicating materials science concepts to student audiences.
+			</p>
+
+			<p class="Figure">
+				Table 2 | Survey data on attitudes toward fun-based education
+			</p>
+
+
+			<img src="https://static.igem.wiki/teams/5855/edu/data2.webp"
+				alt="Figure 10 | A group photo of our members and all the audiences" style="max-width: 60%;">
+
+
+			<h3 class="sub-title" id="section3-3">Nature × Curiosity</h3>
+
+			<h4 class="mini-title">2025 National Science and Technology Week Popularization Activity</h4>
+			<p>
+				<b style="font-size:2.2rem!important">Analyze: </b> This activity targeted children aged 5–8. Cognitively, they <b>thought concretely and
+					struggled with abstract concepts like synthetic biology</b>. Affectively, they <b>showed strong
+					enthusiasm for hands-on practice and creative expression</b>. Psychomotor skills were developing,
+				enabling them to <b>complete simple crafting tasks</b>. The activity aimed to <b>translate core
+					principles of synthetic biology</b> — such as component assembly and teamwork — <b>into tangible
+					artistic experiences</b>.
+			</p>
+			<p>
+				<b style="font-size:2.2rem!important">Process: </b> The activity progressed through three experiential phases that <b>creatively introduced
+					synthetic biology concepts</b>. The seed collage session enabled children to explore component
+				assembly by creating artworks from diverse seeds.
+			</p>
+
+			<p>
+				In the clay modeling phase, participants learned about structure construction by shaping crops from
+				basic materials.
+			</p>
+			<p>
+				Finally, the block stacking session emphasized teamwork logic through collaborative building with
+				role-based figures. Each phase transformed abstract scientific principles into age-appropriate sensory
+				experiences.
+			</p>
+
+			<img src="https://static.igem.wiki/teams/5855/edu/week-1.webp"
+				alt="Figure 11 | Children creating seed paintings, clay artworks, and block constructions on site"
+				style="max-width: 60%;">
+
+			<p class="Figure">
+				Figure 11 | Children creating seed paintings, clay artworks, and block constructions on site
+			</p>
+
+			<p>
+				<b style="font-size:2.2rem!important">Consolidate: </b> Feedback confirmed strong engagement through hands-on formats. As our research
+				project was finalized later, this activity focused on general synthetic biology concepts. This informed
+				the subsequent "Little Fabric Artist in Leaf Dyeing Workshop", which <b>integrated project-specific
+					content</b>. The activity also <b>revealed demand for older adult-oriented outreach</b>, guiding
+				future community expansion.
+			</p>
+
+			<h4 class="mini-title">“Little Fabric Artist in Leaf Dyeing Workshop” Popular Science Activity</h4>
+			<p>
+				<b style="font-size:2.2rem!important">Analyze: </b> This activity targeted children aged 5–11. Cognitively, they were <b>curious about
+					natural plants but had weak abstract thinking skills</b>, making complex scientific principles
+				difficult to grasp. Affectively, they <b>showed strong interest in hands-on exploration and creative
+					activities</b>. Psychomotor skills allowed them to <b>complete simple crafting tasks</b>. The
+				activity used plant printing as a tangible medium to <b>integrate nature exploration with synthetic
+					biology enlightenment, helping children perceive how technology serves life through sensory
+					experiences</b>.
+			</p>
+			<p>
+				<b style="font-size:2.2rem!important">Process: </b> The activity progressed through three connected phases: beginning with plant pigment
+				observation, it introduced different coloring methods including natural dyes and chemical dyes, then
+				<b>highlighted our project's approach using <i>E. coli</i> to produce biological pigments for fabric
+					dyeing</b>. <b>Using building block analogies</b>, we explained the synthetic biology principles
+				behind temperature-controlled one-step synthesis of colored bacterial cellulose. Finally, hands-on leaf
+				printing allowed children to create their own scarves while <b>connecting traditional methods with
+					modern biotechnology</b>.
+			</p>
+			<p>
+				<b style="font-size:2.2rem!important">Consolidate: </b> The activity successfully <b>integrated research content into child-friendly science
+					outreach</b>, confirming the appeal of combining natural materials with technology for young
+				audiences. It also revealed that the current audience was limited to children, excluding older adults.
+				This insight led to the subsequent planning of the "Passing Love with Old Clothes, Popularizing Science
+				with Us" activity to <b>expand coverage to adult groups</b>. Additionally, the geographical limitations
+				of offline events highlighted <b>the need to develop online channels in the Generalize stage</b>.
+			</p>
+
+			<img src="https://static.igem.wiki/teams/5855/edu/pounding1.webp"
+				alt="Figure 12 | Children demonstrating their fabric works" style="max-width: 60%;">
+
+
+			<p class="Figure">
+				Figure 12 | Children demonstrating their fabric works
+			</p>
+
+
+			<img src="https://static.igem.wiki/teams/5855/edu/pounding2.webp"
+				alt="Figure 13 | Member introducing synthetic biology using analogies" style="max-width: 60%;">
+
+
+			<p class="Figure">
+				Figure 13 | Member introducing synthetic biology using analogies
+			</p>
+
+
+			<h3 class="sub-title" id="section3-4">Life × Scitech</h3>
+
+			<h4 class="mini-title">“Passing Love with Old Clothes, Popularizing Science with Us" Activity</h4>
+			<p>
+				<b style="font-size:2.2rem!important">Analyze: </b> This activity primarily targeted older adults in the community. Cognitively, they
+				<b>showed interest in environmental issues</b> but had limited knowledge of specialized topics such as
+				bacterial cellulose materials. Affectively, they <b>preferred practical science outreach formats and
+					participatory public welfare activities</b>. Psychomotor skills leaned toward <b>observation and
+					listening</b> rather than hands-on operation. The activity aimed to <b>combine environmental
+					knowledge dissemination with social action</b> through accessible science communication and a
+				clothing donation drive.
+			</p>
+			<p>
+				<b style="font-size:2.2rem!important">Process: </b> The activity <b>integrated science popularization with a public welfare campaign</b>.
+				Team members first introduced the advantages of bacterial cellulose as an eco-friendly material, using
+				everyday examples related to textile industry pollution. Residents were then guided to participate in a
+				used clothing donation, with the collected items sent to the Daliangshan region through the
+				collaboration with Yuanqi Public Welfare Organization. Displaying bacterial cellulose samples on site
+				allowed residents to interact directly with the new material, enhancing engagement and understanding.
+			</p>
+
+
+			<img src="https://static.igem.wiki/teams/5855/edu/oldclothes1.webp"
+				alt="Figure 14 | Members explaining the concept of bacterial cellulose to residents"
+				style="max-width: 60%;">
+
+
+			<p class="Figure">
+				Figure 14 | Members explaining the concept of bacterial cellulose to residents
+			</p>
+
+			<img src="https://static.igem.wiki/teams/5855/edu/oldclothes2.webp"
+				alt="Figure 15 | Volunteers from Yuanqi Public Welfare Organization in Daliangshan helping locals to organize clothes"
+				style="max-width: 60%;">
+
+
+			<p class="Figure">
+				Figure 15 | Volunteers from Yuanqi Public Welfare Organization in Daliangshan helping locals to organize
+				clothes
+			</p>
+			<p>
+				<b style="font-size:2.2rem!important">Consolidate: </b> The activity successfully <b>expanded outreach to older adult audiences</b>,
+				demonstrating the effectiveness of combining science education with public welfare in community
+				settings. Residents' <b>strong preference for life-related science content</b> provided clear direction
+				for the subsequent "Clothing, Food, Housing, Transportation" popular science series. Feedback also
+				highlighted the limited reach of offline-only activities, leading the team to <b>strengthen online
+					content development during the Generalize stage</b> to broaden impact through multi-platform
+				dissemination. The experience accumulated valuable insights for future science outreach targeting adult
+				groups.
+			</p>
+
+
+		</div>
+
+
+
+		<h2 class="section-title" id="section4">Generalize | Scale Up</h2>
+
+		<div class="content-section">
+			<p>
+				As the amplification phase of the ATGC framework, Generalize transforms the localized engagement
+				achieved in Trigger into <b>broad-reaching impact</b>. By integrating online platforms and cross-team
+				collaborations, we extended our educational reach across <b>12 Chinese cities — from Hainan in the south
+					to Xinjiang in the north</b>—and <b>established partnerships with 19 teams</b>. The self-developed
+				ICII (Into CHINA, Into iGEM) web platform emerged as a core achievement of this phase, featuring the
+				theme "A Dialogue Spanning Millennia — the Modern Silk Road of Synthetic Biology" to showcase
+				<b>cross-regional integration of culture and technology</b>.
+			</p>
+
+			<img src="https://static.igem.wiki/teams/5855/edu/generalize-effect1.webp "
+				alt="Figure 16 | Effectiveness of the Generalize series activities" style="max-width: 60%;">
+
+
+			<p class="Figure">
+				Figure 16 | Effectiveness of the Generalize series activities
+			</p>
+			<p>
+				<b>Scalable Promotion Pathways:</b>
+			</p>
+			<ul class="uul">
+				<li>
+					<p>
+						<b>Multi-platform Content Dissemination:</b> Released PPT-based science courses for junior high
+						students on Bilibili; produced bilingual "The Use of Synthetic Biology in Clothing, Food,
+						Housing, Transportation" content distributed simultaneously on WeChat Official Accounts and
+						Instagram to achieve cross-cultural communication.
+					</p>
+				</li>
+				<li>
+					<p>
+						<b>Independent Platform Development:</b> Operated the ICII web platform, <b>aggregating content
+							from 14 national teams</b> to establish a sustainable communication vehicle.
+					</p>
+				</li>
+				<li>
+					<p>
+						<b>Cross-team Collaborative Practices:</b> Organized a Modern Silk Road themed activity using
+						Xinjiang's Ädris fabric with XJU-CHINA; conducted content co-creation with teams including
+						HKU-HongKong.
+					</p>
+				</li>
+			</ul>
+			<p>
+				Through online-offline integration and synchronized domestic-international platform promotion,
+				Generalize <b>ensured the breakthrough of geographical and cultural barriers</b> in science
+				communication, <b>establishing replicable collaborative models and providing practical cases for
+					scalable synthetic biology outreach</b>.
+			</p>
+
+			<h3 class="sub-title" id="section4-1">Multi-platform Content Dissemination</h3>
+			<h4 class="mini-title">A Series of Popular Science Videos for Junior High School Students on Bilibili</h4>
+
+			<p>
+				<b style="font-size:2.2rem!important">Analyze: </b> This project targeted junior high school students. Cognitively, this group <b>had basic
+					scientific literacy and demonstrated strong comprehension of content integrating nature and
+					technology</b>. Affectively, they <b>showed keen interest in life-oriented and narrative-based
+					science communication formats</b>. Psychomotor skills included <b>proficiency in using video
+					platforms</b> for learning and interaction. The project collaborated with seven teams under the
+				theme "From Nature, For Nurture," aiming to translate specialized research knowledge into content
+				suitable for the cognitive level of junior high school students.
+			</p>
+			<p>
+				<b style="font-size:2.2rem!important">Process: </b> Led by ZQT-Nanjing, the seven teams jointly planned video content based on their
+				respective environmental projects. Following the framework "natural phenomena — scientific principles —
+				environmental applications," NAU-CHINA presented bacterial cellulose synthesis technology under the
+				title "From the Laboratory to the Wardrobe: The Birth of Microbial Fabrics." Videos were produced in PPT
+				narration format, released in multiple episodes on Bilibili, and <b>supplemented with interactive
+					topics.</b> Teams collectively addressed questions in the comment section, fostering effective
+				two-way communication.
+			</p>
+
+			<iframe class="video" src="https://video.igem.org/videos/embed/978mcAVEbq8ZhxdTM7sXW7?loop=1&amp;autoplay=1"
+				frameborder="0" title="NAU-CHINA: From Nature, For Nurture 系列初中生科普视频 (2025) [Chinese]">
+			</iframe>
+			<p class="Figure">
+				Video 1 | NAU-CHINA's popular science video
+			</p>
+
+
+			<p>
+				<b style="font-size:2.2rem!important">Consolidate: </b> The project revealed junior high school students' strong interest in life-centered
+				science content. This positive feedback prompted the launch of the bilingual series "The Use of
+				Synthetic Biology in Clothing, Food, Housing, Transportation", which incorporated real-life cases to
+				<b>enhance the relevance of the content and further improve the effectiveness of science outreach</b>.
+			</p>
+
+			<img src="https://static.igem.wiki/teams/5855/edu/fnfn.webp"
+				alt="Figure 17 | Cooperation poster of seven teams" style="max-width: 40%;">
+
+			<p class="Figure">
+				Figure 17 | Cooperation poster of seven teams
+			</p>
+
+			<h4 class="mini-title">"The Use of Synthetic Biology in Clothing, Food, Housing, Transportation" Series
+				Popular Science Posts</h4>
+			<p>
+				<b style="font-size:2.2rem!important">Analyze: </b> This activity targeted audiences of all age groups. Cognitively, they <b>showed strong
+					interest in daily life-related scientific knowledge but lacked systematic understanding of synthetic
+					biology applications</b>. Affectively, they <b>preferred accessible and engaging content</b>.
+				Psychomotor skills included <b>proficiency in using social media for information access and
+					interaction</b>. The activity used NAU-CHINA's bacterial cellulose fabric project as a starting
+				point, releasing bilingual content simultaneously on WeChat and Instagram to <b>demystify synthetic
+					biology and establish two-way communication</b>.
+			</p>
+
+			<p>
+				<b style="font-size:2.2rem!important">Process: </b> Four themes were developed around clothing, food, housing, and transportation: novel
+				bacterial cellulose fabrics, synthetic biology-enhanced foods, green home solutions, and sustainable
+				travel. Content <b>used everyday language</b> such as "bacteria weaving fabric" and "microbes producing
+				fuel," <b>paired with vivid visuals</b>. Chinese articles <b>included embedded questionnaires</b>, while
+				English versions were adapted for international audiences. Real-time interaction and <b>over 100 valid
+					questionnaire responses formed a closed feedback loop</b>.
+			</p>
+
+			<div class="pdf-container">
+				<iframe src="https://static.igem.wiki/teams/5855/edu/clothing.pdf" frameborder="0"></iframe>
+			</div>
+			<div class="pdf-container">
+				<iframe src="https://static.igem.wiki/teams/5855/edu/food.pdf" frameborder="0"></iframe>
+			</div>
+
+			<div class="pdf-container">
+				<iframe src="https://static.igem.wiki/teams/5855/edu/housing.pdf" frameborder="0"></iframe>
+			</div>
+			<div class="pdf-container">
+				<iframe src="https://static.igem.wiki/teams/5855/edu/transportation.pdf" frameborder="0"></iframe>
+			</div>
+			<p class="centered-text">(The English version of "The Use of Synthetic Biology in Clothing, Food, Housing,
+				Transportation")
+			</p>
+			<p>
+				<b style="font-size:2.2rem!important">Consolidate: </b> Questionnaire feedback indicated high audience interest in bacterial cellulose
+				fabrics in the "clothing" category, alongside concerns about safety and cost. These insights
+				<b>provided critical support for the team's subsequent Integrated Human Practices work</b>,
+				particularly in product outreach and public engagement strategies. The bilingual approach
+				demonstrated the feasibility of international science communication, <b>accumulating experience
+					for future cross-cultural outreach</b>. The two-way communication mechanism also <b>informed
+					the design of interactive features on the ICII platform</b>.
+			</p>
+
+			<h3 class="sub-title" id="section4-2">Independent Platform Development</h3>
+			<h4 class="mini-title">ICII Web Platform</h4>
+
+			<p>
+				<b style="font-size:2.2rem!important">Analyze: </b> This project adopted the theme "A Dialogue Spanning Millennia — the Modern Silk Road of
+				Synthetic Biology", targeting iGEM teams across China and the general public interested in the
+				integration of technology and culture. Cognitively, iGEM teams <b>lacked a platform to demonstrate the
+					connection between their projects and traditional culture</b>, while the public struggled to
+				<b>intuitively understand cross-regional achievements in techno-cultural integration</b>. Affectively,
+				both groups <b>desired a space for bidirectional communication</b>. Psychomotor skills included the
+				ability to use online platforms. The project aimed to <b>build a dedicated web platform that breaks
+					geographical barriers and facilitates multidimensional interaction among teams and between teams and
+					the public</b>.
+			</p>
+
+			<p>
+				<b style="font-size:2.2rem!important">Process: </b> The platform development proceeded in three phases: First, invitations were extended to
+				iGEM teams nationwide, ultimately engaging <b>14 teams spanning 11 cities</b> including Haikou,
+				Guangzhou, Shanghai, and so on, integrating cultural and technological resources from different regions.
+				An interactive platform was then constructed with five core sections: Homepage, ICII Panorama, Dialogue
+				Gallery, Silk Road Forum, and NAU-CHINA's Journey. Finally, offline activities such as campus science
+				outreach and community promotions were conducted to <b>expand the platform's influence</b>, creating an
+				online-offline synergy.
+			</p>
+
+			<img src="https://static.igem.wiki/teams/5855/edu/homepage.webp"
+				alt="Figure 17 | Cooperation poster of seven teams">
+
+			<p class="Figure">
+				Figure 18 | The Homepage of ICII
+			</p>
+			<img src="https://static.igem.wiki/teams/5855/edu/icii-section.webp"
+				alt="Figure 19 | Different sections of our ICII webpage">
+
+			<p class="Figure">
+				Figure 19 | Different sections of our ICII webpage
+			</p>
+
+
+
+
+
+			<p>
+				<b style="font-size:2.2rem!important">Consolidate: </b> The platform successfully connected <b>14 teams across 11 cities</b>,
+				demonstrating the amplifying effect of cross-regional collaboration on science outreach. User feedback
+				collected through the forum provided direction for platform optimization, such as suggestions to
+				incorporate short videos and infographics to diversify content formats. This <b>large-scale,
+					cross-regional</b> collaborative experience <b>had established an important model for networked
+					science popularization and teamwork in the field of synthetic biology</b>.
+			</p>
+
+			<h3 class="sub-title" id="section4-3">Cross-team Collaborative Practices</h3>
+
+			<h4 class="mini-title">Co-compiling the Science Handbook of <i>E. coli</i> with HKU-HongKong</h4>
+
+			<p>
+				<b style="font-size:2.2rem!important">Analyze: </b> This activity was jointly conducted by NAU-CHINA and HKU-HongKong, targeting students,
+				science enthusiasts, and the general public interested in synthetic biology. Cognitively, most audiences
+				<b>perceived <i>E. coli</i> merely as "harmful bacteria", lacking understanding of its application value
+					in synthetic biology</b>. Affectively, they expected content that is <b>both scientifically rigorous
+					and visually engaging</b>. Psychomotor skills included bilingual reading ability. The bilingual
+				Chinese-English version <b>extended the educational reach to an international level</b>.
+			</p>
+			<p>
+				<b style="font-size:2.2rem!important">Process: </b> Responsibilities were clearly divided: NAU-CHINA covered "Basic Knowledge of <i>E.
+					coli</i> " and "Applications of Engineered <i>E. coli</i> ", including classification,
+				metabolic characteristics, advantages as a chassis organism, and its role in sustainable
+				biomaterial production based on the team's project of "Temperature Controlled One-Step Synthesis
+				of Colored Bacterial Cellulose". HKU-HongKong handled "Public Misconceptions and Clarifications"
+				and "Ethics and Biosafety," distinguishing pathogenic from non-pathogenic strains, introducing
+				biosafety controls, and discussing ethical frameworks. The collaboration integrated schematics
+				and case studies to <b>enhance accessibility</b>, <b>completed bilingual adaptation</b>, and
+				<b>incorporated applications</b> such as biofuel production aligned with the Hong Kong Energy
+				Challenge.
+			</p>
+
+			<div class="pdf-container">
+				<iframe
+					src="https://static.igem.wiki/teams/5855/collaboration/handbook-compressed-1-1-pdfgear-com-pdfgear-com.pdf"
+					frameborder="0"></iframe>
+			</div>
+			<p class="centered-text">(The English version of our science handbook of <i>E.coli</i> )
+			</p>
+
+			<p>
+				<b style="font-size:2.2rem!important">Consolidate: </b> The collaboration successfully produced the bilingual science handbook of<i>E.
+					coli</i>, <b>expanding educational impact to a global audience</b>.Through this cross-regional
+				cooperation, we realized that <b>science communication can transcend linguistic and cultural
+					boundaries</b> when supported by creative, inclusive design. This insight encouraged us to think
+				beyond language and explore how synthetic biology could also connect with <b>cultural symbols and
+					traditions</b>. Building on that understanding, we designed the "Modern Silk Road" themed monopoly
+				game, combining <b>Xinjiang's traditional Ädris silk patterns</b> with <b>bacterial cellulose synthesis
+					technology</b>. This transformation from international collaboration to culturally grounded practice
+				<b>demonstrates how synthetic biology education can evolve into a medium for cultural dialogue and
+					inclusivity</b>.
+			</p>
+
+			<h4 class="mini-title">"Modern Silk Road" Themed Monopoly Game</h4>
+			<p>
+				<b style="font-size:2.2rem!important">Analyze: </b> This activity targeted university students. Cognitively, students <b>had limited
+					understanding of the integration between the rich cultural traditions of the Uyghur people and
+					synthetic biology applications</b>. Affectively, they <b>showed strong interest in immersive
+					cultural experiences combined with technological innovation</b>. Psychomotor skills <b>enabled them
+					to engage in hands-on traditional art practices requiring precision</b>. The activity was conducted
+				in collaboration with the XJU-CHINA team, using the diverse cultural heritage of the Uyghur people as a
+				medium to <b>build bridges between traditional culture and modern technology through an innovative
+					monopoly game format</b>.
+			</p>
+			<p>
+				<b style="font-size:2.2rem!important">Process: </b> Centered around the "Modern Silk Road" narrative, participants assumed the role of
+				envoys completing four core stages:
+			</p>
+
+			<ul class="uul">
+				<li>
+					<p>
+						Uyghur Language Basics: Introductory lessons to understand the cultural context behind the
+						language.
+					</p>
+				</li>
+				<li>
+					<p>
+						Ädris Water Marbling Art Practice: Hands-on experience guided by the XJU-CHINA team, with
+						pattern symbolism explained in connection to plasmid mining projects.
+					</p>
+				</li>
+				<li>
+					<p>
+						Synthetic Biology Q&A: Interactive knowledge sharing about NAU-CHINA's bacterial cellulose
+						synthesis technology.
+					</p>
+				</li>
+				<li>
+					<p>
+						ICII Platform Engagement: Students explored project content on the platform and shared
+						cross-cultural insights.
+						Uyghur students demonstrated key techniques onsite, and teams completing all stages received
+						"Cultural Exchange Ambassador" certification.
+					</p>
+				</li>
+			</ul>
+			<img src="https://static.igem.wiki/teams/5855/edu/english-version-of-monopoly.webp"
+				alt="Figure 20 | The English version map of our monopoly game" style="max-width: 70%;">
+
+			<p class="Figure">
+				Figure 20 | The English version map of our monopoly game
+			</p>
+			<img src="https://static.igem.wiki/teams/5855/edu/uyghur-1.webp"
+				alt="Figure 21 | Monopoly activity, Uyghur language lesson, and students' Ädris textile works"
+				style="max-width: 60%;">
+
+			<p class="Figure">
+				Figure 21 | Monopoly activity, Uyghur language lesson, and students' Ädris textile works
+			</p>
+			<p>
+				<b style="font-size:2.2rem!important">Consolidate: </b> By leveraging the rich cultural repository of the Uyghur people as a unique medium,
+				this activity successfully <b>created meaningful dialogue between traditional wisdom and modern
+					science</b>. The fluid artistry of water marbling served as a powerful metaphor for the biological
+				synthesis of bacterial cellulose, allowing students to <b>appreciate the symbiotic relationship between
+					technology and culture through practical engagement</b>. Moving forward, we will continue to explore
+				scientific elements within diverse ethnic cultures, developing series of "Technology + Intangible
+				Cultural Heritage" immersive experiences, and establishing sustainable cross-cultural dialogue
+				mechanisms through the ICII platform. This initiative provides the iGEM community with a successful case
+				study in transforming multicultural resources into science communication momentum, advancing synthetic
+				biology education toward greater cultural inclusivity and innovative breakthroughs.
+			</p>
+
+		</div>
+
+
+		<h2 class="section-title" id="section5">Consolidate | Optimize Continuously</h2>
+
+		<div class="content-section">
+			<p>
+				Throughout the implementation of our education outreach, we established a systematic optimization
+				mechanism. Through continuous feedback collection, needs analysis, and strategy adjustment, we achieved
+				<b>continuous improvement</b> in our educational activities.
+			</p>
+
+			<img src="https://static.igem.wiki/teams/5855/edu/consolidate.webp"
+				alt="Figure 22 | An overview of our Consolidate part" style="max-width: 60%;">
+
+			<p class="Figure">
+				Figure 22 | An overview of our Consolidate part
+			</p>
+
+
+			<h4 class="mini-title">Phase 1: From Classrooms to Game-Based Engagement</h4>
+			<p>
+				Based on feedback received during science popularization activities at Nanjing University of Science and
+				Technology Affiliated Middle School, we identified the need to <b>innovate traditional classroom
+					models</b>. Consequently, we developed the "Gene Island Exploration Program," integrating knowledge
+				into checkpoint games and scenario simulations. This transformation <b>created an immersive learning
+					experience, laying the foundation for subsequent activity innovations</b>.
+			</p>
+			<h4 class="mini-title">Phase 2: Expanding Downward — Covering Younger Children</h4>
+
+			<p>
+				Through parent and community surveys, we identified the demand for science content suitable for
+				children. During the National Science Week, we launched seed collage activities and later developed the
+				"Little Fabric Artist in Leaf Dyeing Workshop" based on our research projects. These activities
+				successfully <b>engaged over 100 children</b>, combining hands-on practices with synthetic biology
+				concepts to <b>extend our reach to younger audiences</b>.
+			</p>
+
+			<h4 class="mini-title">Phase 3: Expanding Upward — Involving Adults and Community</h4>
+			<p>
+				After expanding to younger groups, we further enriched our audience stratification. For university
+				students, we conducted plasmid-themed campus orienteering and iGEM competition promotion activities; for
+				adult groups, we organized "Passing Love with Old Clothes, Popularizing Science with Us" community
+				events. These initiatives <b>established a complete audience system spanning from children to
+					adults</b>.
+			</p>
+
+
+
+			<h4 class="mini-title">Phase 4: Moving Online — Scaling Through Video & Platform</h4>
+			<p>
+				Addressing geographical limitations of offline activities, we promoted digital transformation. We
+				collaborated with multiple teams to produce Bilibili science videos, developed bilingual science
+				content, and established the ICII web platform. This integrated online-offline communication model
+				<b>achieved broader knowledge dissemination</b>.
+			</p>
+
+			<h4 class="mini-title">Phase 5: Exploring Cross — Cultural Communication</h4>
+
+			<p>
+				Through collaboration with HKU-HongKong, we co-created the Chinese-English bilingual science handbook of
+				<i>E.coli</i> and disseminated it through social media. Meanwhile, through the Modern Silk
+				Road themed activities, we explored the integration of synthetic biology with ethnic minority cultures,
+				<b>enriching the cultural dimension of our educational content</b>.
+			</p>
+
+			<h4 class="mini-title">Summary</h4>
+
+			<p>
+				Through systematic iterative optimization, we established five major activity formats: classroom
+				lectures, gamified activities, hands-on practices, outdoor explorations, and digital content. These
+				activities <b>covered multiple age groups</b> from children to adults, <b>maximizing educational
+					impact</b> through online-offline integration.
+			</p>
+			<p>
+				This feedback loop-based optimization approach not only <b>enhanced the educational effectiveness of
+					this project</b> but also <b>provided a referential model for science education promotion, embodying
+					the philosophy of making synthetic biology accessible to diverse groups</b>.
+			</p>
+
+			<p>
+				<i style="color: darkgrey;">
+
+					Note: All photos released in this page have been approved by the individuals involved.</i>
+			</p>
+		</div>
+
+
+
+		<h2 class="section-title" id="section6">References</h2>
+
+		<div class="content-section">
+
+			<ul class="references">
+				<li><span class="reference-number">[1]</span>Bloom B., Engelhart M., Furst E., et al. Taxonomy of
+					educational objectives: The classification of educational goals. Handbook I: Cognitive domain[M].
+					New York: David McKay Company, 1956.</li>
+				<li><span class="reference-number">[2]</span>Krathwohl D., Bloom B., Masia B. Taxonomy of educational
+					objectives: The classification of educational goals. Handbook II: Affective domain[M]. New York:
+					David McKay Company, 1964.</li>
+				<li><span class="reference-number">[3]</span>Simpson E. The classification of educational objectives in
+					the psychomotor domain[M]. The Psychomotor Domain, 1972, 3: 43–56.</li>
+			</ul>
+
+		
+		</div>
+
+	</div>
+</div>
+	<script src="{{ url_for('static',filename='js/infor.js') }}"></script>
+	{% endblock %}	

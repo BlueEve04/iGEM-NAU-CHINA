@@ -1,0 +1,626 @@
+{% extends "layout.html" %}
+{% block title %}Protocol{% endblock %}
+{% block lead %}This is Protocol page{% endblock %}
+
+{% block page_content %}
+
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/infor.css') }}">
+
+<script src="{{ url_for('static',filename='js/lenis.js') }}"></script>
+
+<div class="head-container">
+    <div class="head-header"></div>
+
+    <div class="head-main">
+        <!-- 左侧内容区域 -->
+        <div class="head-left-section">
+            <!-- 丝带图片 -->
+            <div class="head-ribbon">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/bupi.svg" alt="Ribbon"
+                    class="placeholder-img">
+            </div>
+
+            <!-- 剪刀图片 -->
+            <div class="head-scissors">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/jiandao.svg" alt="Scissors"
+                    class="placeholder-img">
+            </div>
+
+            <!-- 标题 -->
+            <div class="head-title">Protocol</div>
+
+            <!-- 描述文字 -->
+            <div class="head-description">
+                "Before creation comes order; our protocol is the bedrock upon which biology performs." — NAU-CHINA
+            </div>
+        </div>
+
+        <!-- 右侧背景图片区域 -->
+        <div class="head-right-section">
+            <img src="https://static.igem.wiki/teams/5855/heroimg/protocol1.webp" alt="Classroom Scene"
+                class="background-image">
+            <div class="gradient-overlay"></div>
+        </div>
+    </div>
+
+    <div class="head-footer"></div>
+
+</div>
+<div class="top-bar"></div>
+
+<div class="main-container">
+    <div class="nav-placeholder"></div>
+    <div class="left-nav-menu">
+        <div class="nav-item level-1" data-target="section1">
+            <span class="circle"></span>
+            LB-Media
+        </div>
+
+        <div class="nav-item level-1" data-target="section2">
+            <span class="circle"></span>
+            TB-Media
+        </div>
+
+        <div class="nav-item level-1" data-target="section3">
+            <span class="circle"></span>
+            Transformation
+        </div>
+
+        <div class="nav-item level-1" data-target="section4">
+            <span class="circle"></span>
+            Plasmid Extraction
+        </div>
+
+        <div class="nav-item level-1" data-target="section5">
+            <span class="circle"></span>
+            DNA Electrophoresis
+        </div>
+
+        <div class="nav-item level-1" data-target="section6">
+            <span class="circle"></span>
+            Gel Extraction
+        </div>
+
+        <div class="nav-item level-1" data-target="section7">
+            <span class="circle"></span>
+            PCR
+        </div>
+
+        <div class="nav-item level-1" data-target="section8">
+            <span class="circle"></span>
+            Homologous Recombination
+        </div>
+
+        <div class="nav-item level-1" data-target="section9">
+            <span class="circle"></span>
+            Protein Expression
+        </div>
+
+        <div class="nav-item level-1" data-target="section10">
+            <span class="circle"></span>
+            SDS-PAGE
+        </div>
+
+        <div class="nav-item level-1" data-target="section11">
+            <span class="circle"></span>
+            Protein Purification
+        </div>
+
+        <div class="nav-item level-1" data-target="section12">
+            <span class="circle"></span>
+            Dialysis
+        </div>
+
+    </div>
+
+
+    <div class="right-content">
+
+        <div class="progress-indicator">
+            <div class="progress-line">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/lineline.svg" alt="">
+            </div>
+            <img class="progress-pointer" src="https://static.igem.wiki/teams/5855/generalimg/mvsz-half.webp"
+                alt="指示器">
+        </div>
+
+        <h2 class="section-title" id="section1">LB-Media</h2>
+        <div class="content-section">
+            <p>LB Liquid Medium (1 L)</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Components</th>
+                        <th>Volume or mass</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Tryptone</td>
+                        <td>10 g</td>
+                    </tr>
+                    <tr>
+                        <td>NaCl</td>
+                        <td>10 g</td>
+                    </tr>
+                    <tr>
+                        <td>Yeast extract</td>
+                        <td>5 g</td>
+                    </tr>
+                    <tr>
+                        <td>Sterilized water</td>
+                        <td>1,000 mL</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>
+                LB Solid Medium (1 L)
+            </p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Components</th>
+                        <th>Volume or mass</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Tryptone</td>
+                        <td>10 g</td>
+                    </tr>
+                    <tr>
+                        <td>NaCl</td>
+                        <td>10 g</td>
+                    </tr>
+                    <tr>
+                        <td>Yeast extract</td>
+                        <td>5 g</td>
+                    </tr>
+                    <tr>
+                        <td>Agar</td>
+                        <td>15 g</td>
+                    </tr>
+                    <tr>
+                        <td>Sterilized water</td>
+                        <td>1,000 mL</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2 class="section-title" id="section2">TB-Media</h2>
+        <div class="content-section">
+            <p>TB Liquid Medium (1 L)</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Components</th>
+                        <th>Volume or mass</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Tryptone</td>
+                        <td>12 g</td>
+                    </tr>
+                    <tr>
+                        <td>Yeast extract</td>
+                        <td>24 g</td>
+                    </tr>
+                    <tr>
+                        <td>Dipotassium hydrogenphosphate</td>
+                        <td>12.54 g</td>
+                    </tr>
+                    <tr>
+                        <td>Potassium dihydrogen phosphate</td>
+                        <td>2.313 g</td>
+                    </tr>
+                    <tr>
+                        <td>Sterilized water</td>
+                        <td>1,000 mL</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>
+                TB Solid Medium (1 L)
+            </p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Components</th>
+                        <th>Volume or mass</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Tryptone</td>
+                        <td>12 g</td>
+                    </tr>
+                    <tr>
+                        <td>Yeast extract</td>
+                        <td>24 g</td>
+                    </tr>
+                    <tr>
+                        <td>Dipotassium hydrogenphosphate</td>
+                        <td>12.54 g</td>
+                    </tr>
+                    <tr>
+                        <td>Potassium dihydrogen phosphate</td>
+                        <td>2.313 g</td>
+                    </tr>
+                    <tr>
+                        <td>Agar</td>
+                        <td>15 g</td>
+                    </tr>
+                    <tr>
+                        <td>Sterilized water</td>
+                        <td>1,000 mL</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2 class="section-title" id="section3">Transformation</h2>
+        <div class="content-section">
+            <h4 class="mini-title">DH5α</h4>
+            <p>1. Thaw competent cells on wet ice. Place the required number of 1.5 mL eppendorfs on wet ice, then make
+                100 µL aliquots of competent cells in the chilled 1.5 mL microcentrifuge tubes.</p>
+            <p>2. Add 10 µL of sample DNA directly into a tube of competent cells. Mix well by gently flicking the tube
+                several times.</p>
+            <p>3. Incubate the cells on ice for 30 min.</p>
+            <p>4. Heat-shock the cells for exactly 45 sec in a 42°C water bath.</p>
+            <p>5. Incubate the cells on ice for 2 min.</p>
+            <p>6. Add 900 µL of LB Liquid Medium.</p>
+            <p>6. Add 900 µL of LB Liquid Medium.</p>
+            <p>7. Shake the tube at 200 rpm for 1 h at 37°C.</p>
+            <p>8. Centrifugate eppendorfs at 12,000 rpm for 3 min and discard 900 µL supernatant. Resuspend cells with
+                the remaining liquid.</p>
+            <p>9. Spread plates with bacterial suspension and incubate for the night.</p>
+            <h4 class="mini-title">BL21(DE3)</h4>
+            <p>1. Thaw competent cells on wet ice. Place the required number of 1.5 mL eppendorfs on wet ice, then make
+                100 µL aliquots of competent cells in the chilled 1.5 mL microcentrifuge tubes.</p>
+            <p>2. Add 10 µL of sample DNA directly into a tube of competent cells. Mix well by gently flicking the tube
+                several times.</p>
+            <p>3. Incubate the cells on ice for 30 min.</p>
+            <p>4. Heat-shock the cells for exactly 45 sec in a 42°C water bath.</p>
+            <p>5. Incubate the cells on ice for 2 min.</p>
+            <p>6. Add 900 µL of LB Liquid Medium.</p>
+            <p>7. Shake the tube at 200 rpm for 1 h at 37°C.</p>
+            <p>8. Centrifugate eppendorfs at 12,000 rpm for 3 min and discard 900 µL supernatant. Resuspend cells with
+                the remaining liquid.</p>
+            <p>9. Spread plates with bacterial suspension and incubate for the night.</p>
+        </div>
+
+        <h2 class="section-title" id="section4">Plasmid Extraction</h2>
+        <div class="content-section">
+            <p class="centered-text">(According to FastPure® Plasmid Mini Kit)</p>
+            <p>1. Transfer 1 - 5 mL of overnight (12 - 16 h) culture to a centrifuge tube, and centrifuge at 10,000 rpm
+                (11,500 × <i>g</i>) for 1 min. Discard the culture medium and place the tube inverted on blotting paper
+                to drain the liquid.</p>
+            <p>2. Add 250 μL of Buffer P1 (make sure that RNase A has been added) to the centrifuge tube containing the
+                precipitated bacterial cells, and mix thoroughly by pipetting or vortexing.</p>
+            <p>3. Add 250 μL of Buffer P2 to the mixture from Step 2. Mix by gently inverting the tube 8 - 10 times to
+                completely lyse the cells. </p>
+            <p>4. Add 350 μL of Buffer P3 to the mixture from Step 3. Immediately invert the tube gently 8 - 10 times to
+                fully neutralize Buffer P2. At this time, white flocculent precipitates should form. Centrifuge at
+                12,000 rpm (13,400 × <i>g</i>) for 10 min.</p>
+            <p>5. Place FastPure DNA Mini Columns into a Collection Tube 2 mL. Carefully transfer the supernatant from
+                Step 4 to the FastPure DNA Mini Columns with a pipette, taking care not to disturb the precipitates.
+                Centrifuge at 12,000 rpm (13,400 × <i>g</i>) for 30 - 60 sec. Discard the filtrate and place the
+                FastPure DNA Mini Columns back into the Collection Tube.</p>
+            <p>6. Add 600 μL of Buffer PW2 (make sure that absolute ethanol has been added) to the FastPure DNA Mini
+                Columns. Centrifuge at 12,000 rpm (13,400 × <i>g</i>) for 30 - 60 sec. Discard the filtrate and place
+                the FastPure DNA Mini Columns back into the Collection Tube.</p>
+            <p>7. Add 600 μL of Buffer PW2 (make sure that absolute ethanol has been added) to the FastPure DNA Mini
+                Columns. Centrifuge at 12,000 rpm (13,400 × <i>g</i>) for 30 - 60 sec. Discard the filtrate and place
+                the FastPure DNA Mini Columns back into the Collection Tube.</p>
+            <p>8. Place the FastPure DNA Mini Columns back into the Collection Tube. Centrifuge the empty column at
+                12,000 rpm (13,400 × <i>g</i>) for 1 min to completely remove the residual wash buffer.</p>
+            <p>9. Place the FastPure DNA Mini Columns in a new sterile 1.5 mL centrifuge tube. Add 30 - 100 μL of
+                Elution Buffer to the center of the spin column membrane. Leave the system at room temperature for 2
+                min, and centrifuge at 12,000 rpm (13,400 × <i>g</i>) for 1 min to elute the DNA.</p>
+            <p>10. Discard the FastPure DNA Mini Columns and store the extracted DNA at -20°C to prevent degradation.
+            </p>
+        </div>
+
+        <h2 class="section-title" id="section5">DNA Electrophoresis</h2>
+        <div class="content-section">
+            <p>1. Place the gel tray in the appropriate position in the gel cartridge and place the comb in the correct
+                position.</p>
+            <p>2. Measure 0.5 g agarose, put it in a 250 mL Erlenmeyer flask, add 50 mL 1 × TAE buffer and mix, then put
+                the Erlenmeyer flask in the oven and heat to boil until the agarose is completely dissolved.</p>
+            <p>3. Add 5 μL GelRed to the solution.</p>
+            <p>4. Pour the solution into the gel casting tray.</p>
+            <p>5. After the gel cools to solid, pull out the comb.</p>
+            <p>6. Place the gel in the electrophoresis chamber with enough TAE buffer.</p>
+            <p>7. Add 10 × loading buffer to the sample and mix, then transfer the mixture to the well on the gel with a
+                pipette.</p>
+            <p>8. Power on, run at 120 V for 30 min.</p>
+        </div>
+
+        <h2 class="section-title" id="section6">Gel Extraction</h2>
+        <div class="content-section">
+            <p class="centered-text">(According to FastPure® Gel DNA Extraction Mini Kit)</p>
+            <p>1. After DNA electrophoresis for fractionating DNA fragments, excise the single stripe of DNA fragment
+                from the agarose gel under UV light. It is recommended to use absorbent paper to absorb apparent
+                moisture of gel and minimize the size of the gel slice by removing extra agarose as possible as you can.
+                Weigh the gel slice (without microcentrifuge tube) to calculate its volume: The volume of 100 mg gel
+                slice is approximately 100 μL, assuming the density is 1 g/mL.</p>
+            <p>2. Add equal volume Buffer GDP, incubate at 50 ~ 55°C for 7 - 10 min (according to the gel size, adjust
+                incubation time until the gel completely dissolved). Invert the tube 2 times during incubation.</p>
+            <p>3. Centrifuge briefly to bring the sample to the bottom of the tube, insert the FastPure DNA Mini
+                Columns-G into the Collection Tubes 2 mL, carefully transfer the solution maximally of 700 μL once a
+                time to the filtration columns, centrifuge at 12,000 rpm (13,800 × <i>g</i>) for 30 - 60 sec.</p>
+            <p>4. Discard the filtrate and add 300 μL of Buffer GDP to the column, incubate at room temperature for 1
+                min, centrifuge at 12,000 rpm (13,800 × <i>g</i>) for 30 - 60 sec.</p>
+            <p>5. Discard the filtrate and add 700 μL of Buffer GW (check if absolute ethanol has been added in
+                advance!) to the column, centrifuge at 12,000 rpm (13,800 × <i>g</i>) for 30 - 60 sec.</p>
+            <p>6. Discard the filtrate and add 700 μL of Buffer GW (check if absolute ethanol has been added in
+                advance!) to the column, centrifuge at 12,000 rpm (13,800 × <i>g</i>) for 30 - 60 sec.</p>
+            <p>7. Discard the filtrate and centrifuge the empty column at 12,000 rpm (13,800 × <i>g</i>) for 2 min.</p>
+            <p>8. Insert the column into a clean 1.5 mL microcentrifuge tube, add 20 - 30 μL of Elution Buffer to the
+                center of the column membrane, incubate for 2 min, and then centrifuge at 12,000 rpm (13,800 × <i>g</i>)
+                for 1 min. Discard the column, store the obtained DNA at -20°C. </p>
+        </div>
+
+        <h2 class="section-title" id="section7">PCR</h2>
+        <div class="content-section">
+            <p>1. Keep all components on ice during the experiment. Thaw, mix, and briefly centrifuge each fraction
+                before use. After use, put them back in -20°C.</p>
+            <p>2. Gently centrifuge to collect the liquid at the bottom of the tube.</p>
+            <p>3. Transfer the PCR tube to the PCR machine, set the parameters and start the thermal cycle. </p>
+            <h4 class="mini-title">Reaction System</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Components (50 μL)</th>
+                        <th>Volume/μL</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2 × Phanta Max Buffer (Dye Plus)</td>
+                        <td>25</td>
+                    </tr>
+                    <tr>
+                        <td>Primer F (10 μM)</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>Primer R (10 μM)</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>template DNA</td>
+                        <td>x</td>
+                    </tr>
+                    <tr>
+                        <td>ddH<sub>2</sub>O</td>
+                        <td>Up to 50</td>
+                    </tr>
+                </tbody>
+            </table>
+            <h4 class="mini-title">Reaction Program</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Steps</th>
+                        <th>Temperature</th>
+                        <th>Time</th>
+                        <th>Cycles</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Initial Denaturation</td>
+                        <td>95°C</td>
+                        <td>3 min</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Denaturation</td>
+                        <td>95°C</td>
+                        <td>15 sec</td>
+                        <td rowspan="3">25 - 35</td>
+                    </tr>
+                    <tr>
+                        <td>Annealing</td>
+                        <td>56 ~ 72°C</td>
+                        <td style="border-right: 1px solid #e9ecef;">15 sec</td>
+                    </tr>
+                    <tr>
+                        <td>Extension</td>
+                        <td>72°C</td>
+                        <td style="border-right: 1px solid #e9ecef;">30 - 60 sec/kb</td>
+                    </tr>
+                    <tr>
+                        <td>Final Extension</td>
+                        <td>72°C</td>
+                        <td>5 min</td>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2 class="section-title" id="section8">Homologous Recombination</h2>
+        <div class="content-section">
+            <p>1. The amount of DNA can be roughly calculated according to the above formula. Dilute the vector and
+                insert at an appropriate ratio to ensure the accuracy of pipetting before preparing the recombination
+                reaction system, and the amount of each component is not less than 1 µL.</p>
+            <p class="quote-block">
+                For ClonExpress II recombination reaction system, the optimal amount of vector required is 0.03 pmol,
+                the optimal amount of insert required is 0.06 pmol (the molar radio of vector to insert is 1:2). These
+                masses can be roughly calculated according to the following formula: <br>
+                The optimal mass of vector required = [0.02 × number of base pairs] ng (0.03 pmol) <br>
+                The optimal mass of insert required = [0.04 × number of base pairs] ng (0.06 pmol)
+            </p>
+            <p>
+                2. Prepare the following reaction on ice:
+            </p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Components</th>
+                        <th>Recombination</th>
+                        <th>Negative control-1</th>
+                        <th>Negative control-2</th>
+                        <th>Positive control</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Linearized Vector</td>
+                        <td>X μL</td>
+                        <td>X μL</td>
+                        <td>0 μL</td>
+                        <td>1 μL</td>
+                    </tr>
+                    <tr>
+                        <td>Insert</td>
+                        <td>Y μL</td>
+                        <td>0 μL</td>
+                        <td>Y μL</td>
+                        <td>1 μL</td>
+                    </tr>
+                    <tr>
+                        <td>5 × CE II Buffer</td>
+                        <td>4 μL</td>
+                        <td>0 μL</td>
+                        <td>0 μL</td>
+                        <td>4 μL</td>
+                    </tr>
+                    <tr>
+                        <td>Exnase II</td>
+                        <td>2 μL</td>
+                        <td>0 μL</td>
+                        <td>0 μL</td>
+                        <td>2 μL</td>
+                    </tr>
+                    <tr>
+                        <td>ddH<sub>2</sub>O</td>
+                        <td>to 20 μL</td>
+                        <td>to 20 μL</td>
+                        <td>to 20 μL</td>
+                        <td>to 20 μL</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>
+                3. Gently pipette up and down for several times to mix thoroughly (DO NOT VORTEX!). Briefly centrifuge
+                to collect the reaction solution to the bottom of the tube.
+
+            </p>
+            <p>
+                4. Incubate at 37°C for 30 min and immediately chill the tube at 4°C or on ice.
+            </p>
+        </div>
+
+        <h2 class="section-title" id="section9">Protein Expression</h2>
+        <div class="content-section">
+            <h4 class="mini-title">1. Bacterial Culture Preparation</h4>
+            <p>Inoculate bacterial culture by adding 1:100 of the overnight-grown bacteria to liquid LB medium. Add
+                appropriate antibiotics to the culture at a final concentration of 1:1000 (Ampicillin final
+                concentration:
+                100 mg/L or Kanamycin final concentration: 50 mg/L). Incubate the culture at 37°C by shaking 200 rpm for
+                2
+                h.</p>
+            <h4 class="mini-title">2. OD Measurement</h4>
+            <p>Use a spectrophotometer to monitor the optical density (OD<sub>600</sub>) of the culture. Continue
+                shaking
+                until the OD<sub>600</sub> reaches 0.6-0.8, indicating the cells are in the mid-log phase, which is the
+                optimal point for induction.</p>
+            <h4 class="mini-title">3. Induction Preparation</h4>
+            <p>Once the culture reaches the desired OD<sub>600</sub>, transfer the Erlenmeyer flasks to an ice-water
+                bath
+                and allow the culture to cool rapidly for 5 min. Ensure that the solution has completely cooled before
+                proceeding to induction.</p>
+            <h4 class="mini-title">4. Induction</h4>
+            <p>Add IPTG at a final concentration of 1:2000(0.5 M IPTG) to the culture to induce protein expression.
+                Shake
+                the culture at 150 rpm at 16°C for 20 h to allow the expression of the target protein.</p>
+            <p class="quote-block">Note: For each protein, prepare two cultures—one without IPTG as the control, and one
+                with IPTG for protein
+                induction.</p>
+            <h4 class="mini-title">5. After Induction</h4>
+            <p>After the overnight incubation, harvest the cells by centrifugation or proceed to downstream protein
+                purification.</p>
+        </div>
+
+        <h2 class="section-title" id="section10">SDS-PAGE</h2>
+        <div class="content-section">
+            <h4 class="mini-title">1. Preparation of Buffer:</h4>
+            <p>Dissolve one pack of MOPS-SDS Running Buffer Powder in 1 L of deionized water to prepare a 1×
+                electrophoresis buffer.</p>
+            <p class="quote-block">Note: It is recommended that the Running Buffer should not be reused more than three
+                times.</p>
+            <h4 class="mini-title">2. Preparation of Precast Gel:</h4>
+            <p>Remove the precast gel from its packaging and peel off the sealing strip from the bottom of the gel
+                cassette.</p>
+            <p>Following the direction indicated by the arrow, gently and parallelly push the comb out of the gel
+                cassette
+                to avoid leaving any residue in the wells.</p>
+            <h4 class="mini-title">3. Installation of Precast Gel:</h4>
+            <p>Install the precast gel into the electrophoresis tank.</p>
+            <h4 class="mini-title">4. Filling the Electrophoresis Tank:</h4>
+            <p>Pour sufficient MOPS-SDS Running Buffer into the inner chamber of the electrophoresis tank, ensuring that
+                the buffer covers the wells by 5-7 mm. Add the same buffer to the outer chamber.</p>
+            <p>For optimal results, the buffer level in the outer chamber should be slightly lower than that in the
+                inner
+                chamber, ensuring that the buffer does not overflow the gel cassette.</p>
+            <p>Using a syringe or another appropriate tool, gently rinse the sample wells with 1× electrophoresis buffer
+                to
+                remove any bubbles or residual storage buffer.</p>
+            <h4 class="mini-title">5. Loading Samples and Running the Gel:</h4>
+            <p>Load the protein samples and protein marker (Trelief® Prestained Protein Ladder, Catalog No.: TSP021)
+                into
+                the wells.</p>
+            <p>Run the gel at a recommended voltage of 160 V, not exceeding 180 V for 30 min.</p>
+            <h4 class="mini-title">6. Gel Storage:</h4>
+            <p>After electrophoresis, carefully remove the gel cassette from the electrophoresis tank.</p>
+            <p>Insert an appropriate prying tool into the gap between the gel plates.</p>
+            <p>Gently pry at the top, middle, and bottom of the gel cassette until the plates are completely separated.
+            </p>
+            <p>Once the plates are open, transfer the gel to water for subsequent steps.</p>
+        </div>
+
+        <h2 class="section-title" id="section11">Protein Purification</h2>
+        <div class="content-section">
+            <p class="centered-text">(According to High Affinity Ni-NTA Resin)</p>
+            <p>1. The bacterial cultures used in protein expression were harvested and centrifuged at 12000 rpm for 10
+                min at 4°C.</p>
+            <p>2. For each culture supernatant, 300 mL of them was concentrated using MiliporesigmatM AmiconTM Ultra
+                CentrifugaFilter Units (3 kDa) to about 10 mL in total.</p>
+            <p>3. Wash the Ni-NTA column with 50 mL PBS.</p>
+            <p>4. Load the concentrated sample in the Ni-NTA column for several times.</p>
+            <p>5. Wash the Ni-NTA column with 50 mL PBS.</p>
+            <p>6. Elute the Ni-NTA column with 200 mM 1.5 mL 250 mM imidazole.</p>
+            <p>7. Wash the Ni-NTA column with 50 mL PBS and store it at 4°C by adding 10 mL ethanol.</p>
+            <p>8. Store the purified protein at -20°C.</p>
+        </div>
+
+        <h2 class="section-title" id="section12">Dialysis</h2>
+        <div class="content-section">
+            <p>1. Fill a SpectraPor® Reservoir with a large volume of appropriate dialysate (buffer). The dialysate
+                volume should be ≥ 100X the sample volume. (Example: dialyze 10 mL sample in 1 L dialysate.)</p>
+            <p>2. Place an appropriately sized magnetic stir bar in the reservoir and place reservoir on a magnetic
+                stir plate. Turn on the stir plate and adjust stirring speed to form a small, gentle vortex.</p>
+            <p>3. Cut dialysis tubing into an appropriate length based on sample volume. Allow 10-20% extra tubing
+                length for air head space to ensure sample buoyancy above the rotating stir bar. Prepare the tubing
+                according to the directions for use.</p>
+            <p>4. Open the first closure and apply to the dialysis tubing 3-5 cm from the bottom.</p>
+            <p>5. Load the sample through the open end of the dialysis tubing. Apply the second closure at least 5 cm
+                from the top end of the dialysis tubing while allowing enough head space for buoyancy.</p>
+            <p>6. Place the dialysis sample in the dialysis buffer ensuring that the sample remains buoyant and does
+                not interfere with the buffer stirring. Adjust stirring speed as necessary.</p>
+            <p>7. Typically, dialysis continues overnight. The dialysate (buffer) may be changed several times during
+                dialysis, making sure to allow 2-4 h of dialysis after the last dialysate change. Samples with higher
+                contaminant concentrations, may need to dialyze for a longer duration with more frequent changes of
+                dialysate solution. </p>
+        </div>
+
+    </div>
+</div>
+    <script src="{{ url_for('static',filename='js/infor.js') }}"></script>
+    {% endblock %}

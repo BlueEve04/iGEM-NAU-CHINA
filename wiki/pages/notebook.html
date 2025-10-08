@@ -1,0 +1,605 @@
+{% extends "layout.html" %}
+{% block title %}Notebook{% endblock %}
+{% block lead %}This is Notebook page{% endblock %}
+
+{% block page_content %}
+
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/infor.css') }}">
+
+<script src="{{ url_for('static',filename='js/lenis.js') }}"></script>
+
+<div class="head-container">
+    <div class="head-header"></div>
+
+    <div class="head-main">
+        <!-- 左侧内容区域 -->
+        <div class="head-left-section">
+            <!-- 丝带图片 -->
+            <div class="head-ribbon">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/bupi.svg" alt="Ribbon" class="placeholder-img">
+            </div>
+
+            <!-- 剪刀图片 -->
+            <div class="head-scissors">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/jiandao.svg" alt="Scissors"
+                    class="placeholder-img">
+            </div>
+
+            <!-- 标题 -->
+            <div class="head-title">Notebook</div>
+
+            <!-- 描述文字 -->
+            <div class="head-description">
+                "Notebook is a time map for our project, marking where we started and how far we've come." — NAU-CHINA
+            </div>
+        </div>
+
+        <!-- 右侧背景图片区域 -->
+        <div class="head-right-section">
+            <img src="https://static.igem.wiki/teams/5855/heroimg/notebook.webp" alt="Classroom Scene"
+                class="background-image">
+            <div class="gradient-overlay"></div>
+        </div>
+    </div>
+
+    <div class="head-footer"></div>
+
+</div>
+<div class="top-bar"></div>
+
+<div class="main-container">
+    <div class="nav-placeholder"></div>
+    <div class="left-nav-menu">
+        <div class="nav-item level-1" data-target="section1">
+            <span class="circle"></span>
+            January - February
+        </div>
+        <div class="nav-item level-1" data-target="section2">
+            <span class="circle"></span>
+            March
+        </div>
+        <div class="nav-item level-1" data-target="section3">
+            <span class="circle"></span>
+            April
+        </div>
+        <div class="nav-item level-1" data-target="section4">
+            <span class="circle"></span>
+            May
+        </div>
+        <div class="nav-item level-1" data-target="section5">
+            <span class="circle"></span>
+            June
+        </div>
+        <div class="nav-item level-1" data-target="section6">
+            <span class="circle"></span>
+            July
+        </div>
+        <div class="nav-item level-1" data-target="section7">
+            <span class="circle"></span>
+            August
+        </div>
+        <div class="nav-item level-1" data-target="section8">
+            <span class="circle"></span>
+            September
+        </div>
+        <div class="nav-item level-1" data-target="section9">
+            <span class="circle"></span>
+            October
+        </div>
+
+    </div>
+
+
+    <div class="right-content">
+
+        <div class="progress-indicator">
+            <div class="progress-line">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/lineline.svg" alt="">
+            </div>
+            <img class="progress-pointer" src="https://static.igem.wiki/teams/5855/generalimg/mvsz-half.webp" alt="指示器">
+        </div>
+
+        <h2 class="section-title" id="section1">January - February</h2>
+        <div class="content-section">
+            <p>From January 18th to February 8th, led by NAU-CHINA 2024, we held the winter training on synthetic
+                biology and the iGEM competition. Our winter training was open to all students interested in iGEM and
+                synthetic biology. The program was designed with the following goals: <br>1. <b>Introduction to</b>
+                <b>iGEM</b> <b>and synthetic biology:</b> Students were introduced to the history, rules, and
+                significance of the iGEM competition, along with the basic principles and core concepts of synthetic
+                biology. This laid a solid foundation for their further involvement. <br>2. <b>Training in literature
+                    review and essential software:</b> Students learned how to conduct efficient literature searches and
+                gained hands-on experience with commonly used tools such as SnapGene and other bioinformatics software,
+                equipping them with the skills to independently explore scientific questions. Also, we provided lessons
+                and guidance for Model, Art, Wiki and HP groups.
+            </p>
+            <img class="noteimg" src="https://static.igem.wiki/teams/5855/notebook/january1.webp" alt="img"
+                style="max-width: 60%;">
+            <p class="Figure"></p>
+            <p>3. <b>Project design in</b> <b>iGEM:</b> Through case studies and guided discussions, students
+                explored how to design an iGEM project, including identifying real-world problems, proposing
+                engineering-based solutions, and integrating both experimental and human practices
+                aspects.Members
+                deepened their understanding of common chassis organisms such as <i><i>E. coli</i></i> and
+                cyanobacteria, while also discussing diverse applications of synthetic biology in fields ranging from
+                environmental protection to biomanufacturing.</p>
+            <img class="noteimg" src="https://static.igem.wiki/teams/5855/notebook/january.webp" alt="img">
+            <p class="Figure"></p>
+        </div>
+
+        <h2 class="section-title" id="section2">March</h2>
+        <div class="content-section">
+            <p><b>1. Registered the team and confirmed core members.</b></p>
+
+            <p>After rounds of selection, we are proud to announce
+                the establishment of the <b>NAU-CHINA 2025 team</b>!
+            </p>
+            <p class="readmore">
+                👉 <a href="{{ url_for('pages', page='members') }}" class="dropdown-item">Meet our members here.</a>
+            </p>
+
+            <img class="noteimg" src="https://static.igem.wiki/teams/5855/notebook/nau.webp" alt="img"
+                style="max-width: 70%;">
+            <p class="Figure"></p>
+            <p><b>2. Wet Lab:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Brainstormed and reviewed literature across different fields to explore potential research
+                        topics.</p>
+                </li>
+                <li>
+                    <p>Identified several directions of interest and evaluated their feasibility.</p>
+                </li>
+                <li>
+                    <p>Held the team meeting to allocate responsibilities and share initial expectations.</p>
+                </li>
+            </ul>
+            <p> <b>3. Human Practices:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Participated in SBC: Synthetic Biology Conference & Exhibition.</p>
+                </li>
+                <li>
+                    <p>Carried out our first education-focused Human Practices activity with Grade 8 students from
+                        Nanjing University of Science and Technology Affiliated Middle School.</p>
+                </li>
+            </ul>
+            <img class="noteimg" style="max-width: 70%;" src="https://static.igem.wiki/teams/5855/notebook/march.webp"
+                alt="img">
+            <p class="Figure"></p>
+        </div>
+
+
+        <h2 class="section-title" id="section3">April</h2>
+        <div class="content-section">
+            <p><b>1. Wet Lab:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Brainstorming & Literature Review: Explored various fields and identified potential project
+                        directions.</p>
+                </li>
+                <li>
+                    <p>First-Stage Experimental Training: Gained hands-on experience with fundamental lab techniques and
+                        safety rules.</p>
+                </li>
+            </ul>
+            <p><b>2. Human Practices:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Plasmid Campus Orienting Activity: Combined science outreach with outdoor engagement.</p>
+                </li>
+                <li>
+                    <p>Continued operating our WeChat official account to record activities and collect feedback.</p>
+                </li>
+            </ul>
+            <p><b>3. Model:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Learned and practiced basic modeling methods to support project design.</p>
+                </li>
+            </ul>
+            <p><b>4. Art:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Designed our team flag and logo to showcase creativity and identity.</p>
+                </li>
+            </ul>
+            <p><b>5. Wiki:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Started training on wiki editing and content organization.</p>
+                </li>
+            </ul>
+            <img class="noteimg" style="max-width: 70%;" src="https://static.igem.wiki/teams/5855/notebook/april.webp"
+                alt="img">
+            <p class="Figure"></p>
+        </div>
+
+
+        <h2 class="section-title" id="section4">May</h2>
+        <div class="content-section">
+            <p><b>1. Wet Lab:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Brainstorming & Literature Review: Explored different research fields and read relevant papers.
+                    </p>
+                </li>
+                <li>
+                    <p>Second-Stage Experimental Training.</p>
+                </li>
+                <li>
+                    <p>Learned a series of experimental operations with <i>E. coli</i>.</p>
+                </li>
+                <li>
+                    <p>Reinforced laboratory safety awareness.</p>
+                </li>
+                <li>
+                    <p>Continued reading papers related to synthetic biology and our project.</p>
+                </li>
+            </ul>
+            <p><b>2. Human Practices:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Hold the Gene Island Exploration Program with Qingjiang High School's students.</p>
+                </li>
+                <li>
+                    <p>Carried out the 2025 National Science and Technology Week Popularization Activity.</p>
+                </li>
+                <li>
+                    <p>Continued operating our WeChat official account to record activities and collect feedback.</p>
+                </li>
+                <li>
+                    <p>Proposed the "Double-Helix Model" for this year's IHP section and the ATGC framework for the
+                        Education section.</p>
+                </li>
+            </ul>
+            <p><b>3. Model:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Continued learning modeling methods to support project design.</p>
+                </li>
+            </ul>
+            <p><b>4. Art:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Designed creative memes and team merchandise.</p>
+                </li>
+            </ul>
+            <p><b>5. Wiki:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Learned wiki editing and webpage construction.</p>
+                </li>
+            </ul>
+            <img class="noteimg" style="max-width: 70%;" src="https://static.igem.wiki/teams/5855/notebook/may.webp"
+                alt="img">
+            <p class="Figure"></p>
+        </div>
+
+
+        <h2 class="section-title" id="section5">June</h2>
+        <div class="content-section">
+            <p><b>1. Wet Lab:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Determined the project: Temperature-controlled one-step synthesis of colored bacterial cellulose.
+                    </p>
+                </li>
+                <li>
+                    <p>Determine <i>E. coli</i> as engineered bacteria.</p>
+                </li>
+                <li>
+                    <p>Built the gene circuit, read papers related to our project.</p>
+                </li>
+            </ul>
+            <p><b>2. Human Practices:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Discussed with our PI, Professor Chen Xi, determining our project.</p>
+                </li>
+                <li>
+                    <p>Consulted with Professor Zhang Chong, optimizing our experiment's design.</p>
+                </li>
+                <li>
+                    <p>Planned Human Practices activities.</p>
+                </li>
+            </ul>
+            <img class="noteimg" style="max-width: 70%;"
+                src="https://static.igem.wiki/teams/5855/notebook/june-zhongchong.webp" alt="img">
+            <p class="Figure"></p>
+            <p><b>3. Art:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Designed diagrams for the wet lab pathway.</p>
+                </li>
+                <li>
+                    <p>Designed diagrams for the application of our project.</p>
+                </li>
+                <li>
+                    <p>Designed team visuals.</p>
+                </li>
+            </ul>
+            <p><b>4. Model:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Explored and studied the project's concepts.</p>
+                </li>
+                <li>
+                    <p>Reviewed relevant literature.</p>
+                </li>
+                <li>
+                    <p>Developed modeling approaches.</p>
+                </li>
+            </ul>
+            <p><b>5. Wiki:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Prepared wiki content to fully support the project.</p>
+                </li>
+            </ul>
+        </div>
+
+
+        <h2 class="section-title" id="section6">July</h2>
+        <div class="content-section">
+            <p><b>1. Wet Lab:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Optimized the design of the gene circuit.</p>
+                </li>
+                <li>
+                    <p>Verified the function of the gene circuit.</p>
+                </li>
+                <li>
+                    <p>Consulted relevant experts to address experimental challenges.</p>
+                </li>
+            </ul>
+            <img class="noteimg" style="max-width: 70%;" src="https://static.igem.wiki/teams/5855/notebook/july2.webp"
+                alt="img">
+            <p class="Figure"></p>
+            <p><b>2. Human Practices:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Launched “Little Fabric Artist in Leaf Dyeing Workshop” Popular Science Activity.</p>
+                </li>
+                <li>
+                    <p>Collaborated with NNU-CHINA, engaging in team exchanges and knowledge sharing.</p>
+                </li>
+                <li>
+                    <p>Visited Nanjing Institute of Product Quality Inspection, gaining insights into textile testing
+                        standards and practices.</p>
+                </li>
+                <li>
+                    <p>Interviewed with Prof. Hua Shen, professor at Donghua University, expert in textile materials.
+                    </p>
+                </li>
+            </ul>
+            <img class="noteimg" style="max-width: 70%;" src="https://static.igem.wiki/teams/5855/notebook/july.webp"
+                alt="img">
+
+            <p><b>3. Model:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Conducted molecular and mathematical modeling closely aligned with the project, providing support
+                        for experimental design and analysis.</p>
+                </li>
+            </ul>
+
+
+            <p><b>4. Art:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Designed our project poster.</p>
+                </li>
+                <li>
+                    <p>Built the outline of our promotion video.</p>
+                </li>
+            </ul>
+            <img class="noteimg" style="max-width: 70%;"
+                src="https://static.igem.wiki/teams/5855/notebook/july-poster.webp" alt="img">
+            <p class="Figure"></p>
+
+
+            <p><b>5. Wiki:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Learned wiki editing and webpage construction to prepare for our ICII web platform.</p>
+                </li>
+            </ul>
+        </div>
+
+
+        <h2 class="section-title" id="section7">August</h2>
+        <div class="content-section">
+            <p><b>1. Collaborations & Conferences:</b></p>
+
+            <p>
+                1. Attended the 12th CCiC.
+            </p>
+            <p>
+                2. Communicated with
+                HKU-HongKong both face-to-face and online, followed by completing the <i><i>E. coli</i></i> handbook.
+            </p>
+            <p>
+                3. Held an online meeting with UM-Macau.
+            </p>
+            <img class="noteimg" style="max-width: 70%;" src="https://static.igem.wiki/teams/5855/notebook/august.webp"
+                alt="img">
+            <p class="Figure"></p>
+
+            <p><b>2. Wet Lab:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Optimized the expression of bacterial cellulose.</p>
+                </li>
+                <li>
+                    <p>Completed experiments related to TyrBm.</p>
+                </li>
+                <li>
+                    <p>Complete the experients on contribution.</p>
+                </li>
+            </ul>
+
+            <p><b>3. Human Practices:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Visited to Qingdao Textile Museum History Pavilion, exploring the dialogue between traditional
+                        and modern textile industries.</p>
+                </li>
+                <li>
+                    <p>Visited the Intertextile SHANGHAI Home Textiles Fair, gaining insights into trends and
+                        sustainable fabrics.</p>
+                </li>
+                <li>
+                    <p>Launched "Passing Love with Old Clothes, Popularizing Science with Us" activities, promoting
+                        recycling and science outreach.</p>
+                </li>
+                <li>
+                    <p>Joined SynCamp Unconference to clarify the industrialization pathway for bacterial cellulose
+                        fabrics.</p>
+                </li>
+                <li>
+                    <p>Designed the framework of our ICII webpage.</p>
+                </li>
+                <li>
+                    <p>Online thematic articles:</p>
+                    <ul>
+                        <li>
+                            <p>The Use of Synthetic Biology in Clothing.</p>
+                        </li>
+                        <li>
+                            <p>The Use of Synthetic Biology in Food.</p>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+            <img class="noteimg" style="max-width: 70%;" src="https://static.igem.wiki/teams/5855/notebook/august2.webp"
+                alt="img">
+            <p><b>4. Model:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Conducted both molecular modeling and mathematical modeling closely aligned with the project.</p>
+                </li>
+            </ul>
+            <p><b>5. Art:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Released the NAU-CHINA 2025 Promotion Video.</p>
+                </li>
+                <li>
+                    <p>Designed and produced team merchandise.</p>
+                </li>
+            </ul>
+            <p><b>6. Wiki:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Started building the ICII webpage.</p>
+                </li>
+            </ul>
+        </div>
+
+
+        <h2 class="section-title" id="section8">September</h2>
+        <div class="content-section">
+            <p><b>1. Wet Lab:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Verified the overall gene circuit and results.</p>
+                </li>
+                <li>
+                    <p>Completed the improvement part.</p>
+                </li>
+                <li>
+                    <p>Submitted the safety form.</p>
+                </li>
+            </ul>
+            <p><b>2. Human Practices:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Online thematic articles:</p>
+                    <ul>
+                        <li>
+                            <p>The Use of Synthetic Biology in Housing: showcased novel applications of synthetic
+                                biology in
+                                housing.</p>
+                        </li>
+                        <li>
+                            <p>The Use of Synthetic Biology in Transportation: explored innovative ways synthetic
+                                biology may
+                                change transportation.</p>
+                        </li>
+                    </ul>
+                </li>
+
+                <li>
+                    <p>Launched Campus Promotion Activity for Bacterial Cellulose Project, promoting synthetic biology
+                        through campus outreach.</p>
+                </li>
+                <li>
+                    <p>Launched "Modern Silk Road" Themed Monopoly Game.</p>
+                </li>
+            </ul>
+            <img class="noteimg" style="max-width: 70%;"
+                src="https://static.igem.wiki/teams/5855/notebook/september.webp" alt="img">
+            <p><b>3. Model:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Completed basic solving of the models.</p>
+                </li>
+                <li>
+                    <p>Proposed and developed a fashion-related model.</p>
+                </li>
+            </ul>
+            <p><b>4. Art&Wiki:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Designed creative works and started wiki construction.</p>
+                </li>
+            </ul>
+        </div>
+
+        <h2 class="section-title" id="section9">October</h2>
+        <div class="content-section">
+            <p><b>1. Wet Lab:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Completed experiments.</p>
+                </li>
+            </ul>
+
+
+            <p><b>2. Human Practices:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Consulted with Jen Keane, Co-founder and CEO of Modern Synthesis.</p>
+                </li>
+            </ul>
+            <img class="noteimg" style="max-width: 70%;" src="https://static.igem.wiki/teams/5855/notebook/oct.webp"
+                alt="img">
+            <p class="Figure"></p>
+            <p><b>3. Model:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Completed models.</p>
+                </li>
+            </ul>
+            <p><b>4. Art:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Polished wiki.</p>
+                </li>
+            </ul>
+            <p><b>5. Wiki:</b></p>
+            <ul class="uul">
+                <li>
+                    <p>Finished wiki edit.</p>
+                </li>
+            </ul>
+            <p>Note: All photos released in this page have been approved by the individuals involved.</p>
+        </div>
+
+    </div>
+</div>
+
+<script src="{{ url_for('static',filename='js/infor.js') }}"></script>
+{% endblock %}

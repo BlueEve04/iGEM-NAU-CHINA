@@ -1,0 +1,89 @@
+<div class="navbar">
+    <!-- 新增：深色背景遮罩层（负责收缩动画） -->
+    <div class="nav-bg-mask"></div>
+
+    <!-- Logo 区域（不变） -->
+    <div class="logo-container">
+        <img src="https://static.igem.wiki/teams/5855/generalimg/logo.webp" alt="NAU-CHINA 2025 Logo"
+            class="logo-image">
+    </div>
+
+    <!-- 导航菜单（不变） -->
+    <ul class="nav-menu">
+        <li class="nav-item home-item">
+            <a href="{{ url_for('home') }}"
+                class="nav-link {% if request.path == '/' or request.path == '/home' %}active{% endif %}">Home</a>
+        </li>
+        <li class="nav-item project-item">
+            <a href="#"
+                class="nav-link {% if request.path in ['/medal-requirements','/description', '/engineering', '/results', '/implementation', '/contribution'] %}active{% endif %}">Project</a>
+            <div class="dropdown-menu">
+                <div class="dropdown-content">
+                    <a href="{{ url_for('pages', page='medal-requirements') }}" class="dropdown-item">Medal
+                        Requirements</a>
+                    <a href="{{ url_for('pages', page='description') }}" class="dropdown-item">Description</a>
+                    <a href="{{ url_for('pages', page='engineering') }}" class="dropdown-item">Engineering Success</a>
+                    <a href="{{ url_for('pages', page='results') }}" class="dropdown-item">Results</a>
+                    <a href="{{ url_for('pages', page='implementation') }}" class="dropdown-item">Implementation</a>
+                    <a href="{{ url_for('pages', page='contribution') }}" class="dropdown-item">Contribution</a>
+                </div>
+            </div>
+        </li>
+        <li class="nav-item wet-lab-item">
+            <a href="#"
+                class="nav-link {% if request.path in ['/part', '/protocol', '/improvement', '/safety-and-security'] %}active{% endif %}">Wet
+                Lab</a>
+            <div class="dropdown-menu">
+                <div class="dropdown-content">
+                    <a href="{{ url_for('pages', page='part') }}" class="dropdown-item">Part</a>
+                    <a href="{{ url_for('pages', page='protocol') }}" class="dropdown-item">Protocol</a>
+                    <a href="{{ url_for('pages', page='improvement') }}" class="dropdown-item">Improvement</a>
+                    <a href="{{ url_for('pages', page='safety-and-security') }}" class="dropdown-item">Safety</a>
+                </div>
+            </div>
+        </li>
+        <li class="nav-item model-item">
+            <a href="#"
+                class="nav-link {% if request.path in ['/model', '/molecular-modeling', '/mathematical-modeling', '/fashion-modeling'] %}active{% endif %}">Model</a>
+            <div class="dropdown-menu">
+                <div class="dropdown-content">
+                    <a href="{{ url_for('pages', page='model') }}" class="dropdown-item">Overview</a>
+                    <a href="{{ url_for('pages', page='molecular-modeling') }}" class="dropdown-item">Molecular
+                        Modeling</a>
+                    <a href="{{ url_for('pages', page='mathematical-modeling') }}" class="dropdown-item">Mathematical
+                        Modeling</a>
+                    <a href="{{ url_for('pages', page='fashion-modeling') }}" class="dropdown-item">Fashion Modeling</a>
+                </div>
+            </div>
+        </li>
+        <li class="nav-item human-practices-item">
+            <a href="#"
+                class="nav-link {% if request.path in ['/human-practices', '/education', '/collaborations', '/inclusivity'] %}active{% endif %}">Human
+                Practices</a>
+            <div class="dropdown-menu">
+                <div class="dropdown-content">
+                    <a href="{{ url_for('pages', page='human-practices') }}" class="dropdown-item">Integrated Human
+                        Practices</a>
+                    <a href="{{ url_for('pages', page='education') }}" class="dropdown-item">Education</a>
+                    <a href="{{ url_for('pages', page='collaborations') }}" class="dropdown-item">Collaborations</a>
+                    <a href="{{ url_for('pages', page='inclusivity') }}" class="dropdown-item">Inclusivity</a>
+                </div>
+            </div>
+        </li>
+        <li class="nav-item team-item">
+            <a href="#"
+                class="nav-link {% if request.path in ['/members', '/attributions', '/notebook'] %}active{% endif %}">Team</a>
+            <div class="dropdown-menu">
+                <div class="dropdown-content">
+                    <a href="{{ url_for('pages', page='members') }}" class="dropdown-item">Members</a>
+                    <a href="{{ url_for('pages', page='attributions') }}" class="dropdown-item">Attributions</a>
+                    <a href="{{ url_for('pages', page='notebook') }}" class="dropdown-item">Notebook</a>
+                </div>
+            </div>
+        </li>
+    </ul>
+
+</div>
+
+
+<div class="overlay"></div>

@@ -1,0 +1,660 @@
+      
+{% extends "layout.html" %}
+{% block title %}Part{% endblock %}
+{% block lead %}This is Part page{% endblock %}
+
+{% block page_content %}
+
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/infor.css') }}">
+
+<script src="{{ url_for('static',filename='js/lenis.js') }}"></script>
+
+<div class="head-container">
+    <div class="head-header"></div>
+
+    <div class="head-main">
+        <!-- 左侧内容区域 -->
+        <div class="head-left-section">
+            <!-- 丝带图片 -->
+            <div class="head-ribbon">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/bupi.svg" alt="Ribbon" class="placeholder-img">
+            </div>
+
+            <!-- 剪刀图片 -->
+            <div class="head-scissors">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/jiandao.svg" alt="Scissors"
+                    class="placeholder-img">
+            </div>
+
+            <!-- 标题 -->
+            <div class="head-title">Part</div>
+
+            <!-- 描述文字 -->
+            <div class="head-description">
+                "From individual parts, a living system converges; each component engineered to play its perfect role." — NAU-CHINA
+            </div>
+        </div>
+
+        <!-- 右侧背景图片区域 -->
+        <div class="head-right-section">
+            <img src="https://static.igem.wiki/teams/5855/heroimg/part.webp" alt="Classroom Scene"
+                class="background-image">
+            <div class="gradient-overlay"></div>
+        </div>
+    </div>
+
+    <div class="head-footer"></div>
+
+</div>
+<div class="top-bar"></div>
+
+<div class="main-container">
+    <div class="nav-placeholder"></div>
+    <div class="left-nav-menu">
+        <div class="nav-item level-1" data-target="section1">
+            <span class="circle"></span>
+            Overview
+        </div>
+        <div class="nav-item level-1" data-target="section2">
+            <span class="circle"></span>
+            Basic parts
+        </div>
+        <div class="nav-item level-1" data-target="section3">
+            <span class="circle"></span>
+            Composite parts
+        </div>
+        <div class="nav-item level-1" data-target="section4">
+            <span class="circle"></span>
+            Improved parts
+        </div>
+        <div class="nav-item level-1" data-target="section5">
+            <span class="circle"></span>
+            References
+        </div>
+
+
+    </div>
+
+
+    <div class="right-content">
+
+        <div class="progress-indicator">
+            <div class="progress-line">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/lineline.svg" alt="">
+            </div>
+            <img class="progress-pointer" src="https://static.igem.wiki/teams/5855/generalimg/mvsz-half.webp" alt="指示器">
+        </div>
+        <h2 class="section-title" id="section1">Overview</h2>
+        <div class="content-section">
+            <p>This year, NAU-CHINA has designed and characterized 37 parts in total, including 11 new basic parts, 9
+                new composite parts and 5 new improved parts.
+            </p>
+            <p>
+                Traditional textile manufacturing processes, which
+                separate fiber production from dyeing, are highly water-intensive and incompatible with the principles
+                of sustainable fashion. To address these challenges, our project developed an integrated system for
+                bacterial cellulose synthesizing and dyeing using <i>E. coli</i>. We have achieved one-step synthesis of
+                colored bacterial cellulose through temperature regulation with CI857 (BBa_K2816006) and FourU
+                    (BBaK115002). At 25°C, bacterial cellulose was produced in large quantities through cascade
+                amplification. When the temperature was raised to 37°C, natural pigments were expressed to realize
+                customizable and pollution-free dyeing. We added hydrophobic proteins to the surface of bacterial
+                cellulose to form a hydrophobic coating to enhance the fabric's waterproof performance. We showed how we
+                designed and tested the parts in Design and documented them in part registry. Please click the names for
+                more details.</p>
+            <p class="Figure">Table 1. Total Parts</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Part Number</th>
+                        <th>Name</th>
+                        <th>Type</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-257xtc2w" target="_blank">BBa_257XTC2W</a></td>
+                        <td>pET-28a(+)-CYP102A</td>
+                        <td>Device</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25gpch5q" target="_blank">BBa_25GPCH5Q</a></td>
+                        <td>CYP102A indigoidine synthetase</td>
+                        <td>Coding</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25h8iltj" target="_blank">BBa_25H8ILTJ</a></td>
+                        <td>pET-28(+)-gfaspurple</td>
+                        <td>Device</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-253k8ruj" target="_blank">BBa_253K8RUJ</a></td>
+                        <td>BslA-dCBM</td>
+                        <td>Coding</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25b5r4zl" target="_blank">BBa_25B5R4ZL</a></td>
+                        <td>pET-28a(+)-OptoLacI(D)-YF1-FixJ-Fixk2-LacO3-GFP</td>
+                        <td>Device</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25bhxp3n" target="_blank">BBa_25BHXP3N</a></td>
+                        <td>OptoLacI(D)</td>
+                        <td>Coding</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25v87brr" target="_blank">BBa_25V87BRR</a></td>
+                        <td>LacO3</td>
+                        <td>Regulatory</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25kxwukk" target="_blank">BBa_25KXWUKK</a></td>
+                        <td>GFP1-11</td>
+                        <td>Reporter</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25afslf6" target="_blank">BBa_25AFSLF6</a></td>
+                        <td>bcsA</td>
+                        <td>Coding</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-251ps8jh" target="_blank">BBa_251PS8JH</a></td>
+                        <td>pET-28a(+)-LacI-YF1-FixJ-Fixk2-GFP</td>
+                        <td>Device</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://parts.igem.org/Part:BBa_J64997" target="_blank">BBa_J64997</a></td>
+                        <td>T7 promoter</td>
+                        <td>Promoter</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://parts.igem.org/Part:BBa_K4005002" target="_blank">BBa_K4005002</a></td>
+                        <td>T7 terminator</td>
+                        <td>Terminator</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-259xryxs" target="_blank">BBa_259XRYXS</a></td>
+                        <td>bcsB</td>
+                        <td>Coding</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25yd8bxr" target="_blank">BBa_25YD8BXR</a></td>
+                        <td>pACYCDuet-1-bcsAB</td>
+                        <td>Device</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://parts.igem.org/Part:BBa_K1222999" target="_blank">BBa_K1222999</a></td>
+                        <td>lac operator</td>
+                        <td>Regulatory</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://parts.igem.org/Part:BBa_K3997002" target="_blank">BBa_K3997002</a></td>
+                        <td>6×His</td>
+                        <td>Tag</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://parts.igem.org/Part:BBa_K4713106" target="_blank">BBa_K4713106</a></td>
+                        <td>T5 promoter</td>
+                        <td>Promoter</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://parts.igem.org/Part:BBa_K4643002" target="_blank">BBa_K4643002</a></td>
+                        <td>lambda t0 terminator</td>
+                        <td>Terminator</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25rjt9rv" target="_blank">BBa_25RJT9RV</a></td>
+                        <td>PhlF Promoter</td>
+                        <td>Promoter</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-k4634001" target="_blank">BBa_K4634001</a></td>
+                        <td>RBS</td>
+                        <td>RBS</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://parts.igem.org/Part:BBa_K115002" target="_blank">BBa_K115002</a></td>
+                        <td>RNA thermometer (FourU)</td>
+                        <td>RNA (Deprecated)</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-254qjjqt" target="_blank">BBa_254QJJQT</a></td>
+                        <td>TyrBm (Tyrosinase from Bacillus megaterium)</td>
+                        <td>Coding</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-k3830009" target="_blank">BBa_K3830009</a></td>
+                        <td>f1 ori</td>
+                        <td>Plasmid_Backbone</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25fdwaln" target="_blank">BBa_25FDWALN</a></td>
+                        <td>pET-28a(+)-CI857-FourU-PhlF-mRFP1-sfGFP</td>
+                        <td>Device</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25eeruyw" target="_blank">BBa_25EERUYW</a></td>
+                        <td>pET-28a(+)-BslA-dCBM</td>
+                        <td>Device</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-k1222999" target="_blank">BBa_K1222999</a></td>
+                        <td>lac operator</td>
+                        <td>Regulatory</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-k5357010" target="_blank">BBa_K5357010</a></td>
+                        <td>gfaspurple</td>
+                        <td>Coding</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-k2816006" target="_blank">BBa_K2816006</a></td>
+                        <td>cI857</td>
+                        <td>Coding</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-k3666001" target="_blank">BBa_K3666001</a></td>
+                        <td>R promoter</td>
+                        <td>Promoter</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-256970q1" target="_blank">BBa_256970Q1</a></td>
+                        <td>bcsC</td>
+                        <td>Coding</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-254vx0zi" target="_blank">BBa_254VX0ZI</a></td>
+                        <td>bcsD</td>
+                        <td>Coding</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25bgrgq3" target="_blank">BBa_25BGRGQ3</a></td>
+                        <td>pQE-60-bcsCD</td>
+                        <td>Device</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25ulgte2" target="_blank">BBa_25ULGTE2</a></td>
+                        <td>pET-28a(+)-TyrBm</td>
+                        <td>Device</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-j428016" target="_blank">BBa_J428016</a></td>
+                        <td>phlF</td>
+                        <td>Coding</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-k3052042" target="_blank">BBa_K3052042</a></td>
+                        <td>mRFP1</td>
+                        <td>Reporter</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-k3143682" target="_blank">BBa_K3143682</a></td>
+                        <td>sfGFP</td>
+                        <td>Coding</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-k4927056" target="_blank">BBa_K4927056</a></td>
+                        <td>RBS</td>
+                        <td>RBS</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+
+        <h2 class="section-title" id="section2">Basic parts</h2>
+        <div class="content-section">
+
+            <p>
+                This year, NAU-CHINA designed 11 new basic parts to produce colored bacterial cellulose and increase the
+                dynamic range of the light response in the BBa_K4192130 and BBa_K4613462 in our improvement project.
+            </p>
+
+
+            <p>
+                BcsA (BBa_25AFSLF6), BcsB (BBa_259XRYXS), BcsC (BBa_256970Q1) and BcsD (BBa_254VX0ZI) all participated
+                in the synthesis of bacterial cellulose.When BcsA is activated by c-di-GMP, it incorporates glucose
+                units into a cellulose chain in the cytoplasm using UDP-glucose as a substrate. BcsB guides the glucan
+                chain through the periplasm; BcsD crystallizes four glucan chains in the periplasm, and finally, BcsC
+                exports the bacterial cellulose micro-fibrils into the extracellular space.
+            </p>
+
+
+            <p>
+                In the part of pigment synthesis, TyrBm (Tyrosinase from Bacillus megaterium) (BBa_254QJJQT) converts
+                L-Tyrosine into L-DOPA and subsequently transforms L-DOPA into Dopaquinone. Eventually, eumelanin is
+                formed through oxidation. Indole is converted into indigo under the catalysis of CYP102A indigoidine
+                synthetase (BBa_25GPCH5Q).
+            </p>
+
+
+            <p>
+                Besides the colourful appearance, practical functions such as hydrophobicity attach the same importance.
+                Thus, we engineered BslA-dCBM (BBa_253K8RUJ) from <i>Bacillus subtilis</i> to connect the recombinant
+                protein with the cellulose. Once induced by IPTG, T7 promoter starts the expression of BslA-dCBM, hence
+                forming a waterproof coat over our bio-based textiles.
+            </p>
+            <p>
+                Under blue light irradiation, OptoLacI(D) (BBa_25BHXP3N) can bind to the operator sequence
+                <i>lacO3</i> (BBa_25V87BRR), effectively blocking the RNA polymerase from transcribing the target genes
+                and achieving the goal of expanding the dynamic range of the light response. In this process,
+                <i>gfp1-11</i> (BBa_25KXWUKK) is used as a reporter gene for detection.
+            </p>
+
+            <p class="Figure">Table 2. Basic Parts</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Part Number</th>
+                        <th>Name</th>
+                        <th>Type</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25gpch5q" target="_blank">BBa_25GPCH5Q</a></td>
+                        <td>CYP102A indigoidine synthetase</td>
+                        <td>Coding</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-253k8ruj" target="_blank">BBa_253K8RUJ</a></td>
+                        <td>BslA-dCBM</td>
+                        <td>Coding</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25bhxp3n" target="_blank">BBa_25BHXP3N</a></td>
+                        <td>OptoLacI(D)</td>
+                        <td>Coding</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25v87brr" target="_blank">BBa_25V87BRR</a></td>
+                        <td>LacO3</td>
+                        <td>Regulatory</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25kxwukk" target="_blank">BBa_25KXWUKK</a></td>
+                        <td>GFP1-11</td>
+                        <td>Coding</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25afslf6" target="_blank">BBa_25AFSLF6</a></td>
+                        <td>bcsA</td>
+                        <td>Coding</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://parts.igem.org/Part:BBa_J64997" target="_blank">BBa_J64997</a></td>
+                        <td>T7 promoter</td>
+                        <td>Promoter</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://parts.igem.org/Part:BBa_K4005002" target="_blank">BBa_K4005002</a></td>
+                        <td>T7 terminator</td>
+                        <td>Terminator</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-259xryxs" target="_blank">BBa_259XRYXS</a></td>
+                        <td>bcsB</td>
+                        <td>Coding</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25rjt9rv" target="_blank">BBa_25RJT9RV</a></td>
+                        <td>PhlF Promoter</td>
+                        <td>Promoter</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-k4634001" target="_blank">BBa_K4634001</a></td>
+                        <td>RBS</td>
+                        <td>RBS</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://parts.igem.org/Part:BBa_K3286004" target="_blank">BBa_K3286004</a></td>
+                        <td>lac operator</td>
+                        <td>Regulatory</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-k3830009" target="_blank">BBa_K3830009</a></td>
+                        <td>f1 ori</td>
+                        <td>Plasmid_Backbone</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://parts.igem.org/Part:BBa_K115002" target="_blank">BBa_K115002</a></td>
+                        <td>RNA thermometer (FourU)</td>
+                        <td>RNA (Deprecated)</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://parts.igem.org/Part:BBa_K3997002" target="_blank">BBa_K3997002</a></td>
+                        <td>6×His</td>
+                        <td>Tag</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-k1222999" target="_blank">BBa_K1222999</a></td>
+                        <td>lac operator</td>
+                        <td>Regulatory</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-k5357010" target="_blank">BBa_K5357010</a></td>
+                        <td>gfaspurple</td>
+                        <td>Coding</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-k2816006" target="_blank">BBa_K2816006</a></td>
+                        <td>cI857</td>
+                        <td>Coding</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-k3666001" target="_blank">BBa_K3666001</a></td>
+                        <td>R promoter</td>
+                        <td>Promoter</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-256970q1" target="_blank">BBa_256970Q1</a></td>
+                        <td>bcsC</td>
+                        <td>Coding</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-254vx0zi" target="_blank">BBa_254VX0ZI</a></td>
+                        <td>bcsD</td>
+                        <td>Coding</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-254qjjqt" target="_blank">BBa_254QJJQT</a></td>
+                        <td>TyrBm (Tyrosinase from Bacillus megaterium)</td>
+                        <td>Coding</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-j428016" target="_blank">BBa_J428016</a></td>
+                        <td>phlF</td>
+                        <td>Coding</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-k3052042" target="_blank">BBa_K3052042</a></td>
+                        <td>mRFP1</td>
+                        <td>Reporter</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-k3143682" target="_blank">BBa_K3143682</a></td>
+                        <td>sfGFP</td>
+                        <td>Coding</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://parts.igem.org/Part:BBa_K4643002" target="_blank">BBa_K4643002</a></td>
+                        <td>lambda t0 terminator</td>
+                        <td>Terminator</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://parts.igem.org/Part:BBa_K4713106" target="_blank">BBa_K4713106</a></td>
+                        <td>T5 promoter</td>
+                        <td>Promoter</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-k4927056" target="_blank">BBa_K4927056</a></td>
+                        <td>RBS</td>
+                        <td>RBS</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+        <h2 class="section-title" id="section3">Composite parts</h2>
+        <div class="content-section">
+            <p>
+                To optimize the system and better implement our expected design, we designed 9 new composite parts.
+            </p>
+
+
+            <p>
+                In order to provide a solution for the sustainable fashion industry, we constructed a
+                temperature-controlled one-pot production platform which consisted of four parts: temperature regulation
+                module (pET-28a(+)-CI857-FourU-PhlF-mRFP1-sfGFP: BBa_25FDWALN), cellulose synthesis module
+                (pACYCDuet-1-bcsAB: BBa_25YD8BXR, pQE-60-bcsCD: BBa_25BGRGQ3), dyeing module (pET-28a(+)-TyrBm:
+                BBa_25ECYPMT, pET-28a(+)-CYP102A: BBa_257XTC2W) and waterproof module (pET-28a(+)-BslA-dCBM:
+                BBa_25K8XDBD).
+            </p>
+
+            <p>
+                In the improved part, we constructed the pET-28a(+)-OptoLacI<sup>D</sup>-YF1-FixJ-Fixk2-LacO3-GFP
+                (BBa_25B5R4ZL) and pET-28a(+)-LacI-YF1-FixJ-Fixk2-GFP (BBa_251PS8JH) to verify the feasibility of
+                increasing the dynamic range of the light response.
+            </p>
+
+            <p class="Figure">Table 3. Composite Parts</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Part Number</th>
+                        <th>Name</th>
+                        <th>Type</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-257xtc2w" target="_blank">BBa_257XTC2W</a></td>
+                        <td>pET-28a(+)-CYP102A</td>
+                        <td>Device</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25h8iltj" target="_blank">BBa_25H8ILTJ</a></td>
+                        <td>pET-28(+)-gfaspurple</td>
+                        <td>Device</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25b5r4zl" target="_blank">BBa_25B5R4ZL</a></td>
+                        <td>pET-28a(+)-OptoLacI(D)-YF1-FixJ-Fixk2-LacO3-GFP</td>
+                        <td>Device</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-251ps8jh" target="_blank">BBa_251PS8JH</a></td>
+                        <td>pET-28a(+)-LacI-YF1-FixJ-Fixk2-GFP</td>
+                        <td>Device</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25yd8bxr" target="_blank">BBa_25YD8BXR</a></td>
+                        <td>pACYCDuet-1-bcsAB</td>
+                        <td>Device</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25fdwaln" target="_blank">BBa_25FDWALN</a></td>
+                        <td>pET-28a(+)-CI857-FourU-PhlF-mRFP1-sfGFP</td>
+                        <td>Device</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25k8xdbd" target="_blank">BBa_25K8XDBD</a></td>
+                        <td>pET-28a(+)-BslA-dCBM</td>
+                        <td>Device</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25bgrgq3" target="_blank">BBa_25BGRGQ3</a></td>
+                        <td>pQE-60-bcsCD</td>
+                        <td>Device</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://registry.igem.org/parts/bba-25ecypmt" target="_blank">BBa_25ECYPMT</a></td>
+                        <td>pET-28a(+)-TyrBm</td>
+                        <td>Device</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+        <h2 class="section-title" id="section4">Improved parts</h2>
+        <div class="content-section">
+<p>
+Our improvement project aims to address the issue of the dynamic range of the light response in the blue light-regulated system based on the YF1, FixJ and Fixk2 promoter<sup>[1]</sup>. Practical implementation of this optogenetic circuit has faced challenges. For instance, CAU-China 2022 (BBa_K4192130) was unable to achieve normal expression and detect mCherry reporter signals due to its weak promoter. Additionally, the blue light-regulated system composed of YF1, FixJ and Fixk2 promoter exhibited significant leakage issues, which results in a relatively small dynamic range of blue light response for this optogenetic circuit. Although NAU-CHINA 2023 (BBa_K4613462) improved this by using a T7 promoter and a <i>gfp</i> reporter gene, the key <i>PAL</i> sequence was not verified due to time constraints.
+</p>
+
+<p>
+To enhance the system's ability to distinguish between blue light and dark signals, we integrated OptoLacI<sup>D</sup> (BBa_25BHXP3N) into the plasmid and embedded the operator sequence <i>lacO3</i> (BBa_25V87BRR) between the Fixk2 promoter and <i>gfp1-11</i> (BBa_25KXWUKK) reporter gene<sup>[2]</sup>. Therefore, we constructed pET-28a(+)-OptoLacI<sup>D</sup>-YF1-FixJ-Fixk2-LacO3-GFP (BBa_25B5R4ZL) and pET-28a(+)-LacI-YF1-FixJ-Fixk2-GFP (BBa_251PS8JH) devices and transformed them into <i>E. coli</i> BL21(DE3) to achieve the desired functionality.
+</p>
+
+<p>
+Our improvement achieved the optimization of signal-to-noise ratio by significantly enhancing the maximum output expression of the system in the dark (the "on" state). Future work can focus on integrating the powerful expression enhancement module (OptoLacI<sup>D</sup> and LacO3) that we have developed this time with the next-generation inhibition module that can more thoroughly "switch off" the system, ultimately achieving an ideal system that simultaneously possesses ultra-high expression and ultra-low background.
+</p>
+
+
+            <p class="Figure">Table 4. Improved Parts</p>
+<table>
+    <thead>
+        <tr>
+            <th>Part Number</th>
+            <th>Name</th>
+            <th>Type</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><a href="https://registry.igem.org/parts/bba-25bhxp3n" target="_blank">BBa_25BHXP3N</a></td>
+            <td>OptoLacI(D)</td>
+            <td>Coding</td>
+        </tr>
+        <tr>
+            <td><a href="https://registry.igem.org/parts/bba-25v87brr" target="_blank">BBa_25V87BRR</a></td>
+            <td>LacO3</td>
+            <td>Coding</td>
+        </tr>
+        <tr>
+            <td><a href="https://registry.igem.org/parts/bba-25kxwukk" target="_blank">BBa_25KXWUKK</a></td>
+            <td>GFP1-11</td>
+            <td>Coding</td>
+        </tr>
+        <tr>
+            <td><a href="https://registry.igem.org/parts/bba-25b5r4zl" target="_blank">BBa_25B5R4ZL</a></td>
+            <td>pET-28a(+)-OptoLacI(D)-YF1-FixJ-Fixk2-LacO3-GFP</td>
+            <td>Device</td>
+        </tr>
+        <tr>
+            <td><a href="https://registry.igem.org/parts/bba-251ps8jh" target="_blank">BBa_251PS8JH</a></td>
+            <td>pET-28a(+)-LacI-YF1-FixJ-Fixk2-GFP</td>
+            <td>Device</td>
+        </tr>
+    </tbody>
+</table>
+
+
+
+        </div>
+
+
+        <h2 class="section-title" id="section5">References</h2>
+        <div class="content-section">
+            <ul class="references">
+                <li>
+                    <span class="reference-number">[1]</span>Ohlendorf R, Vidavski R R, Eldar A, et al. From dusk till
+                    dawn: one-plasmid systems for light-regulated gene expression[J]. Journal of Molecular Biology,
+                    2012, 416(4): 534-542.
+                </li>
+                <li>
+                    <span class="reference-number">[2]</span>Liu M, Li Z, Huang J, et al. OptoLacI: optogenetically
+                    engineered lactose operon repressor LacI responsive to light instead of IPTG[J]. Nucleic Acids
+                    Research, 2024, 52(13): 8003-8016.
+                </li>
+            </ul>
+        </div>
+
+    </div>
+</div>
+
+<script src="{{ url_for('static',filename='js/infor.js') }}"></script>
+{% endblock %}
+
+    

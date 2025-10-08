@@ -1,0 +1,58 @@
+{% extends "layout.html" %}
+
+{% block title %}Attributions{% endblock %}
+{% block lead %}This is Attributions page{% endblock %}
+
+{% block page_content %}
+
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/infor.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/attributions-iframe.css') }}">
+
+<script src="{{ url_for('static',filename='js/lenis.js') }}"></script>
+
+<div class="head-container">
+    <div class="head-header"></div>
+
+    <div class="head-main">
+        <!-- 左侧内容区域 -->
+        <div class="head-left-section">
+            <!-- 丝带图片 -->
+            <div class="head-ribbon">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/bupi.svg" alt="Ribbon" class="placeholder-img">
+            </div>
+
+            <!-- 剪刀图片 -->
+            <div class="head-scissors">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/jiandao.svg" alt="Scissors"
+                    class="placeholder-img">
+            </div>
+
+            <!-- 标题 -->
+            <div class="head-title">Attribution</div>
+
+            <!-- 描述文字 -->
+            <div class="head-description">
+                "Attribution isn't just paperwork; it upholds work credits, making it critical for every iGEM team." <br>— NAU-CHINA
+            </div>
+        </div>
+
+        <!-- 右侧背景图片区域 -->
+        <div class="head-right-section">
+            <img src="https://static.igem.wiki/teams/5855/heroimg/attribution.webp" alt="Classroom Scene"
+                class="background-image">
+            <div class="gradient-overlay"></div>
+        </div>
+    </div>
+
+    <div class="head-footer"></div>
+
+</div>
+<div class="top-bar"></div>
+
+<iframe style="width: 100%; height: 10500px;" id="igem-attribution-form" src="https://teams.igem.org/wiki/5855/attributions">
+
+</iframe>
+
+    <script src="{{ url_for('static',filename='js/infor.js') }}"></script>
+{% endblock %}

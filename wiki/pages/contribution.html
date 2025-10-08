@@ -1,0 +1,308 @@
+{% extends "layout.html" %}
+{% block title %}Contribution{% endblock %}
+{% block lead %}This is Contribution page{% endblock %}
+
+{% block page_content %}
+
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/infor.css') }}">
+
+<script src="{{ url_for('static',filename='js/lenis.js') }}"></script>
+
+<div class="head-container">
+    <div class="head-header"></div>
+
+    <div class="head-main">
+        <!-- 左侧内容区域 -->
+        <div class="head-left-section">
+            <!-- 丝带图片 -->
+            <div class="head-ribbon">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/bupi.svg" alt="Ribbon" class="placeholder-img">
+            </div>
+
+            <!-- 剪刀图片 -->
+            <div class="head-scissors">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/jiandao.svg" alt="Scissors"
+                    class="placeholder-img">
+            </div>
+
+            <!-- 标题 -->
+            <div class="head-title">Contribution</div>
+
+            <!-- 描述文字 -->
+            <div class="head-description">
+                "As is the thread, so is the cloth; as is every single contribution, so is the world we shape. Every
+                step counts." <br>— NAU-CHINA
+            </div>
+        </div>
+
+        <!-- 右侧背景图片区域 -->
+        <div class="head-right-section">
+            <img src="https://static.igem.wiki/teams/5855/heroimg/contribution.webp" alt="Classroom Scene"
+                class="background-image">
+            <div class="gradient-overlay"></div>
+        </div>
+    </div>
+
+    <div class="head-footer"></div>
+
+</div>
+<div class="top-bar"></div>
+
+<div class="main-container">
+    <div class="nav-placeholder"></div>
+    <div class="left-nav-menu">
+        <div class="nav-item level-1" data-target="section1">
+            <span class="circle"></span>
+            Overview
+        </div>
+        <div class="nav-item level-1" data-target="section2">
+            <span class="circle"></span>
+            Wet Lab
+        </div>
+        <div class="nav-item level-2" data-target="section2-1">
+            <span class="circle small"></span>
+            <span class="text2">Purpose & Design</span>
+        </div>
+        <div class="nav-item level-2" data-target="section2-2">
+            <span class="circle small"></span>
+            <span class="text2">Result</span>
+        </div>
+        <div class="nav-item level-2" data-target="section2-3">
+            <span class="circle small"></span>
+            <span class="text2">References</span>
+        </div>
+        <div class="nav-item level-1" data-target="section3">
+            <span class="circle"></span>
+            Model
+        </div>
+        <div class="nav-item level-1" data-target="section4">
+            <span class="circle"></span>
+            HP
+        </div>
+        <div class="nav-item level-2" data-target="section4-1">
+            <span class="circle small"></span>
+            <span class="text2">Educational Outreach</span>
+        </div>
+        <div class="nav-item level-2" data-target="section4-2">
+            <span class="circle small"></span>
+            <span class="text2">Collaborative Platforms</span>
+        </div>
+
+
+    </div>
+
+
+    <div class="right-content">
+
+        <div class="progress-indicator">
+            <div class="progress-line">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/lineline.svg" alt="">
+            </div>
+            <img class="progress-pointer" src="https://static.igem.wiki/teams/5855/generalimg/mvsz-half.webp" alt="指示器">
+        </div>
+
+        <h2 class="section-title" id="section1">Overview</h2>
+        <div class="content-section">
+            <p>Sustainable textile production represents a critical challenge in synthetic biology, with bacterial
+                cellulose emerging as a promising eco-friendly alternative. However, existing methods rely on multi-step
+                processes that compromise efficiency and sustainability. In 2025, NAU-CHINA developed an integrated
+                one-step weaving-dyeing system in <i>E. coli</i>, enabled by temperature-responsive genetic circuits and
+                characterized through computational modeling and experimental validation. We are pleased to share our
+                well-documented biological tools, engineered components, and implementation frameworks to support future
+                iGEM teams in advancing sustainable fashion solutions. In brief, our contributions are organized into
+                three key areas: Wet Lab, Model, and Human Practices.</p>
+        </div>
+
+
+        <h2 class="section-title" id="section2">Wet Lab</h2>
+        <div class="content-section">
+            <p>In this year's contribution, wet lab cloned the <i>gfaspurple</i> into the pET-28a(+) vector to expand
+                the functional characterization of the existing part BBa_K1033919 through comprehensive analysis of
+                its thermal resistance and redox tolerance. The results have been documented in detail in
+                <a href="https://registry.igem.org/parts/bba-25h8iltj">BBa_25H8ILTJ</a>.
+            </p>
+
+
+            <h3 class="sub-title" id="section2-1">Purpose & Design</h3>
+            <p>Non-fluorescent colored proteins can present clear and visible colors under ambient light, which gives
+                them an advantage over fluorescent proteins in biomarking applications<sup>[1]</sup>. GfasPurple is a
+                highly colored protein-only chromoproteins<sup>[2]</sup>. To extensively assess its robustness under
+                challenging conditions, we conducted further research on this non-fluorescent purple protein in the Wet
+                Lab section. We assembled BBa_K1033919 into pET-28a(+) for T7-regulated expression, proceeding with
+                plasmid propagation in <i>E. coli</i> DH5α and protein production in BL21(DE3). Since
+                H<sub>2</sub>O<sub>2</sub> and Vitamin C are common biological redox species known to affect
+                chromoprotein coloration, and because chromoproteins exhibit greater tolerance to high temperatures and
+                redox species compared to fluorescent proteins, we extracted GfasPurple from bacteria and determined the
+                effects of temperature, H<sub>2</sub>O<sub>2</sub> and Vitamin C on the activity of GfasPurple to
+                confirm this.</p>
+            <img src="https://static.igem.wiki/teams/5855/contribution/figure-1.webp"
+                alt="Figure 1. The plasmid map of pET-28a(+)-gfaspurple." style="max-width: 60%;">
+            <p class="Figure">Figure 1. The plasmid map of pET-28a(+)-gfaspurple.</p>
+
+
+            <h3 class="sub-title" id="section2-2">Result</h3>
+
+            <p><b>Heat Tolerance Capabilities of GfasPurple:</b> Our study evaluated the effects of different
+                temperature treatments on the color stability of the Gfaspurple chromoprotein. The results demonstrated
+                that GfasPurple could be maintained at 50°C for 60 min without significant color loss. When the
+                temperature was increased to 60°C and 70°C, the absorbance at 579 nm (excitation wavelength) reached a
+                peak, a phenomenon that might be attributed to increased scattering due to protein denaturation. At
+                higher temperatures, the protein gradually lost its color and eventually formed an almost white
+                precipitate at 90°C (Figure 2). In summary, GfasPurple was able to retain its characteristic purple
+                color at temperatures slightly above room temperature, but exhibited poor stability under extremely
+                high-temperature conditions, such as 90°C or greater.</p>
+            <img src="https://static.igem.wiki/teams/5855/contribution/figure-2.webp"
+                alt="Figure 2. Variation of absorbance of the sample under different temperature treatments."
+                style="max-width: 60%;">
+            <p class="Figure">Figure 2. Variation of absorbance of the sample under different temperature treatments.
+            </p>
+
+            <p>
+                <b>H<sub>2</sub>O<sub>2</sub> and Vitamin C Tolerance Capabilities of GfasPurple:</b> To evaluate the
+                stability of GfasPurple under oxidative and reductive conditions, we treated the crude protein extract
+                with a gradient of H<sub>2</sub>O<sub>2</sub> and Vitamin C concentrations and measured the resulting
+                absorbance changes. Regression analysis of triplicate experiments showed that all data points aligned
+                closely with the fitted curve, and the near-zero slopes of both regression lines indicated minimal
+                change in absorbance across all tested concentrations (Figure 3 and 4). These results demonstrated that
+                GfasPurple maintained stable coloration in the presence of varying levels of H<sub>2</sub>O<sub>2</sub>
+                or Vitamin C, confirming its strong tolerance to redox-active environmental factors.
+            </p>
+
+            <img src="https://static.igem.wiki/teams/5855/contribution/figure-3.webp"
+                alt="Figure 3. Variation of absorbance of the sample under different H<sub>2</sub>O<sub>2</sub> concentration treatments.The dark red and light red areas represent the 95% confidence interval and 95% prediction interval, respectively. The red line indicates the regression curve fitted to the mean values from three independent replicates. The regression equation and coefficient of determination (R<sup>2</sup>) are provided in the upper left corner."
+                style="max-width: 60%;">
+            <p class="Figure">Figure 3. Variation of absorbance of the sample under different H<sub>2</sub>O<sub>2</sub>
+                concentration treatments.The dark red and light red areas represent the 95% confidence interval and 95%
+                prediction interval, respectively. The red line indicates the regression curve fitted to the mean values
+                from three independent replicates. The regression equation and coefficient of determination
+                (R<sup>2</sup>) are provided in the upper left corner.</p>
+
+            <img src="https://static.igem.wiki/teams/5855/contribution/figure-4.webp"
+                alt="Figure 4. Variation of absorbance of the sample under different VC concentration treatments.The dark blue and light blue areas represent the 95% confidence interval and 95% prediction interval, respectively. The red line indicates the regression curve fitted to the mean values from three independent replicates. The regression equation and coefficient of determination (R<sup>2</sup>) are provided in the upper left corner."
+                style="max-width: 60%;">
+            <p class="Figure">Figure 4. Variation of absorbance of the sample under different VC concentration
+                treatments.The dark blue and light blue areas represent the 95% confidence interval and 95% prediction
+                interval, respectively. The red line indicates the regression curve fitted to the mean values from three
+                independent replicates. The regression equation and coefficient of determination (R<sup>2</sup>) are
+                provided in the upper left corner.</p>
+
+            <p>
+                Our experimental validation confirmed GfasPurple's robust stability under both thermal and redox
+                stresses, supporting its use as a sustainable bio-pigment across multiple fields. This chromoprotein
+                maintained color integrity within defined temperature limits and exhibited strong resistance to
+                H<sub>2</sub>O<sub>2</sub> and Vitamin C, making it suitable for applications in food coloring,
+                cosmetics, and textile dyeing. Furthermore, its cofactor-free nature and environmental compatibility
+                positioned it as an ideal visual reporter for biosensors and diagnostic reagents in synthetic biology
+                systems.
+            </p>
+            <p>
+                We believe that our team's systematic characterization of GfasPurple's stability under various
+                temperature and redox conditions has provided valuable experimental data and methodological references
+                for future iGEM teams working with chromoproteins. The quantitative tolerance boundaries we established
+                offered practical guidance for selecting and applying chromoproteins in biosensors, bioreporters, or
+                industrial dyeing projects, accelerating the development of robust visual systems in synthetic biology.
+            </p>
+
+
+            <h3 class="sub-title" id="section2-3">References</h3>
+            <ul class="references">
+                <li>
+                    <span class="reference-number">[1]</span>Sun G, Zha C, Su J, et al. Colored proteins act as
+                    biocolorants in <i>Escherichia coli</i>[J]. Molecules, 2025, 30(3): 432.
+                </li>
+                <li>
+                    <span class="reference-number">[2]</span>Liljeruhm J, Funk S K, Tietscher S, et al. Engineering a
+                    palette of eukaryotic chromoproteins for bacterial synthetic biology[J]. Journal of Biological
+                    Engineering, 2018, 12(1): 8.
+                </li>
+            </ul>
+        </div>
+        <h2 class="section-title" id="section3">Model</h2>
+        <div class="content-section">
+            <p>
+                In the Model section of NAU-CHINA, the model group proactively communicates and collaborates with other
+                groups, clarifying the requirements for verification, prediction, and innovative interactive promotion,
+                and conducts practices supported by mathematical theories and computer technology. Our contributions
+                include the following parts:
+            </p>
+            <p>
+                We have developed a predictable and customizable <b><b>FourU temperature
+                        prediction model</b></b>, which has solved the problem of regulation using temperature-sensitive
+                RNA switches. This model integrated the thermodynamic parameters of Turner 99, quantified calculation of
+                translation potential, and correction of ion concentration , and successfully predicted the decoupling
+                temperature of this project. More importantly, our model can <b><b>predict the switching temperature in
+                        other sequences or environments</b><b></b></b> by changing key parameters in the model, such as
+                GC content and ion concentration.
+            </p>
+            <p>
+                In addition, we applied <b><b>the Kabsch algorithm</b></b>, a classic
+                structural alignment tool, to the design verification of fusion proteins, providing a quantitative and
+                reliable solution to the key issue of whether the functional domain can maintain the correct
+                three-dimensional structure after fusion. When other teams are conducting multi-domain fusion design,
+                they can consider using this method to quickly assess the rationality of their concepts before
+                experiments, significantly reducing the risk of functional loss due to structural damage and enhancing
+                the success rate and efficiency of fusion protein design.
+            </p>
+            <p>
+                In the mathematical modeling section, we have
+                also developed a complete set of mathematical models for <b><b>microbial co-culture and open-source
+                        software</b></b>, providing a solution for analyzing the interaction types of multi-strain
+                collaborative systems. This model combines statistical hypothesis testing, Lotka-Volterra dynamics and
+                grid search optimization, and can accurately quantify the competitive, neutral or reciprocal
+                relationships among strains. We further transformed this complex theoretical model into an interactive
+                desktop application based on PyQt5, enabling teams without a deep mathematical background to easily
+                upload experimental data and obtain comprehensive interaction analysis with just one click.
+            </p>
+            <p>
+                We also
+                designed <b><b>a lightweight</b> <b>CNN</b> <b>training scheme</b></b> for direction recognition and
+                integrated it with bone and water-saving data to construct a dynamic size intelligent matching model
+                with multi-level scoring and visualize the water-saving effect of this project, transforming the
+                material advantages of synthetic biology into personalized experiences that the public can intuitively
+                perceive.
+            </p>
+            <p class="readmore">
+                <a href="{{ url_for('pages', page='model') }}">Learn more about model</a>
+            </p>
+
+        </div>
+        <h2 class="section-title" id="section4">HP</h2>
+        <div class="content-section">
+            <p>In the HP section of NAU-CHINA, we have actively worked to provide valuable resources and tools for
+                future iGEM teams, building upon existing knowledge and promoting cross-team collaboration. Our
+                contributions include several key activities:</p>
+            <h3 class="sub-title" id="section4-1">Educational Outreach</h3>
+            <p>
+                We developed and shared a middle school series of popular science videos with the theme <b>“From Nature,
+                    For Nurture”</b>, with one episode focusing on bacterial cellulose fabrics. Together with the
+                HKU-HongKong team, we co-created <b>a bilingual popular science handbook on <i>E. coli</i></b>,
+                addressing common public misconceptions and making knowledge more accessible. Additionally, we created a
+                series of popular science posts titled <b>“The Use of Synthetic Biology in Clothing, Food, Housing,
+                    Transportation”</b>, further expanding public understanding of synthetic biology.
+            </p>
+            <p class="readmore">
+                <a href="{{ url_for('pages', page='education') }}">Please visit the education page</a>
+            </p>
+            <br>
+
+            <h3 class="sub-title" id="section4-2">Collaborative Platforms</h3>
+
+
+            <p>
+                By developing the <b>ICII web platform</b>, we provided a space for long-term cooperation and content
+                sharing. The platform served as a digital hub for iGEM teams from different regions to present and
+                exchange knowledge, fostering cross-regional and cross-cultural collaboration and promoting <b>the
+                    integration of global science and culture</b>.
+            </p>
+
+                        <p class="readmore">
+                <a href="{{ url_for('pages', page='collaborations') }}">Please visit the collaborations page</a>
+            </p>
+        </div>
+
+    </div>
+</div>
+
+<script src="{{ url_for('static',filename='js/infor.js') }}"></script>
+{% endblock %}

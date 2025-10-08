@@ -1,0 +1,197 @@
+{% extends "layout.html" %}
+
+{% block title %}Human Practices{% endblock %}
+{% block lead %}This is Human Practices page{% endblock %}
+
+{% block page_content %}
+
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/infor.css') }}">
+<!--<script src="{{ url_for('static', filename='js/lenis.js') }}"></script>-->
+<script src="{{ url_for('static',filename='js/lenis.js') }}"></script>
+
+<div class="head-container">
+    <div class="head-header"></div>
+
+    <div class="head-main">
+        <!-- 左侧内容区域 -->
+        <div class="head-left-section">
+            <!-- 丝带图片 -->
+            <div class="head-ribbon">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/bupi.svg" alt="Ribbon" class="placeholder-img">
+            </div>
+
+            <!-- 剪刀图片 -->
+            <div class="head-scissors">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/jiandao.svg" alt="Scissors"
+                    class="placeholder-img">
+            </div>
+
+            <!-- 标题 -->
+            <div class="head-smtitle">Integrated<br> Human Practices</div>
+
+            <!--            &lt;!&ndash; 描述文字 &ndash;&gt;-->
+            <div class="head-description">
+                "Science becomes meaningful only when it listens to society, and society grows stronger when it learns
+                from science."<br> — NAU-CHINA
+            </div>
+            <!--           -->
+        </div>
+
+        <!-- 右侧背景图片区域 -->
+        <div class="head-right-section">
+            <img src="https://static.igem.wiki/teams/5855/ihp/top.webp" alt="Classroom Scene" class="background-image">
+            <div class="gradient-overlay"></div>
+        </div>
+    </div>
+
+    <div class="head-footer"></div>
+
+</div>
+
+<!-- 新增三个容器，紧跟 head-container 后面 -->
+<div class="custom-containers">
+    <!-- 第一个容器：不可收起，有标题栏 -->
+    <div class="container-static">
+        <div class="container-title">Abstract</div>
+        <div class="container-content">
+            <div class="dividingline"></div>
+            <div class="hp-abstract-container">
+                <ul class="hp-list level-1">
+                    <li>
+                        Our IHP work centers on the goals of <b>Be reflective, Be responsible, Be responsive</b>, which
+                        we translate into practical project support through the <b>"Double-Helix Model"</b>.<br>
+                        <b>Key Ideas</b>
+                        <ul class="hp-list level-2">
+                            <li>The model bridges synthetic biology technology and social value, solving the risks of
+                                detachment between the two.</li>
+                            <li>It consists of two interwoven chains:
+                                <ul class="hp-list level-3">
+                                    <li><b>Technology Chain</b> provides scientific rigor and ensures feasibility.</li>
+                                    <li><b>Society Chain</b> anchors ethical standards and social value orientation.
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>Their mutual feedback allows dynamic adaptation, enabling the project to evolve in both
+                                scientific and social dimensions.</li>
+                        </ul>
+
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <!-- 第二个容器：可展开收起，有标题栏，底部有图标按钮 -->
+    <div class="container-collapsible">
+        <div class="container-title">Redefinition of Human Practices</div>
+        <div class="container-content collapsible-content">
+            <div style="text-align:left;">
+                <div class="hp-abstract-container">
+                    <p><b>The Core Composition of the "Double-Helix Model"</b></p>
+                    <p>We believe effective governance requires a clear framework tailored to project needs. The
+                        "Double-Helix Model" visualizes the operational logic of Human Practices, where technology and
+                        society serve as two interrelated chains.</p>
+
+                    <h4 style="margin:18px 0 8px 0;color:#0040d6;font-weight:bold;">Technology Chain — Four Progressive
+                        Stages</h4>
+                    <ul class="hp-list level-2">
+                        <li>Project Design: defining the technical scope based on identified practical needs</li>
+                        <li>Experiment Design: planning experiments with safety and variable control</li>
+                        <li>Optimization: redesigning and refining parameters based on feedback</li>
+                        <li>Industrialization: transforming achievements into the market</li>
+                    </ul>
+                    <h4 style="margin:18px 0 8px 0;color:#0040d6;font-weight:bold;">Society Chain — Four Dimensions</h4>
+                    <ul class="hp-list level-2">
+                        <li>Stakeholder Needs: identifying and responding to researchers, consumers, enterprises</li>
+                        <li>Ethical problems: assessing risks and developing preventive measures</li>
+                        <li>Prospect Exploration: investigating market trends and industry dynamics</li>
+                        <li>Promotion: communicating project value through diverse channels</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="read-more-btn" onclick="toggleContainer(this)">
+            <img class="arrow-icon" src="https://static.igem.wiki/teams/5855/members/team-arrow.svg" alt="arrow" />
+            Read more
+        </div>
+    </div>
+    <!-- 第三个容器：可展开收起，有标题栏，底部有图标按钮 -->
+    <div class="container-collapsible">
+
+        <div class="container-title">How the "Double-Helix Model" Governs Human Practices</div>
+        <div class="container-content collapsible-content">
+            <div class="hp-abstract-container">
+                <p>In the "Double-Helix Model", the Technology Chain and the Society Chain are not parallel tracks, but
+                    rather <b>a closed loop of continuous interaction</b>. The Society Chain identifies <b>real-world
+                        needs and contradictions</b>, guiding the Technology Chain to <b>adjust experiments and
+                        optimization strategies</b>. Conversely, when the Technology Chain encounters <b>technical
+                        limitations or conflicts</b>, the Society Chain helps to <b>clarify value orientation and
+                        application scenarios</b>. This reciprocal dynamic ensures that the project maintains both
+                    <b>scientific feasibility</b> and <b>social relevance</b> throughout its development.</p>
+
+                <h4 style="margin:18px 0 8px 0;color:#0040d6;font-weight:bold;">For example:</h4>
+                <ul class="hp-list level-2">
+                    <li>When consumers show strong price sensitivity while production cost remains high, the Technology
+                        Chain optimizes experimental design through quorum sensing amplification to increase yield and
+                        reduce cost.</li>
+                    <li>When fabric functionality conflicts with comfort, the Society Chain clarifies application
+                        scenarios and target groups, ensuring that research and development is aligned with real needs.
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="read-more-btn" onclick="toggleContainer(this)">
+            <img class="arrow-icon" src="https://static.igem.wiki/teams/5855/members/team-arrow.svg" alt="arrow" />
+            Read more
+        </div>
+
+    </div>
+</div>
+<div class="trial">*Click the text on the "Double-Helix Model" to explore more.*</div>
+<div class="select">
+    <p class="lt">Society</p>
+    <p class="rt">Technology</p>
+</div>
+<div class="gene-section">
+    <img class="gene-long-img" src="https://static.igem.wiki/teams/5855/ihp/luoxuan2.webp" alt="gene-long-img" />
+    <div class="gene-btns-overlay">
+        <div class="gene-btn-title" id="gene-title-1">Project Design & Stakeholders' Needs</div>
+        <div class="gene-btn-title" id="gene-title-2">Experiment Design & Ethical Problems</div>
+        <div class="gene-btn-title" id="gene-title-3">Optimization & Prospect Exploration</div>
+        <div class="gene-btn-title" id="gene-title-4">Industrialization & Promotion</div>
+        <div class="gene-btn" id="gene-btn-1"><span class="gene-btn-label">Project Design</span></div>
+        <div class="gene-btn" id="gene-btn-2"><span class="gene-btn-label">Stakeholders' Needs</span></div>
+        <div class="gene-btn" id="gene-btn-3"><span class="gene-btn-label-mu">Mutual Shaping </span></div>
+        <div class="gene-btn" id="gene-btn-4"><span class="gene-btn-label">Experiment Design</span></div>
+        <div class="gene-btn" id="gene-btn-5"><span class="gene-btn-label">Ethical Problems</span></div>
+        <div class="gene-btn" id="gene-btn-6"><span class="gene-btn-label-mu">Mutual Shaping </span></div>
+        <div class="gene-btn" id="gene-btn-7"><span class="gene-btn-label">Optimization</span></div>
+        <div class="gene-btn" id="gene-btn-8"><span class="gene-btn-label">Prospect Exploration</span></div>
+        <div class="gene-btn" id="gene-btn-9"><span class="gene-btn-label-mu">Mutual Shaping </span></div>
+        <div class="gene-btn" id="gene-btn-10"><span class="gene-btn-label">Industrialization</span></div>
+        <div class="gene-btn" id="gene-btn-11"><span class="gene-btn-label">Promotion</span></div>
+        <div class="gene-btn" id="gene-btn-12"><span class="gene-btn-label-mu">Mutual Shaping </span></div>
+    </div>
+    <div class="sticky-info">
+        <div class="sticky-content">
+            <div class="sticky-inner">
+                <div class="sticky-scroll">
+                    <!-- 这里是 stickyinner 的内容 -->
+                </div>
+            </div>
+        </div>
+        <div class="sticky-footer">
+            <div class="read-more-btn" id="stickyinner-readmore" onclick="stickyInnerReadMore()">
+                <img class="arrow-icon" src="https://static.igem.wiki/teams/5855/members/team-arrow.svg" alt="arrow" />
+                Read more
+            </div>
+        </div>
+    </div>
+</div>
+<div class="trial"><em>Note: All photos released in this page have been approved by the individuals involved.</em></div>
+
+<!-- 引入独立 CSS 和 JS 文件 -->
+<link rel="stylesheet" href="{{ url_for('static', filename='css/custom-hp.css') }}">
+<script src="{{ url_for('static', filename='js/gene-switch.js') }}"></script>
+<script src="{{ url_for('static', filename='js/custom-hp.js') }}"></script>
+{% endblock %}

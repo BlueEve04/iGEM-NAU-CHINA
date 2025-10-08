@@ -1,0 +1,303 @@
+      
+{% extends "layout.html" %}
+{% block title %}Medal requirement{% endblock %}
+{% block lead %}This is Medal requirement page{% endblock %}
+
+{% block page_content %}
+
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/infor.css') }}">
+
+<script src="{{ url_for('static',filename='js/lenis.js') }}"></script>
+
+<div class="head-container">
+    <div class="head-header"></div>
+
+    <div class="head-main">
+        <!-- 左侧内容区域 -->
+        <div class="head-left-section">
+            <!-- 丝带图片 -->
+            <div class="head-ribbon">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/bupi.svg" alt="Ribbon" class="placeholder-img">
+            </div>
+
+            <!-- 剪刀图片 -->
+            <div class="head-scissors">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/jiandao.svg" alt="Scissors"
+                    class="placeholder-img">
+            </div>
+
+            <!-- 标题 -->
+            <div class="head-smtitle" style="margin-top: -60px;">Medal <br>Requirements</div>
+
+            <!-- 描述文字 -->
+            <div class="head-description" style="margin-top: 50px;">
+                "Teams compete against themselves for medals." — iGEM
+            </div>
+        </div>
+
+        <!-- 右侧背景图片区域 -->
+        <div class="head-right-section">
+            <img src="https://static.igem.wiki/teams/5855/heroimg/medal-requirments.webp" alt="Classroom Scene"
+                class="background-image">
+            <div class="gradient-overlay"></div>
+        </div>
+    </div>
+
+    <div class="head-footer"></div>
+
+</div>
+<div class="top-bar"></div>
+
+<div class="main-container">
+    <div class="nav-placeholder"></div>
+    <div class="left-nav-menu">
+
+
+
+        <div class="nav-item level-1" data-target="section1">
+            <span class="circle"></span>
+            Bronze
+        </div>
+        <div class="nav-item level-2" data-target="section1-1">
+            <span class="circle small"></span>
+            <span class="text2">Competition Deliverables</span>
+        </div>
+        <div class="nav-item level-2" data-target="section1-2">
+            <span class="circle small"></span>
+            <span class="text2">Project Attributions</span>
+        </div>
+        <div class="nav-item level-2" data-target="section1-3">
+            <span class="circle small"></span>
+            <span class="text2">Project Description</span>
+        </div>
+        <div class="nav-item level-2" data-target="section1-4">
+            <span class="circle small"></span>
+            <span class="text2">Contribution</span>
+        </div>
+        <div class="nav-item level-1" data-target="section2">
+            <span class="circle"></span>
+            Silver
+        </div>
+        <div class="nav-item level-2" data-target="section2-1">
+            <span class="circle small"></span>
+            <span class="text2">Engineering Success</span>
+        </div>
+        <div class="nav-item level-2" data-target="section2-2">
+            <span class="circle small"></span>
+            <span class="text2">Human Practices</span>
+        </div>
+        <div class="nav-item level-1" data-target="section3">
+            <span class="circle"></span>
+            Gold
+        </div>
+        <div class="nav-item level-2" data-target="section3-1">
+            <span class="circle small"></span>
+            <span class="text2">Best Model</span>
+        </div>
+        <div class="nav-item level-2" data-target="section3-2">
+            <span class="circle small"></span>
+            <span class="text2">Best Education</span>
+        </div>
+        <div class="nav-item level-2" data-target="section3-3">
+            <span class="circle small"></span>
+            <span class="text2">Best New Composite Part</span>
+        </div>
+
+    </div>
+
+
+    <div class="right-content">
+
+        <div class="progress-indicator">
+            <div class="progress-line">
+                <img src="https://static.igem.wiki/teams/5855/generalimg/lineline.svg" alt="">
+            </div>
+            <img class="progress-pointer" src="https://static.igem.wiki/teams/5855/generalimg/mvsz-half.webp" alt="指示器">
+        </div>
+
+        <h2 class="section-title" id="section1">Bronze</h2>
+        <div class="content-section">
+            <h3 class="sub-title" id="section1-1">Competition Deliverables</h3>
+            <p>We successfully completed and documented the following Competition Deliverables: Wiki, Presentation
+                Video, Judging Form and Judging Session.</p>
+            <h3 class="sub-title" id="section1-2">Project Attributions</h3>
+            <p>We accurately and honestly described our team members' work and other people's efforts for our project
+                using the standardized Project Attributions Form.
+            </p>
+            <p>
+                For more detailed attribution content, please navigate
+                to this page.
+            </p>
+
+            <p class="readmore">
+                <a href="{{ url_for('pages', page='attributions') }}">The attributions page</a>
+            </p>
+
+            <br>
+            <h3 class="sub-title" id="section1-3">Project Description</h3>
+            <p>We specifically described the inspiration, background and design of our project. </p>
+
+            <p>
+                Please see description.
+            </p>
+
+            <p class="readmore">
+                <a href="{{ url_for('pages', page='description') }}">The description page</a>
+            </p>
+
+            <br>
+
+
+
+            <h3 class="sub-title" id="section1-4">Contribution</h3>
+            <p>Our team made and documented a series of practical, well-structured contributions to support future iGEM
+                teams in advancing sustainable fashion solutions, which are systematically categorized into three core
+                areas: Wet Lab, Model, and Human Practices. </p>
+
+            <p>
+                Click here and explore more.
+            </p>
+
+            <p class="readmore">
+                <a href="{{ url_for('pages', page='contribution') }}">The contribution page</a>
+            </p>
+
+            <br>
+
+        </div>
+        <h2 class="section-title" id="section2">Silver</h2>
+        <div class="content-section">
+            <h3 class="sub-title" id="section2-1">Engineering Success</h3>
+            <p>Through iterative Design-Build-Test-Learn cycles, we successfully established and optimized a complete
+                platform for the temperature-controlled one-step synthesis of colored bacterial cellulose. This
+                achievement was built upon the parallel development and refinement of four core modules, enabling
+                temperature controlled synthesis, pigmentation, and waterproofing of cellulose. This coordinated system
+                demonstrates a novel path for creating sustainable textiles, where the resource-intensive and polluting
+                steps of dyeing and finishing are replaced by biological synthesis, dramatically reducing the
+                environmental impact and hazardous chemical use associated with fast fashion.</p>
+            <p>
+                If you are interested to
+                learn more, please visit the Engineering Success page.
+            </p>
+
+            <p class="readmore">
+                <a href="{{ url_for('pages', page='engineering') }}">The engineering page</a>
+            </p>
+
+            <br>
+
+            <h3 class="sub-title" id="section2-2">Human Practices</h3>
+            <p>We demonstrated that our project is responsible and beneficial to the world through our Double-Helix
+                Model, which intertwines technological development with social reflection. Throughout the design
+                process, we engaged with stakeholders to identify real needs, ethical boundaries, and practical
+                challenges in applying bio-based textiles. These insights guided the refinement of our goals and
+                experimental priorities, ensuring that our technical design remained meaningful and applicable beyond
+                the laboratory. By continuously integrating societal feedback into scientific progress, we shaped a
+                project that not only advances research but also responds to human and environmental values. </p>
+
+            <p>
+                To explore
+                our practices in more details, please click the link below:
+            </p>
+
+            <p class="readmore">
+                <a href="{{ url_for('pages', page='human-practices') }}">The human-practices page</a>
+            </p>
+
+            <br>
+
+        </div>
+        <h2 class="section-title" id="section3">Gold</h2>
+        <div class="content-section">
+            <h3 class="sub-title" id="section3-1">Best Model</h3>
+            <p>Our team constructed an integrated modelling framework combining biology and mathematics to guide the
+                overall project design. By integrating experimental results with biological and mathematical models, we
+                achieved efficient synergy between theory and practice. During collaborative wet-lab' s experiments, the
+                modelling team predicted key protein structures and optimised fusion protein designs based on
+                performance analysis. Through literature review, we quantified the relationship between RNA
+                strand-breaking processes and temperature, providing theoretical underpinnings for the experiments.
+            </p>
+            <p>
+                Addressing the typical biological challenge of microbial co-culture, we established a co-culture model
+                using experimental data and developed an interactive visualisation tool. The relevant code has been
+                open-sourced for subsequent teams to utilise, sharing NAU-CHINA's modelling and data processing
+                methodologies. Furthermore, guided by the concept of "fashion", we explored entirely new possibilities
+                for synthetic biology from both environmental sustainability and aesthetic perspectives, thereby
+                expanding its application boundaries. </p>
+
+            <p class="readmore">
+                <a href="{{ url_for('pages', page='model') }}">The model page</a>
+            </p>
+
+            <br>
+
+
+            <h3 class="sub-title" id="section3-2">Best Education</h3>
+            <p>Our team made strong efforts to advance public understanding of synthetic biology through our ATGC
+                framework — Analyze, Trigger, Generalize, and Consolidate. From hands-on craft workshops to game-based
+                classrooms and culturally integrated activities, we engaged learners of all ages across China and
+                extended our outreach to international audiences. Each activity encouraged mutual learning and dialogue,
+                allowing participants to explore synthetic biology in ways relevant to their daily lives. By collecting
+                feedback in real time, we continuously refined our approaches, ensuring that our programs were
+                thoughtfully designed and inclusive. We also developed reusable educational resources, including "The
+                Science Handbook of <i>E. coli</i> ", the ICII website, and the "The Use of Synthetic Biology in
+                Clothing, Food, Housing, and Transportation" series of articles, enabling others to build upon and adapt
+                our materials. Together, these efforts established a sustainable education system that inspires
+                curiosity and empowers more people to engage with synthetic biology.</p>
+
+            <p>
+                To explore our education works in
+                more details, please click the link below:
+            </p>
+
+            <p class="readmore">
+                <a href="{{ url_for('pages', page='education') }}">The education page</a>
+            </p>
+
+            <br>
+
+            <h3 class="sub-title" id="section3-3">Best New Composite Part</h3>
+            <p>Our team has constructed several new composite parts in compliance with Registry guidelines, developed by
+                combining existing biological components. We have thoroughly documented these parts in the Registry,
+                covering key aspects including design, experimentation, characterization, application, and discussion.
+                To verify their functionality, we performed numerical simulations and conducted extensive experimental
+                tests. Among them, BBa_25ECYPMT is robustly validated by comprehensive data, including successful
+                    protein expression, significantly enhanced enzymatic activity upon optimization, and quantitative
+                    kinetic characterization. This optimized system provides immediate practical utility for efficiently
+                    dyeing bacterial cellulose and holds great potential for broader biomaterial applications.
+                    BBa_25K8XDBD based on the latest literature (doi: 10.1016/j.jclepro.2025.145775.) was designed to
+                function as a biodegradable and recyclable hydrophobic coating for bacterial cellulose. We innovatively
+                combined <i>Bacillus subtilis</i> biofilm-surface layer protein A (BslA) with a double cellulose-binding
+                module (dCBM) at its C-terminus. When applied via spray-coating, BslA-dCBM binds efficiently to
+                cellulose fibers through dCBM, forming a uniform protein layer which significantly enhances textile
+                hydrophobicity.
+            </p>
+            <p>
+                In conclusion, The experimental results of our new composite parts are impressive, in
+                line with expectations and have been verified to be correct through model tests, providing the iGEM
+                community and the fashion industry with a sustainable solution that integrates functional aesthetics
+                with environmentally conscious design, backed by solid experimental validation and promising application
+                potential.
+            </p>
+            <p>
+                Please click the link from the Registry and explore more.
+            </p>
+
+            <p class="readmore">
+                <a href="https://registry.igem.org/parts/bba-25ecypmt">BBa_25ECYPMT</a>
+            </p>
+
+            <p class="readmore">
+                <a href="https://registry.igem.org/parts/bba-25k8xdbd">BBa_25K8XDBD</a>
+            </p>
+
+        </div>
+
+    </div>
+</div>
+
+<script src="{{ url_for('static',filename='js/infor.js') }}"></script>
+{% endblock %}
+
+    

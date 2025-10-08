@@ -1,0 +1,354 @@
+{% extends "layout.html" %}
+
+{% block title %}Team{% endblock %}
+{% block lead %}This is Team page{% endblock %}
+
+{% block page_content %}
+<script src="{{ url_for('static',filename='js/lenis.js') }}"></script>
+
+<link href="{{ url_for('static', filename='css/team.css') }}" rel="stylesheet" xmlns="">
+<div class="sect-top">
+    <div class="topbar-container">
+        <div class="text-container">
+            <h1 class="main-head">Team Members</h1>
+            <img class="finger" src="https://static.igem.wiki/teams/5855/members/finger.svg"
+                 style="max-width:60%;height:auto;">
+            <h2 class="secondary-head">You can click on someone's head</h2>
+        </div>
+        <div class="pic-container">
+            <img alt="top-img" class="top-img" src="https://static.igem.wiki/teams/5855/members/team-full.webp"/>
+            <div aria-hidden="false" class="team-hotspots">
+                <!-- 16 热点：按照上方 id 顺序，使用下方坐标 -->
+                <button aria-label="成员1" class="hotspot" data-info="成员 1 介绍占位" data-member-id="1"
+                        style="--x:11%; --y:33%;"></button>
+                <button aria-label="成员2" class="hotspot" data-info="成员 2 介绍占位" data-member-id="2"
+                        style="--x:17%; --y:37%;"></button>
+                <button aria-label="成员3" class="hotspot" data-info="成员 3 介绍占位" data-member-id="3"
+                        style="--x:24.5%; --y:31.5%;"></button>
+                <button aria-label="成员4" class="hotspot" data-info="成员 4 介绍占位" data-member-id="4"
+                        style="--x:34%; --y:30.8%;"></button>
+                <button aria-label="成员5" class="hotspot" data-info="成员 5 介绍占位" data-member-id="5"
+                        style="--x:45%; --y:31%;"></button>
+                <button aria-label="成员6" class="hotspot" data-info="成员 6 介绍占位" data-member-id="6"
+                        style="--x:56%; --y:29%;"></button>
+                <button aria-label="成员7" class="hotspot" data-info="成员 7 介绍占位" data-member-id="7"
+                        style="--x:67%; --y:34%;"></button>
+                <button aria-label="成员8" class="hotspot" data-info="成员 8 介绍占位" data-member-id="8"
+                        style="--x:74%; --y:36%;"></button>
+                <button aria-label="成员9" class="hotspot" data-info="成员 9 介绍占位" data-member-id="9"
+                        style="--x:80%; --y:38%;"></button>
+                <button aria-label="成员10" class="hotspot" data-info="成员 10 介绍占位" data-member-id="10"
+                        style="--x:84%; --y:33%;"></button>
+                <button aria-label="成员11" class="hotspot" data-info="成员 11 介绍占位" data-member-id="11"
+                        style="--x:89%; --y:35%;"></button>
+                <button aria-label="成员12" class="hotspot" data-info="成员 12 介绍占位" data-member-id="12"
+                        style="--x:29%; --y:38%;"></button>
+                <button aria-label="成员13" class="hotspot" data-info="成员 13 介绍占位" data-member-id="13"
+                        style="--x:39%; --y:38%;"></button>
+                <button aria-label="成员14" class="hotspot" data-info="成员 14 介绍占位" data-member-id="14"
+                        style="--x:48%; --y:39%;"></button>
+                <button aria-label="成员15" class="hotspot" data-info="成员 15 介绍占位" data-member-id="15"
+                        style="--x:56%; --y:38%;"></button>
+                <button aria-label="成员16" class="hotspot" data-info="成员 16 介绍占位" data-member-id="16"
+                        style="--x:69%; --y:42%;"></button>
+            </div>
+
+
+            <div aria-hidden="true" class="mask-overlay"></div>
+        </div>
+    </div>
+</div>
+<div class="sect-2">
+    <div class="team-layout">
+        <nav class="team-nav">
+            <div class="nav-title">Team<br>Member</div>
+            <a href="#leader">Leader</a>
+            <a href="#wetlab">WetLab</a>
+            <a href="#humanpractice">HumanPractice</a>
+            <a href="#model-hardware">Model</a>
+            <a href="#art">Art</a>
+            <a href="#wiki">Wiki</a>
+            <a href="#advisors">Advisors</a>
+        </nav>
+        <div class="team-content">
+            <section class="team-section" id="leader">
+                <div class="section-tab">
+                    <img alt="Leader" class="tab-bg"
+                         src="https://static.igem.wiki/teams/5855/members/small-tab-team.svg"/>
+                    <span class="tab-text">Student Leader</span>
+                </div>
+                <div class="member-grid">
+                    <!-- 动态成员卡：只需改 data-member-id 的数字即可切换显示哪位（对应 static/json/team.json 的 id） -->
+                    <div class="member-card" data-member-id="15">
+                        <div class="member-photo"><img alt="" class="dynamic-photo" loading="lazy" src=""/></div>
+                        <button aria-expanded="false" class="member-toggle-bar"><span
+                                class="member-name">Loading...</span></button>
+                        <div aria-hidden="true" class="member-info">
+                            <h3 class="member-title">Loading...</h3>
+                            <p class="member-message"></p>
+                        </div>
+                    </div>
+                    <div class="member-card" data-member-id="14">
+                        <div class="member-photo"><img alt="" class="dynamic-photo" loading="lazy" src=""/></div>
+                        <button aria-expanded="false" class="member-toggle-bar"><span
+                                class="member-name">Loading...</span></button>
+                        <div aria-hidden="true" class="member-info">
+                            <h3 class="member-title">Loading...</h3>
+                            <p class="member-message"></p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="team-section" id="wetlab">
+                <div class="section-tab">
+                    <img alt="WetLab" class="tab-bg"
+                         src="https://static.igem.wiki/teams/5855/members/small-tab-team.svg"/>
+                    <span class="tab-text">Wet Lab</span>
+                </div>
+                <div class="member-grid">
+                    <!-- 动态成员卡：只需改 data-member-id 的数字即可切换显示哪位（对应 static/json/team.json 的 id） -->
+                    <div class="member-card" data-member-id="4">
+                        <div class="member-photo"><img alt="" class="dynamic-photo" loading="lazy" src=""/></div>
+                        <button aria-expanded="false" class="member-toggle-bar"><span
+                                class="member-name">Loading...</span></button>
+                        <div aria-hidden="true" class="member-info">
+                            <h3 class="member-title">Loading...</h3>
+                            <p class="member-message"></p>
+                        </div>
+                    </div>
+                    <div class="member-card" data-member-id="9">
+                        <div class="member-photo"><img alt="" class="dynamic-photo" loading="lazy" src=""/></div>
+                        <button aria-expanded="false" class="member-toggle-bar"><span
+                                class="member-name">Loading...</span></button>
+                        <div aria-hidden="true" class="member-info">
+                            <h3 class="member-title">Loading...</h3>
+                            <p class="member-message"></p>
+                        </div>
+                    </div>
+                    <!-- 动态成员卡：只需改 data-member-id 的数字即可切换显示哪位（对应 static/json/team.json 的 id） -->
+                    <div class="member-card" data-member-id="16">
+                        <div class="member-photo"><img alt="" class="dynamic-photo" loading="lazy" src=""/></div>
+                        <button aria-expanded="false" class="member-toggle-bar"><span
+                                class="member-name">Loading...</span></button>
+                        <div aria-hidden="true" class="member-info">
+                            <h3 class="member-title">Loading...</h3>
+                            <p class="member-message"></p>
+                        </div>
+                    </div>
+                    <div class="member-card" data-member-id="3">
+                        <div class="member-photo"><img alt="" class="dynamic-photo" loading="lazy" src=""/></div>
+                        <button aria-expanded="false" class="member-toggle-bar"><span
+                                class="member-name">Loading...</span></button>
+                        <div aria-hidden="true" class="member-info">
+                            <h3 class="member-title">Loading...</h3>
+                            <p class="member-message"></p>
+                        </div>
+                    </div>
+                    <!-- 动态成员卡：只需改 data-member-id 的数字即可切换显示哪位（对应 static/json/team.json 的 id） -->
+                    <div class="member-card" data-member-id="10">
+                        <div class="member-photo"><img alt="" class="dynamic-photo" loading="lazy" src=""/></div>
+                        <button aria-expanded="false" class="member-toggle-bar"><span
+                                class="member-name">Loading...</span></button>
+                        <div aria-hidden="true" class="member-info">
+                            <h3 class="member-title">Loading...</h3>
+                            <p class="member-message"></p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+            <section class="team-section" id="humanpractice">
+                <div class="section-tab">
+                    <img alt="HumanPractice" class="tab-bg"
+                         src="https://static.igem.wiki/teams/5855/members/small-tab-team.svg"/>
+                    <span class="tab-text">Human Practices</span>
+                </div>
+                <div class="member-grid">
+                    <div class="member-card" data-member-id="7">
+                        <div class="member-photo"><img alt="" class="dynamic-photo" loading="lazy" src=""/></div>
+                        <button aria-expanded="false" class="member-toggle-bar"><span
+                                class="member-name">Loading...</span></button>
+                        <div aria-hidden="true" class="member-info">
+                            <h3 class="member-title">Loading...</h3>
+                            <p class="member-message"></p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="team-section" id="model-hardware">
+                <div class="section-tab">
+                    <img alt="Model" class="tab-bg"
+                         src="https://static.igem.wiki/teams/5855/members/small-tab-team.svg"/>
+                    <span class="tab-text">Model</span>
+                </div>
+                <div class="member-grid">
+                    <div class="member-card" data-member-id="1">
+                        <div class="member-photo"><img alt="" class="dynamic-photo" loading="lazy" src=""/></div>
+                        <button aria-expanded="false" class="member-toggle-bar"><span
+                                class="member-name">Loading...</span></button>
+                        <div aria-hidden="true" class="member-info">
+                            <h3 class="member-title">Loading...</h3>
+                            <p class="member-message"></p>
+                        </div>
+                    </div>
+                    <div class="member-card" data-member-id="13">
+                        <div class="member-photo"><img alt="" class="dynamic-photo" loading="lazy" src=""/></div>
+                        <button aria-expanded="false" class="member-toggle-bar"><span
+                                class="member-name">Loading...</span></button>
+                        <div aria-hidden="true" class="member-info">
+                            <h3 class="member-title">Loading...</h3>
+                            <p class="member-message"></p>
+                        </div>
+                    </div>
+                    <div class="member-card" data-member-id="8">
+                        <div class="member-photo"><img alt="" class="dynamic-photo" loading="lazy" src=""/></div>
+                        <button aria-expanded="false" class="member-toggle-bar"><span
+                                class="member-name">Loading...</span></button>
+                        <div aria-hidden="true" class="member-info">
+                            <h3 class="member-title">Loading...</h3>
+                            <p class="member-message"></p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="team-section" id="art">
+                <div class="section-tab">
+                    <img alt="Art" class="tab-bg" src="https://static.igem.wiki/teams/5855/members/small-tab-team.svg"/>
+                    <span class="tab-text">Art</span>
+                </div>
+                <div class="member-grid">
+                    <div class="member-card" data-member-id="2">
+                        <div class="member-photo"><img alt="" class="dynamic-photo" loading="lazy" src=""/></div>
+                        <button aria-expanded="false" class="member-toggle-bar"><span
+                                class="member-name">Loading...</span></button>
+                        <div aria-hidden="true" class="member-info">
+                            <h3 class="member-title">Loading...</h3>
+                            <p class="member-message"></p>
+                        </div>
+                    </div>
+                    <div class="member-card" data-member-id="11">
+                        <div class="member-photo"><img alt="" class="dynamic-photo" loading="lazy" src=""/></div>
+                        <button aria-expanded="false" class="member-toggle-bar"><span
+                                class="member-name">Loading...</span></button>
+                        <div aria-hidden="true" class="member-info">
+                            <h3 class="member-title">Loading...</h3>
+                            <p class="member-message"></p>
+                        </div>
+                    </div>
+                    <div class="member-card" data-member-id="12">
+                        <div class="member-photo"><img alt="" class="dynamic-photo" loading="lazy" src=""/></div>
+                        <button aria-expanded="false" class="member-toggle-bar"><span
+                                class="member-name">Loading...</span></button>
+                        <div aria-hidden="true" class="member-info">
+                            <h3 class="member-title">Loading...</h3>
+                            <p class="member-message"></p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+            <section class="team-section" id="wiki">
+                <div class="section-tab">
+                    <img alt="Wiki" class="tab-bg" src="https://static.igem.wiki/teams/5855/members/small-tab-team.svg"/>
+                    <span class="tab-text">Wiki</span>
+                </div>
+                <div class="member-grid">
+                    <div class="member-card" data-member-id="6">
+                        <div class="member-photo"><img alt="" class="dynamic-photo" loading="lazy" src=""/></div>
+                        <button aria-expanded="false" class="member-toggle-bar"><span
+                                class="member-name">Loading...</span></button>
+                        <div aria-hidden="true" class="member-info">
+                            <h3 class="member-title">Loading...</h3>
+                            <p class="member-message"></p>
+                        </div>
+                    </div>
+                    <div class="member-card" data-member-id="5">
+                        <div class="member-photo"><img alt="" class="dynamic-photo" loading="lazy" src=""/></div>
+                        <button aria-expanded="false" class="member-toggle-bar"><span
+                                class="member-name">Loading...</span></button>
+                        <div aria-hidden="true" class="member-info">
+                            <h3 class="member-title">Loading...</h3>
+                            <p class="member-message"></p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="team-section" id="advisors">
+                <div class="section-tab">
+                    <img alt="Advisors" class="tab-bg"
+                         src="https://static.igem.wiki/teams/5855/members/small-tab-team.svg"/>
+                    <span class="tab-text">Advisors</span>
+                </div>
+                <div class="member-grid">
+                    <div class="member-card" data-member-id="101">
+                        <div class="member-photo"><img alt="" class="dynamic-photo" loading="lazy" src=""/></div>
+                        <button aria-expanded="false" class="member-toggle-bar"><span
+                                class="member-name">Loading...</span></button>
+                        <div aria-hidden="true" class="member-info">
+                            <h3 class="member-title">Loading...</h3>
+                            <p class="member-message"></p>
+                        </div>
+                    </div>
+                    <div class="member-card" data-member-id="102">
+                        <div class="member-photo"><img alt="" class="dynamic-photo" loading="lazy" src=""/></div>
+                        <button aria-expanded="false" class="member-toggle-bar"><span
+                                class="member-name">Loading...</span></button>
+                        <div aria-hidden="true" class="member-info">
+                            <h3 class="member-title">Loading...</h3>
+                            <p class="member-message"></p>
+                        </div>
+                    </div>
+                    <div class="member-card" data-member-id="103">
+                        <div class="member-photo"><img alt="" class="dynamic-photo" loading="lazy" src=""/></div>
+                        <button aria-expanded="false" class="member-toggle-bar"><span
+                                class="member-name">Loading...</span></button>
+                        <div aria-hidden="true" class="member-info">
+                            <h3 class="member-title">Loading...</h3>
+                            <p class="member-message"></p>
+                        </div>
+                    </div>
+                    <div class="member-card" data-member-id="104">
+                        <div class="member-photo"><img alt="" class="dynamic-photo" loading="lazy" src=""/></div>
+                        <button aria-expanded="false" class="member-toggle-bar"><span
+                                class="member-name">Loading...</span></button>
+                        <div aria-hidden="true" class="member-info">
+                            <h3 class="member-title">Loading...</h3>
+                            <p class="member-message"></p>
+                        </div>
+                    </div>
+                    <div class="member-card" data-member-id="105">
+                        <div class="member-photo"><img alt="" class="dynamic-photo" loading="lazy" src=""/></div>
+                        <button aria-expanded="false" class="member-toggle-bar"><span
+                                class="member-name">Loading...</span></button>
+                        <div aria-hidden="true" class="member-info">
+                            <h3 class="member-title">Loading...</h3>
+                            <p class="member-message"></p>
+                        </div>
+                    </div>
+                    <div class="member-card" data-member-id="106">
+                        <div class="member-photo"><img alt="" class="dynamic-photo" loading="lazy" src=""/></div>
+                        <button aria-expanded="false" class="member-toggle-bar"><span
+                                class="member-name">Loading...</span></button>
+                        <div aria-hidden="true" class="member-info">
+                            <h3 class="member-title">Loading...</h3>
+                            <p class="member-message"></p>
+                        </div>
+                    </div>
+                    <div class="member-card" data-member-id="107">
+                        <div class="member-photo"><img alt="" class="dynamic-photo" loading="lazy" src=""/></div>
+                        <button aria-expanded="false" class="member-toggle-bar"><span
+                                class="member-name">Loading...</span></button>
+                        <div aria-hidden="true" class="member-info">
+                            <h3 class="member-title">Loading...</h3>
+                            <p class="member-message"></p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+<script src="{{ url_for('static', filename='js/team.js') }}"></script>
+
+{% endblock %}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <!-- Required meta tags -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="shortcut icon" href="https://static.igem.wiki/teams/5855/generalimg/lolololo.webp" />
+  <link rel="license" href="https://creativecommons.org/licenses/by/4.0/" />
+
+
+  <link href="{{ url_for('static', filename='css/scrollbar.css') }}" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link href="{{ url_for('static', filename='css/load.css') }}" rel="stylesheet">
+
+
+  <link href="{{ url_for('static', filename='css/custom-navbar.css') }}" rel="stylesheet">
+  <link href="{{ url_for('static', filename='css/footer.css') }}" rel="stylesheet">
+  <link href="{{ url_for('static', filename='css/top.css') }}" rel="stylesheet">
+
+  <title>{% block title %}{% endblock %} | NAU-CHINA - iGEM 2025</title>
+
+</head>
+
+<body>
+  {% include 'loading.html' %}
+  <!-- ✅ 导航栏 -->
+  {% include 'custom-navbar.html' %}
+
+  <!-- ✅ 页面内容区：设置为 flex 的主要内容区域 -->
+  <div class="page-content">
+    {% block page_content %}{% endblock %}
+  </div>
+
+  <!-- ✅ 页脚：固定在底部 -->
+  {% include 'footer.html' %}
+
+  {% include 'backtotop.html' %}
+
+
+  <script src="{{ url_for('static', filename='js/custom-navbar.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/top.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/load.js') }}"></script>
+</body>
+
+</html>
